@@ -1,0 +1,5 @@
+# Palette (`web/src/components/palette.tsx`)
+
+The tool list in the sidebar: a search box over one collapsible section per registry category. A section header has a chevron and the category name in normal case; tool rows are indented under it and have the tool's icon, drawn plainly in the category colour (`toneOf` from [tool-tile](tool-tile.md), no tile behind it), and the label, with the tool's summary as tooltip. Search matches label or summary, hides empty sections and opens the matching ones. A tool is **dragged** onto the canvas (it sets `TOOL_MIME` to the tool key) or **double-clicked** to add it near the middle of the view (`controller.addToolAtCenter`, moved down to the first free spot so repeated adds do not stack, snapped to the grid).
+
+In-house instead of UiWork's `Accordion` and `TextField` because the accordion's spacing and header style do not fit this dense list, and the text field always shows its label. Tooltips are the native `title` ones: UiWork's `Tooltip` would be clipped by the scrolling list.

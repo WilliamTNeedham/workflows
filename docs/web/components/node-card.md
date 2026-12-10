@@ -1,0 +1,5 @@
+# Node card (`web/src/components/node-card.tsx`)
+
+One tool on the canvas, `NodeCard` (memoised so only changed cards re-render): a [tool tile](tool-tile.md), the title (the node's note, else the tool's label), a status line, a `⋯` button and the ports. Input ports sit on the left edge and output ports on the right; when a side has more than one, each carries its mark letter (T/F, L/R, J/L/R) and the card makes room for it. The card is placed with a CSS transform from the node's `x`, `y` plus the drag offset `dx`, `dy`.
+
+Ports are 22 px hit areas with a 9 px dot (`data-port`, `data-side`, `data-owner`); the canvas turns a press on one into a wire drag. `hot` (`"in:name"` or `"out:name"`) marks the port a wire would land on, `origin` the port the wire started from, and `blocked` a card that cannot take the wire without making a loop. The `⋯` button (`data-more`) shows on hover and while selected; the canvas opens the card menu on press. Classes: `selected` (accent ring), `failed` (red ring, status says `Failed`), `dragging` (lifted shadow).

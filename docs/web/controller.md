@@ -1,0 +1,21 @@
+# The controller (`web/src/controller.ts`)
+
+Every action the UI can take, and the only writer of the [store](store.md). Components call its methods; it calls the [bridge](bridge.md).
+
+| Area | Methods |
+|---|---|
+| Start-up | `start()`: connect, `hello`, protocol check, registry and preferences in parallel, then open `startup_path` if the host has one. Failures set `phase: "failed"`. |
+| Reporting | The controller subscribes to the store and, whenever the document's name, path or dirty flag changes, sends `set_document_state`. `notify(tone, text)` shows a toast. |
+| Preferences | `setTheme`, `setLayout` (sizes clamped to `LAYOUT_LIMITS`, plus which panels are shown; saved 400 ms after the last change), `togglePanel(panel)`, `resetLayout()`. |
+| Documents | `newDocument`, `openDocument(path?)`, `saveDocument`, `saveDocumentAs`, `confirmDiscard` (the native Save / Discard / Cancel when dirty), `closeWindow` (the close protocol in [../webui/window.md](../webui/window.md)). Loading a document resets selection, undo history, preview and run, asks the canvas to fit and clears the host's cache. Saving first flushes the history so the saved snapshot is the history's current one. `exportFabric` sends the current workflow to the host's `export_fabric` slot ([../webui/bridge.md](../webui/bridge.md)). It notifies "Exported <path>", or "Export to Fabric failed." followed by each problem prefixed with its tool's note or label. |
+| Selection | `select(ids)`, `selectWire(connection)`, `selectAll()`, `reveal(id)` (select and scroll into view). Selecting a tool clears the selected wire and the other way round. |
+| Document edits | **Every change to the workflow goes through `commit(workflow, content)`**: it stores the new workflow, marks the history pending and starts the 400 ms coalescing timer ([history.md](history.md)). `content` false (card moves) keeps the run result; true clears it and refreshes the preview. `moveSelected(dx, dy, ids)`, `addTool(key, x, y)`, `addToolAtCenter(key)` (staggered, snapped), `connectPorts(connection, replacing)` (engine rules mirrored in [workflow.ts](workflow.md): an input that takes one wire replaces its wire, a loop or self-connection is refused with a toast), `deleteSelection()` (tools and their wires, or the selected wire). |
+| History | `undo()`, `redo()` (both flush the pending step first; selection is kept for tools that still exist), `flushHistory()`. |
+| Clipboard | `copySelection()` (`fragment_extract`, then `clipboard_write`), `cutSelection()`, `paste(at?)` (`clipboard_read`, then `fragment_insert`, placed with its top-left at `at`, else the canvas pointer, else the view centre; a clipboard without tools gives a notice), `duplicateSelection()` (fragment offset 32 px, not through the system clipboard). The inserted ids become the selection. If the document changes while the host works, the insert is retried on the new document. |
+| Commands | `requestRename()` (shows Properties if hidden and bumps `state.rename`, which Properties watches to focus its Name box), `runSelected()`. |
+| Preview | `refreshPreview(immediate)`: with exactly one node selected, loads its preview for the shown port; bumps a sequence number first so any earlier answer is ignored. `setPort`. |
+| Run | `run(scope)`: one run at a time; stores the result and messages, switches to Messages on errors, toasts the closing line, then refreshes the preview. `clearCache`. |
+| Canvas | `setView`, `requestFit` (the canvas glides to the fitted view), `setCanvasSize`, `setPointer(point)` (the pointer in canvas coordinates, or null; used by paste). |
+| Tabs | `setBottomTab`. |
+| Properties | `editNode(id, change)`: `commit(updateNode(...), change.config !== undefined)` ([node-config](node-config.md)); a settings change refreshes the preview after `PREVIEW_DELAY` (350 ms). `host()` gives the editors and the data panel the bridge. |
+| Data panel | `applyColumn(nodeId, port, request)`: runs [`applyColumnRequest`](column-actions.md), commits the new workflow, selects the node it names and shows its port (`preferPort`) with an immediate preview. `pickPort(port)`. After a run, a node whose result has the shown port is shown as a full run (`data.full`): page 0 comes from `result_rows` and the grid fetches the rest ([use-rows](data/use-rows.md)). |

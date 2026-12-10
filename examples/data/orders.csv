@@ -1,0 +1,2001 @@
+order_id,order_date,region,product,quantity,unit_price,sales_rep,status
+10001,2025-02-07,South,Doohickey,26,7.25,  ana lima,shipped
+10002,2025-04-20,Central,Doohickey,4,7.25,Eve Moss,shipped
+10003,2025-10-10,North,Sprocket,16,3.1,  ana lima,cancelled
+10004,2025-10-23,South,Widget,38,12.5,  ana lima,shipped
+10005,2025-05-29,North,Gadget,36,30.0,Bo Chen,returned
+10006,2025-12-16,Central,Widget,20,12.5,Eve Moss,cancelled
+10007,2025-10-08,South,Gizmo,24,54.0,  ana lima,cancelled
+10008,2025-12-15,Central,Widget,14,12.5,Dev Patel,shipped
+10009,2025-06-03,Central,Sprocket,30,3.1,carla  diaz ,shipped
+10010,2025-09-26,North,Gadget,37,30.0,carla  diaz ,shipped
+10011,2025-03-02,East,Sprocket,39,3.1,  ana lima,shipped
+10012,2025-01-21,South,Doohickey,32,7.25,Dev Patel,shipped
+10013,2025-12-22,Central,Gizmo,21,54.0,carla  diaz ,shipped
+10014,2025-05-19,West,Gizmo,5,54.0,  ana lima,shipped
+10015,2025-05-26,East,Widget,37,12.5,Dev Patel,shipped
+10016,2025-11-09,West,Widget,23,12.5,Bo Chen,shipped
+10017,2025-07-23,East,Gadget,9,30.0,Bo Chen,shipped
+10018,2025-10-09,South,Widget,29,12.5,Dev Patel,shipped
+10019,2025-07-03,Central,Sprocket,18,3.1,Dev Patel,shipped
+10020,2025-03-19,South,Gadget,6,30.0,Bo Chen,shipped
+10021,2025-05-15,West,Widget,38,12.5,Bo Chen,shipped
+10022,2025-10-17,Central,Sprocket,24,3.1,Eve Moss,shipped
+10023,2025-12-15,Central,Gizmo,4,54.0,Dev Patel,shipped
+10024,2025-09-04,West,Sprocket,26,3.1,  ana lima,shipped
+10025,2025-03-25,North,Gadget,14,30.0,Dev Patel,cancelled
+10026,2025-03-19,North,Widget,1,12.5,Eve Moss,shipped
+10027,2025-11-11,North,Gizmo,5,54.0,Bo Chen,shipped
+10028,2025-03-04,Central,Doohickey,24,7.25,Dev Patel,shipped
+10029,2025-02-13,West,Sprocket,31,3.1,carla  diaz ,shipped
+10030,2025-01-12,West,Doohickey,11,7.25,Eve Moss,returned
+10031,2025-09-28,South,Doohickey,35,7.25,  ana lima,shipped
+10032,2025-07-02,Central,Doohickey,24,7.25,Bo Chen,returned
+10033,2025-11-10,Central,Gizmo,22,54.0,Bo Chen,shipped
+10034,2025-09-23,West,Gadget,15,30.0,Bo Chen,shipped
+10035,2025-04-10,East,Widget,31,12.5,carla  diaz ,shipped
+10036,2025-04-23,East,Sprocket,24,3.1,  ana lima,shipped
+10037,2025-11-16,East,Gadget,14,30.0,Dev Patel,cancelled
+10038,2025-12-05,West,Widget,23,12.5,  ana lima,shipped
+10039,2025-11-22,West,Gadget,12,30.0,Dev Patel,shipped
+10040,2025-03-29,West,Sprocket,6,3.1,Bo Chen,shipped
+10041,2025-11-10,Central,Gadget,30,30.0,Bo Chen,shipped
+10042,2025-03-09,South,Doohickey,36,7.25,Eve Moss,shipped
+10043,2025-04-19,South,Gizmo,28,54.0,Bo Chen,shipped
+10044,2025-06-16,Central,Doohickey,16,7.25,Eve Moss,shipped
+10045,2025-12-06,North,Gadget,23,30.0,Dev Patel,returned
+10046,2025-03-19,Central,Sprocket,9,3.1,Eve Moss,shipped
+10047,2025-03-18,South,Sprocket,39,3.1,  ana lima,shipped
+10048,2025-06-16,North,Gizmo,36,54.0,  ana lima,returned
+10049,2025-01-30,West,Gizmo,7,54.0,Eve Moss,shipped
+10050,2025-10-15,North,Widget,33,12.5,Dev Patel,shipped
+10051,2025-11-07,East,Sprocket,40,3.1,Eve Moss,shipped
+10052,2025-09-17,Central,Sprocket,35,3.1,Dev Patel,returned
+10053,2025-03-12,Central,Doohickey,13,7.25,Dev Patel,shipped
+10054,2025-08-08,East,Sprocket,5,3.1,Bo Chen,shipped
+10055,2025-05-10,South,Widget,24,12.5,Bo Chen,shipped
+10056,2025-03-25,North,Gadget,26,30.0,Dev Patel,shipped
+10057,2025-06-23,West,Gadget,33,30.0,Dev Patel,shipped
+10058,2025-06-23,North,Doohickey,24,7.25,  ana lima,shipped
+10059,2025-11-16,West,Widget,22,12.5,Eve Moss,shipped
+10060,2025-05-16,South,Widget,7,12.5,  ana lima,shipped
+10061,2025-07-27,South,Doohickey,28,7.25,carla  diaz ,returned
+10062,2025-05-23,West,Gizmo,21,54.0,  ana lima,shipped
+10063,2025-11-21,North,Sprocket,18,3.1,  ana lima,shipped
+10064,2025-05-16,Central,Widget,15,12.5,  ana lima,shipped
+10065,2025-05-18,East,Widget,36,12.5,Dev Patel,shipped
+10066,2025-05-15,South,Gizmo,8,54.0,Bo Chen,shipped
+10067,2025-05-29,East,Doohickey,34,7.25,Bo Chen,shipped
+10068,2025-01-19,East,Doohickey,2,7.25,carla  diaz ,returned
+10069,2025-05-06,South,Gizmo,33,54.0,Dev Patel,shipped
+10070,2025-09-17,West,Sprocket,35,3.1,Dev Patel,shipped
+10071,2025-07-27,East,Gadget,13,30.0,Bo Chen,shipped
+10072,2025-08-09,North,Gadget,5,30.0,carla  diaz ,shipped
+10073,2025-05-05,Central,Sprocket,19,3.1,Eve Moss,shipped
+10074,2025-08-17,,Sprocket,11,3.1,carla  diaz ,shipped
+10075,2025-01-18,Central,Doohickey,21,7.25,Bo Chen,shipped
+10076,2025-06-21,East,Gadget,12,30.0,  ana lima,shipped
+10077,2025-09-16,Central,Doohickey,13,7.25,Bo Chen,shipped
+10078,2025-10-28,North,Doohickey,10,7.25,Dev Patel,shipped
+10079,2025-10-27,East,Doohickey,15,7.25,  ana lima,shipped
+10080,2025-03-18,West,Gizmo,21,54.0,Dev Patel,cancelled
+10081,2025-12-25,North,Gadget,33,30.0,Dev Patel,shipped
+10082,2025-12-18,Central,Gizmo,37,54.0,  ana lima,shipped
+10083,2025-11-23,North,Widget,3,12.5,Bo Chen,shipped
+10084,2025-11-18,West,Sprocket,36,3.1,  ana lima,returned
+10085,2025-08-22,West,Gadget,17,30.0,  ana lima,returned
+10086,2025-08-31,North,Gizmo,34,54.0,  ana lima,shipped
+10087,2025-11-29,South,Doohickey,14,7.25,Bo Chen,shipped
+10088,2025-01-24,North,Sprocket,31,3.1,carla  diaz ,shipped
+10089,2025-05-11,Central,Widget,10,12.5,carla  diaz ,shipped
+10090,2025-09-04,Central,Gizmo,9,54.0,  ana lima,shipped
+10091,2025-12-29,South,Widget,32,12.5,carla  diaz ,shipped
+10092,2025-04-13,West,Sprocket,8,3.1,Eve Moss,shipped
+10093,2025-02-09,North,Sprocket,19,3.1,Dev Patel,shipped
+10094,2025-02-08,West,Doohickey,14,7.25,Bo Chen,shipped
+10095,2025-11-05,East,Gizmo,24,54.0,Bo Chen,returned
+10096,2025-09-12,North,Doohickey,24,7.25,Bo Chen,shipped
+10097,2025-09-09,North,Sprocket,11,3.1,  ana lima,shipped
+10098,2025-07-12,South,Doohickey,27,7.25,carla  diaz ,shipped
+10099,2025-03-03,East,Widget,22,12.5,Dev Patel,shipped
+10100,2025-02-03,East,Widget,17,12.5,carla  diaz ,cancelled
+10101,2025-01-25,East,Widget,28,12.5,carla  diaz ,shipped
+10102,2025-08-12,South,Doohickey,16,7.25,carla  diaz ,shipped
+10103,2025-10-11,West,Doohickey,2,7.25,Dev Patel,shipped
+10104,2025-03-12,West,Widget,29,12.5,Eve Moss,shipped
+10105,2025-03-29,North,Sprocket,36,3.1,Bo Chen,shipped
+10106,2025-07-27,East,Doohickey,17,7.25,carla  diaz ,shipped
+10107,2025-03-27,Central,Sprocket,26,3.1,  ana lima,shipped
+10108,2025-04-23,Central,Gadget,32,30.0,Eve Moss,shipped
+10109,2025-04-09,West,Sprocket,9,3.1,Eve Moss,shipped
+10110,2025-05-03,Central,Doohickey,6,7.25,carla  diaz ,cancelled
+10111,2025-07-31,North,Gadget,27,30.0,Dev Patel,shipped
+10112,2025-09-13,East,Sprocket,22,3.1,  ana lima,shipped
+10113,2025-02-17,Central,Gadget,34,30.0,Bo Chen,shipped
+10114,2025-06-09,West,Sprocket,29,3.1,Dev Patel,shipped
+10115,2025-10-28,North,Gadget,28,30.0,Dev Patel,shipped
+10116,2025-05-08,Central,Sprocket,30,3.1,Dev Patel,shipped
+10117,2025-12-25,South,Gadget,34,30.0,  ana lima,shipped
+10118,2025-03-06,Central,Widget,3,12.5,  ana lima,shipped
+10119,2025-11-22,South,Doohickey,17,7.25,Eve Moss,shipped
+10120,2025-10-26,North,Widget,20,12.5,Eve Moss,shipped
+10121,2025-10-03,Central,Gadget,1,30.0,  ana lima,shipped
+10122,2025-09-27,East,Doohickey,16,7.25,Dev Patel,shipped
+10123,2025-01-12,West,Widget,20,12.5,  ana lima,shipped
+10124,2025-07-09,East,Widget,15,12.5,Dev Patel,shipped
+10125,2025-04-12,,Doohickey,24,7.25,Dev Patel,shipped
+10126,2025-04-13,North,Gizmo,14,54.0,Dev Patel,shipped
+10127,2025-06-01,West,Gadget,15,30.0,carla  diaz ,cancelled
+10128,2025-09-06,Central,Sprocket,12,3.1,Bo Chen,shipped
+10129,2025-04-20,South,Gizmo,26,54.0,  ana lima,cancelled
+10130,2025-04-05,West,Gadget,4,30.0,  ana lima,shipped
+10131,2025-04-08,North,Widget,11,12.5,carla  diaz ,returned
+10132,2025-07-11,North,Sprocket,20,3.1,Dev Patel,shipped
+10133,2025-05-24,North,Gadget,1,30.0,  ana lima,shipped
+10134,2025-07-02,Central,Widget,14,12.5,Dev Patel,shipped
+10135,2025-04-11,North,Sprocket,4,3.1,Dev Patel,shipped
+10136,2025-01-16,East,Gadget,24,30.0,Dev Patel,shipped
+10137,2025-08-26,North,Sprocket,25,3.1,  ana lima,shipped
+10138,2025-06-23,South,Doohickey,5,7.25,Eve Moss,shipped
+10139,2025-05-22,North,Gizmo,17,54.0,carla  diaz ,cancelled
+10140,2025-09-01,North,Widget,15,12.5,  ana lima,shipped
+10141,2025-03-09,East,Sprocket,28,3.1,Dev Patel,shipped
+10142,2025-05-01,East,Widget,10,12.5,Eve Moss,shipped
+10143,2025-09-20,East,Sprocket,39,3.1,  ana lima,shipped
+10144,2025-09-04,West,Gadget,5,30.0,  ana lima,shipped
+10145,2025-05-16,West,Gadget,7,30.0,  ana lima,shipped
+10146,2025-03-30,West,Widget,32,12.5,Dev Patel,shipped
+10147,2025-12-07,Central,Sprocket,16,3.1,Eve Moss,shipped
+10148,2025-07-10,East,Doohickey,37,7.25,carla  diaz ,shipped
+10149,2025-05-06,West,Gadget,16,30.0,Bo Chen,shipped
+10150,2025-07-22,South,Gizmo,21,54.0,  ana lima,shipped
+10151,2025-12-01,Central,Gizmo,15,54.0,  ana lima,shipped
+10152,2025-08-18,North,Widget,31,12.5,Bo Chen,shipped
+10153,2025-04-08,South,Doohickey,8,7.25,  ana lima,cancelled
+10154,2025-04-02,North,Gadget,24,30.0,Eve Moss,shipped
+10155,2025-06-29,North,Widget,39,12.5,Eve Moss,shipped
+10156,2025-05-11,South,Doohickey,3,7.25,Bo Chen,shipped
+10157,2025-04-05,East,Widget,27,12.5,carla  diaz ,shipped
+10158,2025-09-05,North,Gadget,32,30.0,Eve Moss,shipped
+10159,2025-02-16,Central,Sprocket,10,3.1,Eve Moss,shipped
+10160,2025-08-02,West,Doohickey,19,7.25,carla  diaz ,shipped
+10161,2025-01-10,East,Gizmo,27,54.0,Dev Patel,shipped
+10162,2025-01-04,West,Gadget,26,30.0,Bo Chen,shipped
+10163,2025-10-23,North,Sprocket,6,3.1,Dev Patel,shipped
+10164,2025-10-10,South,Gadget,1,30.0,  ana lima,shipped
+10165,2025-09-16,Central,Widget,40,12.5,carla  diaz ,shipped
+10166,2025-02-04,South,Doohickey,34,7.25,Bo Chen,shipped
+10167,2025-09-05,East,Gadget,9,30.0,  ana lima,cancelled
+10168,2025-11-24,North,Sprocket,40,3.1,Bo Chen,shipped
+10169,2025-08-31,West,Gizmo,40,54.0,Bo Chen,shipped
+10170,2025-07-16,West,Widget,34,12.5,Bo Chen,shipped
+10171,2025-12-11,South,Gadget,3,30.0,Eve Moss,shipped
+10172,2025-10-09,West,Widget,39,12.5,Dev Patel,shipped
+10173,2025-08-06,East,Sprocket,38,3.1,Bo Chen,shipped
+10174,2025-01-12,,Sprocket,29,3.1,Bo Chen,shipped
+10175,2025-08-23,South,Sprocket,29,3.1,Eve Moss,shipped
+10176,2025-07-03,North,Sprocket,5,3.1,Bo Chen,shipped
+10177,2025-01-21,Central,Sprocket,33,3.1,  ana lima,shipped
+10178,2025-09-16,Central,Doohickey,6,7.25,  ana lima,shipped
+10179,2025-04-10,North,Widget,40,12.5,  ana lima,shipped
+10180,2025-06-29,South,Doohickey,15,7.25,  ana lima,shipped
+10181,2025-08-22,East,Gadget,40,30.0,carla  diaz ,returned
+10182,2025-11-12,South,Sprocket,38,3.1,carla  diaz ,shipped
+10183,2025-07-26,North,Doohickey,13,7.25,Bo Chen,shipped
+10184,2025-02-28,West,Doohickey,11,7.25,carla  diaz ,shipped
+10185,2025-10-24,West,Doohickey,36,7.25,Eve Moss,shipped
+10186,2025-05-16,Central,Doohickey,26,7.25,carla  diaz ,shipped
+10187,2025-02-11,South,Gizmo,24,54.0,carla  diaz ,shipped
+10188,2025-05-10,North,Gizmo,19,54.0,Eve Moss,cancelled
+10189,2025-03-18,North,Doohickey,3,7.25,Bo Chen,shipped
+10190,2025-03-09,Central,Sprocket,24,3.1,  ana lima,cancelled
+10191,2025-10-18,North,Widget,4,12.5,  ana lima,shipped
+10192,2025-07-31,East,Gizmo,35,54.0,Bo Chen,cancelled
+10193,2025-09-01,South,Gadget,24,30.0,Eve Moss,shipped
+10194,2025-02-02,South,Gadget,29,30.0,  ana lima,shipped
+10195,2025-11-27,East,Sprocket,1,3.1,  ana lima,shipped
+10196,2025-09-23,Central,Gizmo,29,54.0,Eve Moss,shipped
+10197,2025-09-30,North,Gadget,3,30.0,  ana lima,shipped
+10198,2025-01-07,South,Gadget,4,30.0,  ana lima,shipped
+10199,2025-11-08,West,Gadget,13,30.0,Eve Moss,shipped
+10200,2025-02-02,South,Gizmo,33,54.0,carla  diaz ,shipped
+10201,2025-08-12,Central,Sprocket,1,3.1,Dev Patel,shipped
+10202,2025-02-23,West,Widget,12,12.5,Bo Chen,shipped
+10203,2025-05-17,East,Widget,17,12.5,  ana lima,shipped
+10204,2025-02-13,East,Gizmo,19,54.0,Bo Chen,shipped
+10205,2025-03-23,East,Gadget,16,30.0,Bo Chen,shipped
+10206,2025-05-03,West,Gadget,22,30.0,Eve Moss,returned
+10207,2025-01-14,West,Sprocket,34,3.1,  ana lima,shipped
+10208,2025-11-15,East,Gizmo,14,54.0,Dev Patel,cancelled
+10209,2025-02-27,South,Gadget,3,30.0,  ana lima,shipped
+10210,2025-01-22,South,Doohickey,2,7.25,  ana lima,shipped
+10211,2025-07-06,North,Widget,5,12.5,Eve Moss,returned
+10212,2025-04-16,West,Widget,7,12.5,Bo Chen,shipped
+10213,2025-02-21,North,Widget,19,12.5,Dev Patel,shipped
+10214,2025-05-14,East,Doohickey,22,7.25,Dev Patel,shipped
+10215,2025-11-05,North,Doohickey,24,7.25,carla  diaz ,shipped
+10216,2025-08-12,North,Gizmo,27,54.0,  ana lima,shipped
+10217,2025-10-17,West,Doohickey,4,7.25,Eve Moss,shipped
+10218,2025-01-01,East,Gizmo,11,54.0,Dev Patel,shipped
+10219,2025-02-18,North,Widget,23,12.5,Dev Patel,shipped
+10220,2025-05-14,Central,Sprocket,23,3.1,Eve Moss,shipped
+10221,2025-03-26,South,Doohickey,15,7.25,Dev Patel,shipped
+10222,2025-07-02,Central,Sprocket,7,3.1,carla  diaz ,shipped
+10223,2025-04-16,West,Widget,2,12.5,carla  diaz ,shipped
+10224,2025-11-19,Central,Gizmo,11,54.0,Dev Patel,shipped
+10225,2025-11-27,Central,Gadget,39,30.0,Eve Moss,cancelled
+10226,2025-12-05,Central,Doohickey,10,7.25,Dev Patel,shipped
+10227,2025-10-24,West,Gadget,29,30.0,carla  diaz ,shipped
+10228,2025-05-17,South,Sprocket,33,3.1,Bo Chen,cancelled
+10229,2025-11-05,South,Gadget,16,30.0,carla  diaz ,shipped
+10230,2025-02-22,East,Gadget,13,30.0,carla  diaz ,shipped
+10231,2025-06-04,West,Gadget,10,30.0,Bo Chen,shipped
+10232,2025-05-24,South,Doohickey,7,7.25,  ana lima,shipped
+10233,2025-08-12,North,Sprocket,1,3.1,Dev Patel,returned
+10234,2025-05-12,West,Doohickey,2,7.25,Bo Chen,shipped
+10235,2025-10-28,South,Widget,28,12.5,Eve Moss,shipped
+10236,2025-11-25,Central,Gadget,15,30.0,Bo Chen,shipped
+10237,2025-05-05,East,Doohickey,7,7.25,Dev Patel,shipped
+10238,2025-01-11,West,Doohickey,31,7.25,Dev Patel,shipped
+10239,2025-07-19,South,Gizmo,21,54.0,  ana lima,shipped
+10240,2025-03-24,East,Widget,35,12.5,Bo Chen,shipped
+10241,2025-08-22,East,Gizmo,7,54.0,Eve Moss,shipped
+10242,2025-06-25,North,Gizmo,24,54.0,Eve Moss,shipped
+10243,2025-03-04,South,Gadget,26,30.0,Eve Moss,cancelled
+10244,2025-07-15,North,Doohickey,17,7.25,carla  diaz ,shipped
+10245,2025-10-25,West,Widget,27,12.5,carla  diaz ,shipped
+10246,2025-07-20,West,Doohickey,34,7.25,Bo Chen,shipped
+10247,2025-11-25,North,Gadget,13,30.0,Dev Patel,shipped
+10248,2025-05-31,East,Gadget,27,30.0,Dev Patel,shipped
+10249,2025-12-27,East,Sprocket,15,3.1,carla  diaz ,shipped
+10250,2025-05-24,South,Sprocket,31,3.1,  ana lima,shipped
+10251,2025-11-16,West,Doohickey,32,7.25,Dev Patel,shipped
+10252,2025-02-13,East,Gadget,25,30.0,  ana lima,shipped
+10253,2025-01-08,Central,Gadget,23,30.0,Eve Moss,shipped
+10254,2025-02-21,East,Widget,17,12.5,Eve Moss,shipped
+10255,2025-04-17,West,Gadget,23,30.0,Bo Chen,returned
+10256,2025-12-09,Central,Gadget,39,30.0,  ana lima,returned
+10257,2025-09-29,South,Doohickey,32,7.25,Bo Chen,shipped
+10258,2025-08-03,Central,Widget,8,12.5,carla  diaz ,shipped
+10259,2025-09-05,West,Sprocket,36,3.1,  ana lima,shipped
+10260,2025-10-04,South,Sprocket,32,3.1,Bo Chen,shipped
+10261,2025-09-12,East,Gadget,30,30.0,Eve Moss,shipped
+10262,2025-04-03,West,Doohickey,27,7.25,  ana lima,shipped
+10263,2025-02-18,Central,Widget,3,12.5,carla  diaz ,shipped
+10264,2025-11-17,North,Gadget,14,30.0,Dev Patel,shipped
+10265,2025-10-11,East,Doohickey,31,7.25,Eve Moss,shipped
+10266,2025-05-09,West,Doohickey,22,7.25,Dev Patel,shipped
+10267,2025-06-20,East,Doohickey,32,7.25,Dev Patel,shipped
+10268,2025-03-02,East,Gizmo,14,54.0,Dev Patel,shipped
+10269,2025-01-21,South,Doohickey,38,7.25,  ana lima,returned
+10270,2025-07-24,Central,Sprocket,37,3.1,  ana lima,shipped
+10271,2025-12-03,South,Widget,31,12.5,Eve Moss,returned
+10272,2025-03-17,Central,Gizmo,25,54.0,Eve Moss,cancelled
+10273,2025-11-17,South,Widget,3,12.5,Dev Patel,shipped
+10274,2025-12-02,North,Gadget,27,30.0,  ana lima,shipped
+10275,2025-04-05,Central,Doohickey,17,7.25,carla  diaz ,shipped
+10276,2025-01-28,West,Widget,37,12.5,Eve Moss,returned
+10277,2025-12-23,North,Widget,27,12.5,Eve Moss,shipped
+10278,2025-10-31,North,Widget,25,12.5,Eve Moss,shipped
+10279,2025-02-12,West,Sprocket,36,3.1,  ana lima,shipped
+10280,2025-01-05,North,Gadget,28,30.0,  ana lima,shipped
+10281,2025-08-30,South,Widget,8,12.5,Bo Chen,cancelled
+10282,2025-07-07,West,Gadget,12,30.0,  ana lima,shipped
+10283,2025-08-24,East,Widget,36,12.5,Dev Patel,shipped
+10284,2025-01-08,North,Widget,1,12.5,  ana lima,cancelled
+10285,2025-11-04,West,Widget,20,12.5,carla  diaz ,shipped
+10286,2025-10-22,North,Gizmo,21,54.0,carla  diaz ,shipped
+10287,2025-11-27,South,Gadget,8,30.0,carla  diaz ,shipped
+10288,2025-10-18,West,Sprocket,29,3.1,carla  diaz ,shipped
+10289,2025-11-07,Central,Widget,39,12.5,carla  diaz ,shipped
+10290,2025-08-08,Central,Gadget,20,30.0,Eve Moss,shipped
+10291,2025-04-30,West,Sprocket,25,3.1,Eve Moss,shipped
+10292,2025-08-05,East,Widget,17,12.5,carla  diaz ,shipped
+10293,2025-05-21,South,Doohickey,37,7.25,Bo Chen,returned
+10294,2025-10-04,East,Sprocket,35,3.1,  ana lima,shipped
+10295,2025-01-30,South,Gadget,20,30.0,Eve Moss,shipped
+10296,2025-07-17,East,Gadget,38,30.0,  ana lima,shipped
+10297,2025-07-23,East,Gizmo,5,54.0,Bo Chen,shipped
+10298,2025-10-29,East,Gizmo,31,54.0,Eve Moss,shipped
+10299,2025-07-05,North,Gadget,12,30.0,carla  diaz ,shipped
+10300,2025-01-23,Central,Sprocket,10,3.1,Bo Chen,shipped
+10301,2025-02-11,North,Doohickey,24,7.25,Dev Patel,cancelled
+10302,2025-11-07,East,Widget,18,12.5,Eve Moss,shipped
+10303,2025-10-18,Central,Gadget,32,30.0,Eve Moss,shipped
+10304,2025-11-08,North,Sprocket,29,3.1,Eve Moss,shipped
+10305,2025-07-13,East,Widget,13,12.5,Bo Chen,shipped
+10306,2025-09-07,Central,Widget,24,12.5,Dev Patel,shipped
+10307,2025-05-12,West,Gizmo,8,54.0,  ana lima,shipped
+10308,2025-08-18,Central,Widget,26,12.5,Bo Chen,shipped
+10309,2025-05-12,South,Gadget,12,30.0,  ana lima,shipped
+10310,2025-09-20,North,Gizmo,4,54.0,carla  diaz ,shipped
+10311,2025-01-03,North,Widget,10,12.5,carla  diaz ,shipped
+10312,2025-08-30,Central,Gizmo,29,54.0,  ana lima,shipped
+10313,2025-07-14,North,Sprocket,24,3.1,Dev Patel,shipped
+10314,2025-01-19,North,Gadget,30,30.0,Bo Chen,shipped
+10315,2025-08-17,Central,Widget,24,12.5,Bo Chen,shipped
+10316,2025-06-15,North,Widget,29,12.5,carla  diaz ,shipped
+10317,2025-04-24,East,Widget,10,12.5,carla  diaz ,shipped
+10318,2025-03-18,Central,Sprocket,10,3.1,Dev Patel,shipped
+10319,2025-10-20,South,Gadget,2,30.0,carla  diaz ,shipped
+10320,2025-06-12,East,Gadget,32,30.0,  ana lima,shipped
+10321,2025-11-20,South,Widget,33,12.5,  ana lima,shipped
+10322,2025-05-12,West,Gizmo,19,54.0,  ana lima,shipped
+10323,2025-02-19,East,Sprocket,16,3.1,Bo Chen,shipped
+10324,2025-11-24,North,Gadget,19,30.0,Bo Chen,returned
+10325,2025-01-01,Central,Doohickey,9,7.25,Dev Patel,returned
+10326,2025-01-21,South,Doohickey,24,7.25,Dev Patel,shipped
+10327,2025-04-03,Central,Doohickey,12,7.25,Bo Chen,shipped
+10328,2025-02-14,South,Gadget,39,30.0,  ana lima,shipped
+10329,2025-11-10,South,Doohickey,14,7.25,Bo Chen,shipped
+10330,2025-02-03,East,Gizmo,13,54.0,  ana lima,returned
+10331,2025-06-21,North,Sprocket,34,3.1,carla  diaz ,shipped
+10332,2025-03-10,North,Widget,27,12.5,Dev Patel,shipped
+10333,2025-01-19,South,Gadget,37,30.0,carla  diaz ,shipped
+10334,2025-09-24,Central,Gizmo,1,54.0,carla  diaz ,returned
+10335,2025-06-14,North,Widget,23,12.5,Bo Chen,shipped
+10336,2025-09-11,North,Gizmo,19,54.0,  ana lima,shipped
+10337,2025-05-05,Central,Gizmo,9,54.0,  ana lima,shipped
+10338,2025-06-09,South,Gizmo,11,54.0,  ana lima,shipped
+10339,2025-01-10,North,Widget,13,12.5,carla  diaz ,cancelled
+10340,2025-02-22,Central,Sprocket,16,3.1,Dev Patel,shipped
+10341,2025-08-27,North,Gadget,18,30.0,  ana lima,returned
+10342,2025-07-27,North,Doohickey,8,7.25,  ana lima,returned
+10343,2025-12-09,South,Gizmo,15,54.0,Bo Chen,shipped
+10344,2025-11-02,North,Gadget,25,30.0,Dev Patel,returned
+10345,2025-06-23,West,Widget,4,12.5,carla  diaz ,shipped
+10346,2025-10-15,Central,Sprocket,21,3.1,Dev Patel,returned
+10347,2025-12-06,East,Gadget,16,30.0,Dev Patel,shipped
+10348,2025-06-16,Central,Widget,12,12.5,  ana lima,returned
+10349,2025-07-23,South,Widget,9,12.5,Dev Patel,shipped
+10350,2025-05-17,North,Widget,3,12.5,Eve Moss,cancelled
+10351,2025-02-21,Central,Doohickey,3,7.25,Eve Moss,returned
+10352,2025-05-28,West,Widget,16,12.5,  ana lima,shipped
+10353,2025-09-21,North,Gadget,4,30.0,Eve Moss,shipped
+10354,2025-08-14,Central,Sprocket,35,3.1,Bo Chen,shipped
+10355,2025-05-21,West,Doohickey,37,7.25,carla  diaz ,shipped
+10356,2025-12-22,East,Gizmo,30,54.0,Eve Moss,shipped
+10357,2025-10-08,Central,Gadget,24,30.0,Dev Patel,shipped
+10358,2025-06-20,East,Sprocket,2,3.1,Bo Chen,returned
+10359,2025-01-07,West,Gizmo,38,54.0,Dev Patel,shipped
+10360,2025-09-09,East,Gadget,36,30.0,carla  diaz ,shipped
+10361,2025-10-10,North,Doohickey,2,7.25,Bo Chen,shipped
+10362,2025-08-14,North,Sprocket,34,3.1,Dev Patel,shipped
+10363,2025-06-22,South,Gizmo,10,54.0,Dev Patel,shipped
+10364,2025-09-23,Central,Gadget,40,30.0,carla  diaz ,shipped
+10365,2025-01-03,South,Doohickey,27,7.25,  ana lima,returned
+10366,2025-10-20,North,Gizmo,32,54.0,Dev Patel,shipped
+10367,2025-08-20,Central,Gizmo,8,54.0,Dev Patel,shipped
+10368,2025-09-27,East,Doohickey,23,7.25,Dev Patel,shipped
+10369,2025-08-16,North,Doohickey,32,7.25,Dev Patel,returned
+10370,2025-07-13,South,Doohickey,28,7.25,Eve Moss,shipped
+10371,2025-06-16,East,Doohickey,39,7.25,Bo Chen,shipped
+10372,2025-10-17,North,Widget,4,12.5,carla  diaz ,shipped
+10373,2025-08-12,East,Gizmo,35,54.0,Eve Moss,returned
+10374,2025-01-21,West,Sprocket,30,3.1,carla  diaz ,shipped
+10375,2025-04-28,North,Sprocket,5,3.1,Eve Moss,shipped
+10376,2025-03-20,West,Gizmo,36,54.0,Eve Moss,shipped
+10377,2025-10-28,West,Sprocket,29,3.1,Eve Moss,returned
+10378,2025-07-07,South,Widget,24,12.5,carla  diaz ,shipped
+10379,2025-12-20,South,Gizmo,8,54.0,carla  diaz ,returned
+10380,2025-09-19,South,Sprocket,34,3.1,carla  diaz ,shipped
+10381,2025-11-05,South,Sprocket,4,3.1,Eve Moss,cancelled
+10382,2025-06-07,West,Widget,1,12.5,  ana lima,returned
+10383,2025-10-28,East,Widget,26,12.5,  ana lima,shipped
+10384,2025-10-18,South,Gadget,32,30.0,Eve Moss,returned
+10385,2025-07-30,South,Gizmo,37,54.0,Bo Chen,shipped
+10386,2025-01-15,Central,Gadget,33,30.0,  ana lima,shipped
+10387,2025-08-09,West,Gizmo,30,54.0,Eve Moss,shipped
+10388,2025-05-02,Central,Widget,21,12.5,Bo Chen,shipped
+10389,2025-02-02,East,Widget,7,12.5,Eve Moss,shipped
+10390,2025-04-23,West,Gizmo,2,54.0,  ana lima,cancelled
+10391,2025-05-03,West,Widget,4,12.5,Eve Moss,shipped
+10392,2025-01-04,Central,Gadget,12,30.0,carla  diaz ,shipped
+10393,2025-09-11,West,Doohickey,39,7.25,carla  diaz ,shipped
+10394,2025-07-31,West,Gadget,38,30.0,Bo Chen,shipped
+10395,2025-03-29,South,Widget,6,12.5,Bo Chen,shipped
+10396,2025-07-05,East,Widget,26,12.5,Eve Moss,returned
+10397,2025-03-05,East,Sprocket,26,3.1,  ana lima,shipped
+10398,2025-08-28,South,Gizmo,25,54.0,Bo Chen,shipped
+10399,2025-06-24,North,Sprocket,18,3.1,  ana lima,shipped
+10400,2025-10-06,North,Gadget,13,30.0,carla  diaz ,shipped
+10401,2025-03-23,West,Gizmo,30,54.0,Bo Chen,shipped
+10402,2025-06-02,West,Sprocket,38,3.1,Bo Chen,returned
+10403,2025-12-28,South,Gadget,29,30.0,Bo Chen,cancelled
+10404,2025-05-07,Central,Sprocket,24,3.1,Eve Moss,returned
+10405,2025-02-16,South,Gadget,8,30.0,Eve Moss,shipped
+10406,2025-06-09,North,Sprocket,37,3.1,Bo Chen,shipped
+10407,2025-12-06,South,Gadget,21,30.0,Bo Chen,shipped
+10408,2025-04-09,East,Gizmo,33,54.0,carla  diaz ,shipped
+10409,2025-07-24,South,Widget,19,12.5,Bo Chen,shipped
+10410,2025-01-16,South,Sprocket,18,3.1,Bo Chen,shipped
+10411,2025-07-25,North,Sprocket,30,3.1,Bo Chen,shipped
+10412,2025-11-08,East,Gadget,8,30.0,carla  diaz ,shipped
+10413,2025-08-09,North,Sprocket,39,3.1,Bo Chen,shipped
+10414,2025-06-09,West,Gadget,3,30.0,Eve Moss,shipped
+10415,2025-09-24,South,Gizmo,37,54.0,Dev Patel,shipped
+10416,2025-12-02,East,Gizmo,1,54.0,  ana lima,shipped
+10417,2025-12-15,Central,Gizmo,4,54.0,Bo Chen,shipped
+10418,2025-12-22,East,Gadget,6,30.0,Dev Patel,cancelled
+10419,2025-06-28,East,Gadget,34,30.0,  ana lima,shipped
+10420,2025-09-18,East,Sprocket,33,3.1,Dev Patel,shipped
+10421,2025-04-07,Central,Sprocket,9,3.1,Dev Patel,returned
+10422,2025-11-23,South,Doohickey,35,7.25,Bo Chen,shipped
+10423,2025-06-27,North,Gadget,11,30.0,carla  diaz ,shipped
+10424,2025-12-10,South,Doohickey,9,7.25,Dev Patel,shipped
+10425,2025-11-25,Central,Widget,29,12.5,Bo Chen,shipped
+10426,2025-05-04,South,Gadget,38,30.0,Eve Moss,shipped
+10427,2025-11-03,West,Gizmo,11,54.0,Bo Chen,shipped
+10428,2025-07-04,North,Gadget,19,30.0,  ana lima,shipped
+10429,2025-02-26,East,Widget,20,12.5,Bo Chen,shipped
+10430,2025-08-28,South,Widget,21,12.5,Dev Patel,shipped
+10431,2025-01-06,Central,Gadget,5,30.0,  ana lima,shipped
+10432,2025-02-25,East,Widget,37,12.5,carla  diaz ,shipped
+10433,2025-01-05,South,Sprocket,35,3.1,carla  diaz ,shipped
+10434,2025-02-10,Central,Doohickey,17,7.25,Bo Chen,shipped
+10435,2025-07-08,West,Widget,10,12.5,carla  diaz ,returned
+10436,2025-06-17,North,Gadget,20,30.0,Eve Moss,shipped
+10437,2025-10-10,South,Doohickey,24,7.25,Bo Chen,shipped
+10438,2025-10-18,North,Gadget,3,30.0,  ana lima,shipped
+10439,2025-09-13,South,Widget,32,12.5,Dev Patel,shipped
+10440,2025-12-19,Central,Gizmo,6,54.0,Bo Chen,shipped
+10441,2025-08-14,West,Sprocket,6,3.1,  ana lima,shipped
+10442,2025-09-19,North,Doohickey,3,7.25,Eve Moss,shipped
+10443,2025-06-23,North,Widget,33,12.5,Dev Patel,shipped
+10444,2025-01-03,South,Gadget,25,30.0,carla  diaz ,cancelled
+10445,2025-02-13,Central,Doohickey,13,7.25,Dev Patel,returned
+10446,2025-07-25,West,Sprocket,35,3.1,Bo Chen,cancelled
+10447,2025-12-04,North,Widget,22,12.5,Eve Moss,cancelled
+10448,2025-06-03,East,Sprocket,31,3.1,Bo Chen,returned
+10449,2025-12-20,South,Widget,15,12.5,Dev Patel,cancelled
+10450,2025-07-04,Central,Doohickey,38,7.25,Dev Patel,cancelled
+10451,2025-04-27,West,Sprocket,17,3.1,  ana lima,shipped
+10452,2025-11-29,North,Gizmo,15,54.0,carla  diaz ,returned
+10453,2025-08-23,West,Doohickey,15,7.25,Eve Moss,cancelled
+10454,2025-02-11,Central,Widget,38,12.5,Eve Moss,shipped
+10455,2025-09-17,South,Sprocket,33,3.1,Eve Moss,shipped
+10456,2025-10-06,North,Gizmo,30,54.0,Dev Patel,shipped
+10457,2025-07-11,West,Gizmo,6,54.0,Bo Chen,shipped
+10458,2025-01-22,South,Sprocket,4,3.1,carla  diaz ,cancelled
+10459,2025-12-29,West,Gadget,20,30.0,  ana lima,shipped
+10460,2025-07-01,South,Gizmo,37,54.0,  ana lima,shipped
+10461,2025-07-10,East,Widget,8,12.5,Bo Chen,returned
+10462,2025-06-30,West,Doohickey,3,7.25,Eve Moss,returned
+10463,2025-12-12,Central,Doohickey,8,7.25,  ana lima,shipped
+10464,2025-08-14,West,Gadget,2,30.0,Eve Moss,shipped
+10465,2025-04-05,North,Sprocket,5,3.1,carla  diaz ,shipped
+10466,2025-10-03,South,Sprocket,38,3.1,carla  diaz ,shipped
+10467,2025-03-19,North,Sprocket,2,3.1,carla  diaz ,shipped
+10468,2025-11-14,North,Widget,5,12.5,Bo Chen,cancelled
+10469,2025-07-21,West,Sprocket,11,3.1,Dev Patel,cancelled
+10470,2025-09-28,North,Gizmo,24,54.0,carla  diaz ,shipped
+10471,2025-03-28,Central,Gizmo,3,54.0,Bo Chen,shipped
+10472,2025-07-01,Central,Doohickey,30,7.25,Dev Patel,shipped
+10473,2025-01-11,West,Gizmo,22,54.0,Bo Chen,cancelled
+10474,2025-07-16,South,Widget,10,12.5,carla  diaz ,returned
+10475,2025-09-28,East,Doohickey,37,7.25,Eve Moss,shipped
+10476,2025-08-07,Central,Widget,7,12.5,Bo Chen,shipped
+10477,2025-12-15,East,Doohickey,16,7.25,Bo Chen,shipped
+10478,2025-10-09,Central,Doohickey,16,7.25,carla  diaz ,shipped
+10479,2025-09-15,East,Widget,21,12.5,Dev Patel,shipped
+10480,2025-04-16,,Gadget,10,30.0,Bo Chen,shipped
+10481,2025-06-04,West,Sprocket,26,3.1,Eve Moss,cancelled
+10482,2025-05-10,South,Widget,20,12.5,carla  diaz ,returned
+10483,2025-02-10,North,Doohickey,13,7.25,Eve Moss,shipped
+10484,2025-12-20,East,Gizmo,30,54.0,carla  diaz ,shipped
+10485,2025-05-12,East,Sprocket,12,3.1,carla  diaz ,shipped
+10486,2025-01-25,South,Doohickey,2,7.25,Bo Chen,shipped
+10487,2025-04-11,East,Gizmo,33,54.0,  ana lima,shipped
+10488,2025-02-07,Central,Gadget,4,30.0,  ana lima,cancelled
+10489,2025-05-19,South,Doohickey,1,7.25,Bo Chen,shipped
+10490,2025-06-17,North,Doohickey,14,7.25,carla  diaz ,shipped
+10491,2025-03-31,West,Sprocket,40,3.1,carla  diaz ,shipped
+10492,2025-09-11,North,Widget,40,12.5,carla  diaz ,shipped
+10493,2025-06-12,West,Doohickey,1,7.25,  ana lima,shipped
+10494,2025-03-22,West,Widget,40,12.5,carla  diaz ,shipped
+10495,2025-07-03,South,Gadget,34,30.0,  ana lima,shipped
+10496,2025-03-20,Central,Doohickey,38,7.25,Eve Moss,cancelled
+10497,2025-05-13,East,Gizmo,15,54.0,Eve Moss,shipped
+10498,2025-10-14,East,Widget,36,12.5,Dev Patel,returned
+10499,2025-01-05,East,Gizmo,9,54.0,carla  diaz ,shipped
+10500,2025-02-16,South,Doohickey,15,7.25,Dev Patel,cancelled
+10501,2025-09-14,North,Gadget,4,30.0,Eve Moss,shipped
+10502,2025-04-01,Central,Doohickey,24,7.25,Bo Chen,shipped
+10503,2025-08-15,North,Gizmo,23,54.0,Bo Chen,shipped
+10504,2025-04-19,East,Gadget,25,30.0,Dev Patel,shipped
+10505,2025-12-12,North,Widget,5,12.5,Dev Patel,shipped
+10506,2025-07-12,Central,Gadget,25,30.0,Dev Patel,shipped
+10507,2025-12-30,East,Widget,2,12.5,carla  diaz ,shipped
+10508,2025-11-26,South,Doohickey,21,7.25,Dev Patel,shipped
+10509,2025-05-17,Central,Gadget,11,30.0,Dev Patel,shipped
+10510,2025-01-03,East,Doohickey,6,7.25,carla  diaz ,shipped
+10511,2025-08-20,East,Gadget,40,30.0,Eve Moss,shipped
+10512,2025-04-04,East,Gadget,3,30.0,Dev Patel,shipped
+10513,2025-01-05,North,Doohickey,8,7.25,Bo Chen,shipped
+10514,2025-03-28,Central,Gadget,23,30.0,  ana lima,shipped
+10515,2025-06-21,West,Widget,22,12.5,Dev Patel,shipped
+10516,2025-01-20,South,Gizmo,13,54.0,  ana lima,cancelled
+10517,2025-01-11,Central,Gadget,28,30.0,  ana lima,shipped
+10518,2025-03-11,North,Widget,8,12.5,Dev Patel,shipped
+10519,2025-11-21,South,Gadget,35,30.0,Bo Chen,returned
+10520,2025-02-09,Central,Widget,23,12.5,Dev Patel,shipped
+10521,2025-01-08,North,Gadget,18,30.0,Bo Chen,shipped
+10522,2025-07-28,South,Widget,33,12.5,  ana lima,shipped
+10523,2025-12-01,North,Doohickey,21,7.25,  ana lima,shipped
+10524,2025-07-24,East,Gizmo,27,54.0,carla  diaz ,returned
+10525,2025-07-17,West,Sprocket,10,3.1,Dev Patel,shipped
+10526,2025-05-11,South,Widget,39,12.5,Eve Moss,shipped
+10527,2025-11-14,South,Gadget,8,30.0,  ana lima,shipped
+10528,2025-10-09,Central,Sprocket,21,3.1,Dev Patel,shipped
+10529,2025-09-19,North,Gizmo,31,54.0,Dev Patel,returned
+10530,2025-12-31,South,Sprocket,25,3.1,carla  diaz ,returned
+10531,2025-11-18,Central,Doohickey,21,7.25,  ana lima,shipped
+10532,2025-06-28,East,Gizmo,17,54.0,Dev Patel,shipped
+10533,2025-09-28,South,Gizmo,10,54.0,  ana lima,shipped
+10534,2025-12-11,South,Gizmo,24,54.0,Bo Chen,shipped
+10535,2025-07-05,North,Gadget,21,30.0,Dev Patel,shipped
+10536,2025-07-12,West,Widget,10,12.5,carla  diaz ,shipped
+10537,2025-12-06,Central,Gizmo,20,54.0,Dev Patel,shipped
+10538,2025-11-21,West,Doohickey,8,7.25,Dev Patel,shipped
+10539,2025-07-07,South,Gizmo,1,54.0,Bo Chen,shipped
+10540,2025-07-15,East,Gizmo,34,54.0,carla  diaz ,returned
+10541,2025-01-30,North,Gadget,37,30.0,carla  diaz ,shipped
+10542,2025-05-04,East,Gizmo,21,54.0,carla  diaz ,shipped
+10543,2025-04-14,Central,Widget,32,12.5,  ana lima,shipped
+10544,2025-07-12,East,Gizmo,3,54.0,Dev Patel,shipped
+10545,2025-06-30,West,Sprocket,39,3.1,carla  diaz ,cancelled
+10546,2025-07-10,Central,Gadget,13,30.0,Eve Moss,shipped
+10547,2025-07-14,North,Doohickey,6,7.25,Dev Patel,shipped
+10548,2025-10-16,North,Sprocket,7,3.1,Eve Moss,shipped
+10549,2025-02-03,West,Sprocket,31,3.1,Bo Chen,shipped
+10550,2025-04-13,Central,Gadget,1,30.0,Bo Chen,shipped
+10551,2025-08-24,Central,Doohickey,22,7.25,Dev Patel,shipped
+10552,2025-09-12,Central,Widget,1,12.5,  ana lima,shipped
+10553,2025-12-31,West,Gizmo,4,54.0,Bo Chen,shipped
+10554,2025-07-28,West,Gizmo,38,54.0,Bo Chen,shipped
+10555,2025-01-04,East,Doohickey,13,7.25,Eve Moss,returned
+10556,2025-06-10,Central,Doohickey,17,7.25,  ana lima,shipped
+10557,2025-12-15,West,Gizmo,33,54.0,Dev Patel,shipped
+10558,2025-05-12,West,Gadget,28,30.0,Eve Moss,shipped
+10559,2025-08-26,South,Widget,35,12.5,carla  diaz ,cancelled
+10560,2025-08-22,East,Gadget,22,30.0,Bo Chen,returned
+10561,2025-02-04,East,Widget,1,12.5,Eve Moss,cancelled
+10562,2025-08-13,North,Doohickey,18,7.25,Bo Chen,shipped
+10563,2025-08-16,Central,Gizmo,30,54.0,Dev Patel,shipped
+10564,2025-01-26,South,Widget,28,12.5,  ana lima,shipped
+10565,2025-10-15,West,Gizmo,12,54.0,  ana lima,shipped
+10566,2025-10-01,South,Sprocket,19,3.1,Bo Chen,shipped
+10567,2025-02-18,Central,Gadget,7,30.0,Dev Patel,shipped
+10568,2025-12-28,West,Widget,15,12.5,carla  diaz ,shipped
+10569,2025-03-23,North,Gadget,9,30.0,  ana lima,shipped
+10570,2025-03-20,Central,Gadget,21,30.0,Eve Moss,shipped
+10571,2025-12-07,Central,Doohickey,14,7.25,Bo Chen,shipped
+10572,2025-11-25,East,Widget,25,12.5,Bo Chen,returned
+10573,2025-04-05,South,Widget,30,12.5,Bo Chen,shipped
+10574,2025-12-03,North,Widget,23,12.5,  ana lima,returned
+10575,2025-06-28,North,Gizmo,19,54.0,Dev Patel,shipped
+10576,2025-06-05,South,Widget,32,12.5,carla  diaz ,returned
+10577,2025-05-19,South,Widget,9,12.5,Dev Patel,shipped
+10578,2025-11-03,East,Gizmo,3,54.0,Eve Moss,shipped
+10579,2025-01-26,South,Doohickey,10,7.25,carla  diaz ,shipped
+10580,2025-07-06,West,Sprocket,16,3.1,carla  diaz ,shipped
+10581,2025-10-10,Central,Widget,30,12.5,  ana lima,shipped
+10582,2025-01-18,West,Gizmo,30,54.0,  ana lima,cancelled
+10583,2025-10-23,West,Widget,9,12.5,Dev Patel,shipped
+10584,2025-12-06,South,Doohickey,24,7.25,Bo Chen,shipped
+10585,2025-05-14,West,Widget,20,12.5,Bo Chen,shipped
+10586,2025-10-02,South,Widget,32,12.5,carla  diaz ,shipped
+10587,2025-10-02,South,Sprocket,11,3.1,Eve Moss,shipped
+10588,2025-10-12,South,Doohickey,19,7.25,Dev Patel,shipped
+10589,2025-02-18,Central,Gadget,33,30.0,Bo Chen,shipped
+10590,2025-02-14,Central,Sprocket,14,3.1,Bo Chen,shipped
+10591,2025-11-16,North,Doohickey,28,7.25,Dev Patel,shipped
+10592,2025-04-22,North,Gizmo,6,54.0,Eve Moss,cancelled
+10593,2025-11-03,North,Gizmo,16,54.0,  ana lima,shipped
+10594,2025-06-05,South,Widget,40,12.5,Bo Chen,shipped
+10595,2025-07-30,South,Gizmo,1,54.0,carla  diaz ,shipped
+10596,2025-12-14,South,Widget,10,12.5,Eve Moss,shipped
+10597,2025-12-18,South,Gadget,13,30.0,Bo Chen,shipped
+10598,2025-09-27,West,Widget,3,12.5,Dev Patel,shipped
+10599,2025-07-07,North,Gizmo,13,54.0,  ana lima,shipped
+10600,2025-12-11,Central,Doohickey,11,7.25,Dev Patel,shipped
+10601,2025-08-27,East,Gadget,20,30.0,  ana lima,cancelled
+10602,2025-06-03,West,Gadget,25,30.0,Eve Moss,cancelled
+10603,2025-04-29,North,Gizmo,5,54.0,carla  diaz ,cancelled
+10604,2025-10-22,Central,Sprocket,16,3.1,Dev Patel,shipped
+10605,2025-07-27,West,Sprocket,22,3.1,Dev Patel,shipped
+10606,2025-01-03,Central,Doohickey,28,7.25,carla  diaz ,cancelled
+10607,2025-07-30,North,Widget,31,12.5,Dev Patel,shipped
+10608,2025-02-12,East,Gadget,35,30.0,Bo Chen,shipped
+10609,2025-02-15,North,Gizmo,19,54.0,carla  diaz ,shipped
+10610,2025-03-03,West,Sprocket,35,3.1,Bo Chen,shipped
+10611,2025-06-20,South,Sprocket,25,3.1,carla  diaz ,shipped
+10612,2025-07-21,South,Gadget,23,30.0,Eve Moss,shipped
+10613,2025-07-20,Central,Gizmo,13,54.0,Bo Chen,shipped
+10614,2025-10-17,North,Gadget,16,30.0,Dev Patel,shipped
+10615,2025-12-08,North,Doohickey,36,7.25,Eve Moss,shipped
+10616,2025-06-19,North,Sprocket,33,3.1,Eve Moss,shipped
+10617,2025-12-13,East,Doohickey,25,7.25,Eve Moss,shipped
+10618,2025-12-16,East,Sprocket,2,3.1,  ana lima,shipped
+10619,2025-11-07,East,Sprocket,33,3.1,Bo Chen,shipped
+10620,2025-05-19,West,Doohickey,9,7.25,  ana lima,cancelled
+10621,2025-03-30,Central,Gizmo,3,54.0,Dev Patel,shipped
+10622,2025-08-04,East,Gadget,35,30.0,  ana lima,shipped
+10623,2025-12-20,West,Widget,32,12.5,carla  diaz ,shipped
+10624,2025-09-30,Central,Gadget,32,30.0,  ana lima,shipped
+10625,2025-06-07,Central,Gadget,4,30.0,Bo Chen,shipped
+10626,2025-07-16,North,Doohickey,38,7.25,carla  diaz ,shipped
+10627,2025-04-12,East,Gadget,20,30.0,Dev Patel,shipped
+10628,2025-07-21,North,Sprocket,17,3.1,carla  diaz ,shipped
+10629,2025-08-19,North,Doohickey,14,7.25,Eve Moss,shipped
+10630,2025-05-23,East,Gadget,3,30.0,Bo Chen,shipped
+10631,2025-07-20,West,Gizmo,5,54.0,carla  diaz ,shipped
+10632,2025-08-19,East,Gizmo,8,54.0,carla  diaz ,shipped
+10633,2025-11-05,Central,Gizmo,20,54.0,carla  diaz ,shipped
+10634,2025-11-05,North,Gadget,36,30.0,  ana lima,shipped
+10635,2025-11-21,East,Widget,11,12.5,Bo Chen,shipped
+10636,2025-07-20,West,Sprocket,22,3.1,Dev Patel,shipped
+10637,2025-09-24,South,Doohickey,10,7.25,Eve Moss,shipped
+10638,2025-07-31,South,Gadget,22,30.0,  ana lima,shipped
+10639,2025-07-26,South,Gizmo,37,54.0,Dev Patel,shipped
+10640,2025-09-14,South,Gadget,15,30.0,Bo Chen,shipped
+10641,2025-11-28,West,Widget,19,12.5,Bo Chen,shipped
+10642,2025-11-06,East,Gizmo,5,54.0,Eve Moss,shipped
+10643,2025-02-18,South,Gizmo,15,54.0,carla  diaz ,cancelled
+10644,2025-02-06,East,Widget,2,12.5,Eve Moss,shipped
+10645,2025-08-17,North,Gadget,30,30.0,Bo Chen,shipped
+10646,2025-01-17,Central,Sprocket,36,3.1,Eve Moss,shipped
+10647,2025-11-19,West,Widget,15,12.5,carla  diaz ,shipped
+10648,2025-10-12,Central,Gizmo,15,54.0,Bo Chen,shipped
+10649,2025-04-25,Central,Doohickey,35,7.25,  ana lima,shipped
+10650,2025-02-02,East,Gizmo,28,54.0,carla  diaz ,shipped
+10651,2025-07-19,Central,Widget,8,12.5,Dev Patel,cancelled
+10652,2025-09-30,South,Sprocket,4,3.1,carla  diaz ,shipped
+10653,2025-08-09,West,Widget,37,12.5,Bo Chen,cancelled
+10654,2025-04-08,South,Sprocket,22,3.1,Eve Moss,shipped
+10655,2025-01-09,South,Doohickey,5,7.25,Eve Moss,shipped
+10656,2025-12-26,East,Gadget,13,30.0,Eve Moss,shipped
+10657,2025-07-01,Central,Widget,2,12.5,  ana lima,shipped
+10658,2025-11-18,East,Gizmo,36,54.0,carla  diaz ,shipped
+10659,2025-03-31,East,Doohickey,7,7.25,  ana lima,shipped
+10660,2025-02-24,West,Widget,7,12.5,carla  diaz ,shipped
+10661,2025-06-13,West,Sprocket,6,3.1,carla  diaz ,shipped
+10662,2025-09-18,Central,Widget,37,12.5,carla  diaz ,shipped
+10663,2025-09-23,North,Doohickey,13,7.25,carla  diaz ,shipped
+10664,2025-01-07,West,Gadget,9,30.0,Bo Chen,cancelled
+10665,2025-02-14,West,Gizmo,2,54.0,  ana lima,shipped
+10666,2025-06-15,Central,Gadget,35,30.0,  ana lima,returned
+10667,2025-05-05,West,Sprocket,14,3.1,  ana lima,shipped
+10668,2025-03-06,North,Sprocket,7,3.1,Eve Moss,shipped
+10669,2025-02-04,Central,Sprocket,38,3.1,Dev Patel,shipped
+10670,2025-11-29,South,Sprocket,26,3.1,Bo Chen,shipped
+10671,2025-11-03,South,Gizmo,8,54.0,Dev Patel,shipped
+10672,2025-04-25,North,Gadget,26,30.0,Eve Moss,shipped
+10673,2025-01-20,North,Gadget,13,30.0,  ana lima,shipped
+10674,2025-11-23,South,Gadget,3,30.0,Eve Moss,shipped
+10675,2025-01-10,North,Doohickey,10,7.25,Dev Patel,shipped
+10676,2025-03-25,South,Widget,10,12.5,Eve Moss,shipped
+10677,2025-02-06,Central,Widget,25,12.5,  ana lima,returned
+10678,2025-11-10,Central,Widget,36,12.5,Eve Moss,returned
+10679,2025-05-29,North,Widget,35,12.5,Eve Moss,shipped
+10680,2025-09-17,South,Gizmo,2,54.0,Bo Chen,shipped
+10681,2025-02-26,North,Gadget,14,30.0,Dev Patel,shipped
+10682,2025-02-14,Central,Gizmo,23,54.0,  ana lima,shipped
+10683,2025-06-08,East,Widget,18,12.5,carla  diaz ,shipped
+10684,2025-04-09,,Sprocket,37,3.1,carla  diaz ,shipped
+10685,2025-09-24,North,Widget,39,12.5,Bo Chen,shipped
+10686,2025-01-12,Central,Gizmo,14,54.0,  ana lima,shipped
+10687,2025-11-13,West,Gadget,4,30.0,Bo Chen,shipped
+10688,2025-06-28,South,Doohickey,17,7.25,carla  diaz ,shipped
+10689,2025-12-01,South,Widget,29,12.5,Bo Chen,shipped
+10690,2025-01-07,East,Gizmo,18,54.0,Bo Chen,shipped
+10691,2025-06-18,,Doohickey,35,7.25,carla  diaz ,shipped
+10692,2025-02-23,North,Doohickey,35,7.25,Bo Chen,shipped
+10693,2025-10-03,East,Sprocket,24,3.1,  ana lima,shipped
+10694,2025-11-29,South,Gadget,34,30.0,  ana lima,shipped
+10695,2025-04-22,Central,Sprocket,6,3.1,Bo Chen,shipped
+10696,2025-11-09,West,Doohickey,8,7.25,Bo Chen,shipped
+10697,2025-05-12,West,Doohickey,16,7.25,carla  diaz ,shipped
+10698,2025-03-14,East,Gadget,40,30.0,Eve Moss,cancelled
+10699,2025-02-02,West,Widget,20,12.5,  ana lima,returned
+10700,2025-03-14,North,Widget,24,12.5,  ana lima,shipped
+10701,2025-02-21,East,Gizmo,29,54.0,Bo Chen,shipped
+10702,2025-08-24,South,Sprocket,29,3.1,  ana lima,shipped
+10703,2025-04-17,West,Widget,15,12.5,  ana lima,shipped
+10704,2025-02-07,Central,Doohickey,1,7.25,Bo Chen,shipped
+10705,2025-01-24,East,Gizmo,17,54.0,Bo Chen,shipped
+10706,2025-10-19,West,Widget,17,12.5,  ana lima,shipped
+10707,2025-03-08,East,Widget,1,12.5,carla  diaz ,shipped
+10708,2025-07-09,Central,Doohickey,12,7.25,Bo Chen,shipped
+10709,2025-12-06,East,Doohickey,11,7.25,Eve Moss,shipped
+10710,2025-04-25,East,Gadget,25,30.0,  ana lima,shipped
+10711,2025-05-15,East,Sprocket,16,3.1,Dev Patel,shipped
+10712,2025-05-25,West,Widget,24,12.5,Bo Chen,shipped
+10713,2025-10-12,North,Sprocket,8,3.1,Dev Patel,shipped
+10714,2025-03-30,North,Sprocket,32,3.1,Dev Patel,shipped
+10715,2025-02-04,North,Sprocket,8,3.1,Bo Chen,shipped
+10716,2025-01-30,South,Sprocket,22,3.1,Eve Moss,shipped
+10717,2025-07-12,South,Sprocket,37,3.1,Eve Moss,shipped
+10718,2025-03-29,North,Gizmo,16,54.0,Eve Moss,shipped
+10719,2025-05-16,North,Gadget,6,30.0,Dev Patel,shipped
+10720,2025-02-20,North,Gadget,29,30.0,carla  diaz ,shipped
+10721,2025-05-12,North,Widget,31,12.5,Dev Patel,shipped
+10722,2025-10-03,North,Gizmo,31,54.0,  ana lima,shipped
+10723,2025-07-18,South,Gizmo,24,54.0,Bo Chen,shipped
+10724,2025-01-09,East,Widget,12,12.5,Bo Chen,shipped
+10725,2025-08-13,South,Sprocket,3,3.1,carla  diaz ,shipped
+10726,2025-02-03,East,Doohickey,38,7.25,Bo Chen,shipped
+10727,2025-02-03,East,Widget,31,12.5,Bo Chen,returned
+10728,2025-04-09,South,Sprocket,40,3.1,Bo Chen,shipped
+10729,2025-06-14,West,Doohickey,18,7.25,Bo Chen,shipped
+10730,2025-07-11,West,Doohickey,2,7.25,Eve Moss,shipped
+10731,2025-11-07,South,Widget,39,12.5,carla  diaz ,returned
+10732,2025-05-04,West,Gizmo,9,54.0,carla  diaz ,shipped
+10733,2025-03-11,South,Sprocket,9,3.1,Eve Moss,shipped
+10734,2025-02-11,South,Gadget,28,30.0,Bo Chen,shipped
+10735,2025-03-19,East,Sprocket,37,3.1,Bo Chen,shipped
+10736,2025-02-23,North,Sprocket,4,3.1,Dev Patel,shipped
+10737,2025-08-04,East,Widget,12,12.5,Bo Chen,shipped
+10738,2025-08-17,Central,Doohickey,38,7.25,  ana lima,returned
+10739,2025-04-09,East,Gizmo,34,54.0,Eve Moss,cancelled
+10740,2025-12-21,Central,Doohickey,25,7.25,Bo Chen,shipped
+10741,2025-12-13,East,Sprocket,34,3.1,carla  diaz ,shipped
+10742,2025-01-05,West,Gizmo,14,54.0,carla  diaz ,shipped
+10743,2025-08-09,West,Gadget,21,30.0,Bo Chen,shipped
+10744,2025-04-30,West,Gizmo,26,54.0,Bo Chen,shipped
+10745,2025-04-24,West,Sprocket,24,3.1,Bo Chen,shipped
+10746,2025-07-27,North,Widget,33,12.5,Bo Chen,shipped
+10747,2025-10-23,Central,Sprocket,30,3.1,carla  diaz ,shipped
+10748,2025-12-21,East,Sprocket,12,3.1,Dev Patel,shipped
+10749,2025-10-09,East,Sprocket,8,3.1,carla  diaz ,shipped
+10750,2025-11-29,South,Gizmo,24,54.0,carla  diaz ,shipped
+10751,2025-04-12,West,Gizmo,38,54.0,  ana lima,cancelled
+10752,2025-01-15,West,Gizmo,36,54.0,carla  diaz ,shipped
+10753,2025-03-30,North,Gadget,16,30.0,  ana lima,shipped
+10754,2025-02-12,North,Gadget,2,30.0,  ana lima,shipped
+10755,2025-09-25,West,Gadget,22,30.0,  ana lima,shipped
+10756,2025-01-29,West,Sprocket,17,3.1,carla  diaz ,shipped
+10757,2025-11-16,East,Gadget,6,30.0,  ana lima,shipped
+10758,2025-09-09,East,Gadget,22,30.0,Eve Moss,cancelled
+10759,2025-07-17,North,Gizmo,10,54.0,Dev Patel,shipped
+10760,2025-02-18,East,Gadget,5,30.0,Dev Patel,shipped
+10761,2025-11-15,West,Gadget,30,30.0,Bo Chen,shipped
+10762,2025-04-09,West,Gizmo,9,54.0,  ana lima,shipped
+10763,2025-09-14,West,Widget,16,12.5,carla  diaz ,returned
+10764,2025-01-13,North,Doohickey,2,7.25,Bo Chen,shipped
+10765,2025-04-05,West,Gadget,40,30.0,Bo Chen,shipped
+10766,2025-04-26,South,Doohickey,11,7.25,  ana lima,shipped
+10767,2025-06-06,West,Doohickey,21,7.25,Eve Moss,cancelled
+10768,2025-06-16,North,Doohickey,19,7.25,  ana lima,shipped
+10769,2025-04-12,South,Gadget,30,30.0,  ana lima,returned
+10770,2025-06-09,East,Gizmo,31,54.0,Eve Moss,shipped
+10771,2025-09-05,Central,Widget,25,12.5,Dev Patel,returned
+10772,2025-12-31,West,Gadget,21,30.0,Dev Patel,shipped
+10773,2025-01-27,West,Gizmo,21,54.0,Eve Moss,shipped
+10774,2025-10-13,East,Widget,9,12.5,  ana lima,shipped
+10775,2025-12-05,North,Gizmo,20,54.0,  ana lima,shipped
+10776,2025-12-24,North,Gizmo,10,54.0,Dev Patel,shipped
+10777,2025-02-24,East,Widget,9,12.5,Eve Moss,shipped
+10778,2025-03-28,Central,Gadget,39,30.0,Dev Patel,shipped
+10779,2025-05-05,East,Sprocket,24,3.1,  ana lima,returned
+10780,2025-08-31,North,Widget,17,12.5,Dev Patel,shipped
+10781,2025-04-14,East,Gizmo,30,54.0,Dev Patel,shipped
+10782,2025-06-23,West,Gadget,7,30.0,Eve Moss,shipped
+10783,2025-11-12,Central,Doohickey,31,7.25,Bo Chen,shipped
+10784,2025-01-01,South,Doohickey,27,7.25,  ana lima,cancelled
+10785,2025-01-21,North,Doohickey,17,7.25,Eve Moss,shipped
+10786,2025-06-04,East,Gadget,18,30.0,carla  diaz ,shipped
+10787,2025-04-27,West,Sprocket,19,3.1,  ana lima,shipped
+10788,2025-03-19,South,Gizmo,4,54.0,Bo Chen,shipped
+10789,2025-06-07,East,Gizmo,25,54.0,Dev Patel,returned
+10790,2025-06-13,North,Doohickey,23,7.25,Bo Chen,shipped
+10791,2025-06-23,North,Gizmo,36,54.0,Dev Patel,shipped
+10792,2025-02-02,East,Gadget,24,30.0,Bo Chen,shipped
+10793,2025-02-06,North,Widget,15,12.5,carla  diaz ,shipped
+10794,2025-06-09,South,Widget,30,12.5,Dev Patel,shipped
+10795,2025-06-26,Central,Doohickey,31,7.25,carla  diaz ,shipped
+10796,2025-10-28,Central,Doohickey,7,7.25,Eve Moss,returned
+10797,2025-01-07,West,Widget,29,12.5,Dev Patel,shipped
+10798,2025-07-05,South,Gadget,24,30.0,Eve Moss,shipped
+10799,2025-10-19,North,Gizmo,30,54.0,Eve Moss,shipped
+10800,2025-05-29,North,Sprocket,12,3.1,Eve Moss,shipped
+10801,2025-04-23,South,Widget,39,12.5,  ana lima,shipped
+10802,2025-04-14,West,Gadget,5,30.0,Dev Patel,shipped
+10803,2025-09-14,South,Gizmo,32,54.0,Eve Moss,shipped
+10804,2025-04-04,West,Gizmo,36,54.0,Bo Chen,returned
+10805,2025-01-29,Central,Widget,24,12.5,  ana lima,shipped
+10806,2025-03-21,South,Gizmo,33,54.0,Dev Patel,shipped
+10807,2025-03-11,West,Gadget,2,30.0,Dev Patel,shipped
+10808,2025-04-21,East,Gizmo,15,54.0,Dev Patel,shipped
+10809,2025-03-26,North,Widget,1,12.5,carla  diaz ,shipped
+10810,2025-03-31,East,Gizmo,15,54.0,Eve Moss,shipped
+10811,2025-12-31,Central,Gadget,8,30.0,Dev Patel,shipped
+10812,2025-09-08,West,Doohickey,33,7.25,  ana lima,shipped
+10813,2025-03-14,North,Widget,36,12.5,Dev Patel,shipped
+10814,2025-05-06,Central,Gadget,22,30.0,Dev Patel,shipped
+10815,2025-08-12,West,Gadget,23,30.0,Eve Moss,shipped
+10816,2025-04-09,West,Gadget,6,30.0,Bo Chen,shipped
+10817,2025-09-03,East,Gizmo,12,54.0,Dev Patel,cancelled
+10818,2025-09-23,West,Sprocket,18,3.1,Dev Patel,cancelled
+10819,2025-04-30,South,Gizmo,33,54.0,Bo Chen,shipped
+10820,2025-08-06,West,Widget,7,12.5,carla  diaz ,shipped
+10821,2025-01-04,West,Gadget,37,30.0,Eve Moss,shipped
+10822,2025-11-14,Central,Doohickey,26,7.25,Dev Patel,returned
+10823,2025-06-17,South,Widget,24,12.5,Dev Patel,shipped
+10824,2025-07-26,South,Doohickey,36,7.25,Eve Moss,shipped
+10825,2025-06-15,South,Widget,2,12.5,Eve Moss,shipped
+10826,2025-01-11,East,Sprocket,24,3.1,Eve Moss,returned
+10827,2025-05-11,West,Doohickey,8,7.25,carla  diaz ,cancelled
+10828,2025-07-18,East,Gizmo,2,54.0,carla  diaz ,returned
+10829,2025-09-11,East,Widget,22,12.5,carla  diaz ,shipped
+10830,2025-01-31,North,Widget,13,12.5,Bo Chen,shipped
+10831,2025-01-30,East,Gadget,15,30.0,Bo Chen,shipped
+10832,2025-02-15,South,Widget,36,12.5,Eve Moss,shipped
+10833,2025-07-17,South,Sprocket,3,3.1,Dev Patel,shipped
+10834,2025-02-13,South,Gizmo,20,54.0,  ana lima,shipped
+10835,2025-02-27,North,Widget,21,12.5,Bo Chen,shipped
+10836,2025-12-11,South,Gadget,39,30.0,carla  diaz ,shipped
+10837,2025-07-20,North,Doohickey,28,7.25,carla  diaz ,shipped
+10838,2025-03-26,West,Gadget,2,30.0,Bo Chen,shipped
+10839,2025-11-15,North,Doohickey,29,7.25,Eve Moss,shipped
+10840,2025-08-20,Central,Sprocket,37,3.1,  ana lima,shipped
+10841,2025-03-17,East,Gizmo,26,54.0,Eve Moss,returned
+10842,2025-12-19,South,Gizmo,32,54.0,Bo Chen,shipped
+10843,2025-08-01,Central,Gizmo,1,54.0,carla  diaz ,shipped
+10844,2025-09-03,West,Gizmo,27,54.0,carla  diaz ,cancelled
+10845,2025-05-18,East,Gadget,25,30.0,Bo Chen,shipped
+10846,2025-06-12,North,Gizmo,38,54.0,carla  diaz ,returned
+10847,2025-10-21,Central,Doohickey,22,7.25,Bo Chen,shipped
+10848,2025-03-18,North,Doohickey,32,7.25,  ana lima,shipped
+10849,2025-09-17,West,Gizmo,19,54.0,Eve Moss,shipped
+10850,2025-07-12,Central,Widget,9,12.5,  ana lima,shipped
+10851,2025-02-11,West,Gizmo,29,54.0,carla  diaz ,shipped
+10852,2025-04-20,North,Widget,32,12.5,carla  diaz ,shipped
+10853,2025-09-14,East,Doohickey,14,7.25,Eve Moss,shipped
+10854,2025-07-25,East,Gizmo,30,54.0,carla  diaz ,shipped
+10855,2025-01-28,North,Widget,10,12.5,carla  diaz ,returned
+10856,2025-05-13,East,Gadget,25,30.0,Bo Chen,shipped
+10857,2025-02-11,West,Sprocket,2,3.1,  ana lima,shipped
+10858,2025-02-11,West,Gadget,39,30.0,Dev Patel,shipped
+10859,2025-11-27,South,Gizmo,9,54.0,  ana lima,returned
+10860,2025-04-25,East,Doohickey,11,7.25,Bo Chen,shipped
+10861,2025-03-24,East,Doohickey,4,7.25,Bo Chen,cancelled
+10862,2025-11-16,North,Doohickey,25,7.25,Eve Moss,shipped
+10863,2025-06-10,North,Gadget,27,30.0,Dev Patel,shipped
+10864,2025-04-11,West,Gadget,31,30.0,Eve Moss,shipped
+10865,2025-07-27,North,Gizmo,36,54.0,carla  diaz ,shipped
+10866,2025-10-16,West,Sprocket,32,3.1,carla  diaz ,returned
+10867,2025-06-25,Central,Sprocket,22,3.1,Bo Chen,shipped
+10868,2025-10-26,North,Sprocket,9,3.1,Dev Patel,shipped
+10869,2025-06-10,Central,Sprocket,36,3.1,Bo Chen,shipped
+10870,2025-08-22,West,Gadget,8,30.0,carla  diaz ,cancelled
+10871,2025-12-07,West,Doohickey,13,7.25,Eve Moss,shipped
+10872,2025-05-31,Central,Gadget,13,30.0,carla  diaz ,shipped
+10873,2025-04-18,North,Gizmo,27,54.0,  ana lima,shipped
+10874,2025-12-09,Central,Gizmo,8,54.0,Bo Chen,shipped
+10875,2025-05-17,South,Widget,38,12.5,  ana lima,shipped
+10876,2025-12-21,,Widget,21,12.5,Eve Moss,shipped
+10877,2025-01-07,Central,Doohickey,35,7.25,Bo Chen,shipped
+10878,2025-05-17,North,Gadget,14,30.0,  ana lima,returned
+10879,2025-02-04,West,Doohickey,26,7.25,  ana lima,shipped
+10880,2025-08-08,East,Widget,33,12.5,Bo Chen,shipped
+10881,2025-09-30,North,Widget,28,12.5,Eve Moss,shipped
+10882,2025-07-03,East,Doohickey,36,7.25,Bo Chen,shipped
+10883,2025-03-22,Central,Doohickey,10,7.25,Bo Chen,shipped
+10884,2025-09-15,North,Gizmo,11,54.0,carla  diaz ,shipped
+10885,2025-10-06,West,Gizmo,27,54.0,Dev Patel,shipped
+10886,2025-01-03,West,Gadget,9,30.0,Bo Chen,shipped
+10887,2025-07-18,North,Gadget,31,30.0,Eve Moss,shipped
+10888,2025-09-15,South,Widget,4,12.5,Dev Patel,shipped
+10889,2025-05-14,South,Gizmo,13,54.0,  ana lima,shipped
+10890,2025-06-07,East,Widget,6,12.5,Dev Patel,shipped
+10891,2025-08-10,South,Gadget,12,30.0,carla  diaz ,shipped
+10892,2025-01-24,West,Gizmo,11,54.0,Eve Moss,shipped
+10893,2025-06-21,East,Widget,33,12.5,  ana lima,returned
+10894,2025-04-28,Central,Gadget,26,30.0,Bo Chen,shipped
+10895,2025-08-28,,Doohickey,6,7.25,Bo Chen,shipped
+10896,2025-02-14,North,Sprocket,13,3.1,Dev Patel,shipped
+10897,2025-12-05,East,Doohickey,16,7.25,carla  diaz ,shipped
+10898,2025-02-05,West,Widget,27,12.5,Dev Patel,shipped
+10899,2025-11-18,Central,Widget,13,12.5,carla  diaz ,returned
+10900,2025-12-09,East,Sprocket,13,3.1,  ana lima,cancelled
+10901,2025-08-31,East,Sprocket,5,3.1,Eve Moss,shipped
+10902,2025-12-24,West,Sprocket,9,3.1,  ana lima,shipped
+10903,2025-01-28,North,Widget,21,12.5,Bo Chen,shipped
+10904,2025-12-31,South,Doohickey,24,7.25,Dev Patel,shipped
+10905,2025-03-09,West,Sprocket,12,3.1,  ana lima,shipped
+10906,2025-02-28,South,Gadget,17,30.0,  ana lima,shipped
+10907,2025-07-01,North,Gadget,10,30.0,  ana lima,shipped
+10908,2025-08-15,East,Gizmo,36,54.0,Eve Moss,cancelled
+10909,2025-04-15,South,Gizmo,20,54.0,Eve Moss,shipped
+10910,2025-10-14,East,Gadget,23,30.0,Eve Moss,shipped
+10911,2025-09-15,East,Gizmo,33,54.0,Bo Chen,shipped
+10912,2025-05-31,South,Gizmo,3,54.0,Eve Moss,shipped
+10913,2025-12-27,Central,Doohickey,31,7.25,Bo Chen,returned
+10914,2025-05-31,West,Gizmo,35,54.0,carla  diaz ,shipped
+10915,2025-08-20,West,Doohickey,21,7.25,Bo Chen,shipped
+10916,2025-12-01,East,Sprocket,6,3.1,carla  diaz ,shipped
+10917,2025-05-20,East,Sprocket,24,3.1,  ana lima,shipped
+10918,2025-11-08,West,Doohickey,3,7.25,Dev Patel,shipped
+10919,2025-02-25,East,Gadget,22,30.0,Dev Patel,shipped
+10920,2025-05-19,North,Sprocket,24,3.1,Bo Chen,shipped
+10921,2025-05-28,East,Gadget,27,30.0,Dev Patel,shipped
+10922,2025-05-24,South,Gadget,11,30.0,carla  diaz ,shipped
+10923,2025-08-07,North,Doohickey,12,7.25,  ana lima,shipped
+10924,2025-05-20,Central,Doohickey,8,7.25,  ana lima,shipped
+10925,2025-07-19,East,Gizmo,2,54.0,Dev Patel,shipped
+10926,2025-03-06,North,Doohickey,21,7.25,carla  diaz ,cancelled
+10927,2025-12-12,South,Gadget,2,30.0,Eve Moss,shipped
+10928,2025-04-30,North,Doohickey,13,7.25,Bo Chen,cancelled
+10929,2025-06-16,North,Doohickey,3,7.25,Eve Moss,cancelled
+10930,2025-05-02,Central,Widget,30,12.5,  ana lima,shipped
+10931,2025-03-01,East,Sprocket,1,3.1,Bo Chen,shipped
+10932,2025-10-28,West,Gadget,16,30.0,carla  diaz ,shipped
+10933,2025-08-29,Central,Gizmo,20,54.0,carla  diaz ,shipped
+10934,2025-08-25,North,Sprocket,4,3.1,Dev Patel,cancelled
+10935,2025-07-18,Central,Gadget,31,30.0,Eve Moss,shipped
+10936,2025-08-25,West,Doohickey,6,7.25,carla  diaz ,shipped
+10937,2025-07-08,,Widget,6,12.5,Bo Chen,shipped
+10938,2025-09-22,West,Gizmo,19,54.0,carla  diaz ,shipped
+10939,2025-02-28,Central,Widget,34,12.5,Dev Patel,returned
+10940,2025-06-21,South,Gadget,25,30.0,carla  diaz ,returned
+10941,2025-11-13,East,Gizmo,19,54.0,  ana lima,shipped
+10942,2025-03-12,East,Widget,35,12.5,carla  diaz ,shipped
+10943,2025-07-04,South,Doohickey,27,7.25,  ana lima,shipped
+10944,2025-07-04,South,Gadget,35,30.0,Dev Patel,shipped
+10945,2025-01-30,West,Gadget,11,30.0,carla  diaz ,shipped
+10946,2025-10-07,West,Doohickey,3,7.25,Dev Patel,shipped
+10947,2025-12-22,South,Gizmo,5,54.0,Bo Chen,returned
+10948,2025-06-10,Central,Gadget,11,30.0,Eve Moss,returned
+10949,2025-03-10,West,Gadget,40,30.0,  ana lima,shipped
+10950,2025-04-24,Central,Gadget,40,30.0,Eve Moss,shipped
+10951,2025-08-18,South,Gizmo,24,54.0,Dev Patel,shipped
+10952,2025-11-16,North,Widget,6,12.5,Eve Moss,returned
+10953,2025-09-24,East,Gadget,5,30.0,Bo Chen,cancelled
+10954,2025-09-30,West,Gadget,6,30.0,Dev Patel,shipped
+10955,2025-01-14,East,Gadget,22,30.0,Eve Moss,shipped
+10956,2025-03-03,North,Widget,2,12.5,Eve Moss,shipped
+10957,2025-08-14,East,Doohickey,6,7.25,Bo Chen,shipped
+10958,2025-04-27,North,Gizmo,4,54.0,carla  diaz ,returned
+10959,2025-07-15,Central,Sprocket,39,3.1,Bo Chen,shipped
+10960,2025-05-24,West,Sprocket,13,3.1,Bo Chen,returned
+10961,2025-01-24,South,Gadget,20,30.0,Dev Patel,shipped
+10962,2025-06-28,East,Sprocket,30,3.1,Eve Moss,shipped
+10963,2025-03-23,East,Gizmo,26,54.0,Bo Chen,shipped
+10964,2025-04-05,Central,Gadget,10,30.0,Dev Patel,returned
+10965,2025-10-20,South,Gadget,16,30.0,carla  diaz ,shipped
+10966,2025-09-04,East,Doohickey,23,7.25,  ana lima,cancelled
+10967,2025-01-01,South,Gizmo,21,54.0,Dev Patel,shipped
+10968,2025-11-04,South,Doohickey,36,7.25,Eve Moss,shipped
+10969,2025-08-28,East,Gadget,7,30.0,Dev Patel,shipped
+10970,2025-03-30,North,Gadget,10,30.0,Dev Patel,shipped
+10971,2025-05-23,South,Doohickey,28,7.25,Dev Patel,shipped
+10972,2025-10-28,South,Gizmo,11,54.0,Dev Patel,shipped
+10973,2025-04-13,West,Gizmo,7,54.0,  ana lima,cancelled
+10974,2025-06-06,Central,Widget,28,12.5,Bo Chen,cancelled
+10975,2025-07-10,Central,Gadget,12,30.0,carla  diaz ,shipped
+10976,2025-10-09,East,Gadget,10,30.0,carla  diaz ,shipped
+10977,2025-05-08,Central,Widget,4,12.5,Bo Chen,shipped
+10978,2025-04-04,North,Doohickey,17,7.25,Dev Patel,shipped
+10979,2025-07-31,South,Sprocket,24,3.1,Bo Chen,shipped
+10980,2025-08-20,North,Widget,22,12.5,  ana lima,shipped
+10981,2025-06-10,South,Gadget,23,30.0,  ana lima,shipped
+10982,2025-08-02,West,Gizmo,15,54.0,carla  diaz ,returned
+10983,2025-09-01,West,Sprocket,38,3.1,Eve Moss,shipped
+10984,2025-04-21,South,Sprocket,4,3.1,Eve Moss,cancelled
+10985,2025-02-10,Central,Gadget,33,30.0,  ana lima,shipped
+10986,2025-11-20,North,Widget,17,12.5,Dev Patel,shipped
+10987,2025-12-31,South,Sprocket,20,3.1,Dev Patel,shipped
+10988,2025-01-12,West,Gadget,1,30.0,carla  diaz ,shipped
+10989,2025-02-04,Central,Gizmo,15,54.0,carla  diaz ,shipped
+10990,2025-10-07,North,Doohickey,19,7.25,carla  diaz ,shipped
+10991,2025-01-13,North,Widget,5,12.5,carla  diaz ,shipped
+10992,2025-08-01,Central,Gadget,26,30.0,Eve Moss,shipped
+10993,2025-08-16,West,Gizmo,20,54.0,Dev Patel,shipped
+10994,2025-09-03,West,Gadget,13,30.0,carla  diaz ,shipped
+10995,2025-02-26,Central,Sprocket,36,3.1,carla  diaz ,shipped
+10996,2025-07-19,South,Doohickey,10,7.25,Dev Patel,shipped
+10997,2025-03-29,South,Doohickey,39,7.25,Eve Moss,shipped
+10998,2025-08-02,North,Gadget,36,30.0,  ana lima,cancelled
+10999,2025-12-30,East,Sprocket,38,3.1,Dev Patel,shipped
+11000,2025-01-10,West,Widget,20,12.5,Eve Moss,shipped
+11001,2025-01-14,West,Gadget,6,30.0,  ana lima,shipped
+11002,2025-11-06,North,Widget,36,12.5,Bo Chen,shipped
+11003,2025-10-28,West,Doohickey,29,7.25,carla  diaz ,shipped
+11004,2025-06-06,North,Gizmo,35,54.0,Dev Patel,shipped
+11005,2025-12-22,West,Widget,5,12.5,Eve Moss,shipped
+11006,2025-08-12,East,Sprocket,12,3.1,Eve Moss,shipped
+11007,2025-05-21,East,Gizmo,20,54.0,Eve Moss,returned
+11008,2025-06-24,North,Widget,34,12.5,Dev Patel,shipped
+11009,2025-06-07,Central,Doohickey,33,7.25,carla  diaz ,shipped
+11010,2025-05-04,East,Gizmo,39,54.0,Eve Moss,shipped
+11011,2025-10-08,Central,Doohickey,14,7.25,Bo Chen,returned
+11012,2025-07-04,North,Widget,17,12.5,Bo Chen,cancelled
+11013,2025-11-30,West,Gadget,30,30.0,Bo Chen,shipped
+11014,2025-01-23,West,Gadget,34,30.0,Dev Patel,shipped
+11015,2025-12-08,West,Sprocket,13,3.1,carla  diaz ,shipped
+11016,2025-07-22,Central,Sprocket,26,3.1,Eve Moss,shipped
+11017,2025-01-19,East,Gizmo,36,54.0,Dev Patel,shipped
+11018,2025-05-18,Central,Widget,12,12.5,carla  diaz ,shipped
+11019,2025-07-08,East,Sprocket,20,3.1,Eve Moss,shipped
+11020,2025-03-21,South,Gizmo,11,54.0,  ana lima,returned
+11021,2025-09-26,West,Gadget,22,30.0,  ana lima,returned
+11022,2025-02-12,East,Gadget,19,30.0,carla  diaz ,shipped
+11023,2025-08-27,West,Widget,15,12.5,Dev Patel,shipped
+11024,2025-05-10,North,Widget,15,12.5,Dev Patel,cancelled
+11025,2025-12-08,West,Widget,27,12.5,Eve Moss,shipped
+11026,2025-07-10,East,Sprocket,14,3.1,  ana lima,shipped
+11027,2025-12-23,Central,Widget,2,12.5,Eve Moss,shipped
+11028,2025-05-17,South,Sprocket,35,3.1,Dev Patel,shipped
+11029,2025-11-03,North,Gadget,37,30.0,carla  diaz ,shipped
+11030,2025-09-14,Central,Doohickey,21,7.25,  ana lima,shipped
+11031,2025-12-06,East,Widget,17,12.5,carla  diaz ,shipped
+11032,2025-08-28,West,Gizmo,29,54.0,Dev Patel,shipped
+11033,2025-05-08,Central,Widget,12,12.5,  ana lima,shipped
+11034,2025-12-08,South,Gadget,14,30.0,Dev Patel,shipped
+11035,2025-01-30,West,Sprocket,3,3.1,Bo Chen,shipped
+11036,2025-09-04,West,Widget,2,12.5,  ana lima,returned
+11037,2025-01-26,West,Widget,15,12.5,Bo Chen,shipped
+11038,2025-07-22,East,Doohickey,32,7.25,Dev Patel,returned
+11039,2025-08-09,East,Widget,3,12.5,Eve Moss,shipped
+11040,2025-08-05,North,Widget,7,12.5,  ana lima,shipped
+11041,2025-07-13,East,Sprocket,7,3.1,Eve Moss,shipped
+11042,2025-02-03,East,Sprocket,27,3.1,Eve Moss,returned
+11043,2025-07-27,North,Sprocket,32,3.1,  ana lima,shipped
+11044,2025-03-01,Central,Sprocket,39,3.1,  ana lima,shipped
+11045,2025-12-07,North,Doohickey,39,7.25,Dev Patel,shipped
+11046,2025-08-28,South,Sprocket,23,3.1,Eve Moss,shipped
+11047,2025-06-07,Central,Gizmo,4,54.0,carla  diaz ,cancelled
+11048,2025-08-24,Central,Sprocket,2,3.1,Dev Patel,cancelled
+11049,2025-11-21,Central,Gadget,31,30.0,carla  diaz ,shipped
+11050,2025-12-30,North,Doohickey,10,7.25,carla  diaz ,shipped
+11051,2025-05-02,North,Gadget,11,30.0,carla  diaz ,shipped
+11052,2025-10-28,Central,Gizmo,21,54.0,Eve Moss,shipped
+11053,2025-06-27,West,Gadget,34,30.0,Dev Patel,shipped
+11054,2025-01-10,Central,Gadget,19,30.0,carla  diaz ,shipped
+11055,2025-07-23,North,Widget,11,12.5,  ana lima,shipped
+11056,2025-07-14,East,Doohickey,5,7.25,Bo Chen,shipped
+11057,2025-08-24,North,Gizmo,38,54.0,  ana lima,shipped
+11058,2025-06-07,North,Sprocket,14,3.1,Bo Chen,shipped
+11059,2025-08-13,East,Widget,7,12.5,Bo Chen,shipped
+11060,2025-12-17,South,Gadget,21,30.0,Dev Patel,cancelled
+11061,2025-10-05,East,Sprocket,17,3.1,Eve Moss,cancelled
+11062,2025-12-11,South,Doohickey,16,7.25,  ana lima,shipped
+11063,2025-02-20,North,Doohickey,20,7.25,carla  diaz ,shipped
+11064,2025-02-17,South,Gizmo,29,54.0,  ana lima,shipped
+11065,2025-02-16,South,Gadget,5,30.0,  ana lima,shipped
+11066,2025-12-06,South,Widget,16,12.5,Dev Patel,shipped
+11067,2025-06-24,North,Sprocket,2,3.1,Dev Patel,cancelled
+11068,2025-07-05,East,Sprocket,30,3.1,Eve Moss,shipped
+11069,2025-05-25,North,Sprocket,19,3.1,Dev Patel,shipped
+11070,2025-05-25,West,Gadget,21,30.0,Dev Patel,shipped
+11071,2025-03-02,West,Doohickey,40,7.25,  ana lima,cancelled
+11072,2025-05-13,West,Sprocket,17,3.1,Dev Patel,shipped
+11073,2025-04-08,South,Gizmo,33,54.0,Dev Patel,shipped
+11074,2025-10-13,East,Sprocket,25,3.1,  ana lima,shipped
+11075,2025-09-21,South,Sprocket,20,3.1,Dev Patel,shipped
+11076,2025-09-02,West,Sprocket,19,3.1,Eve Moss,cancelled
+11077,2025-01-09,South,Gadget,17,30.0,Eve Moss,shipped
+11078,2025-04-20,Central,Doohickey,32,7.25,carla  diaz ,shipped
+11079,2025-02-15,West,Sprocket,13,3.1,  ana lima,shipped
+11080,2025-07-10,West,Doohickey,13,7.25,Dev Patel,shipped
+11081,2025-04-26,East,Sprocket,25,3.1,  ana lima,returned
+11082,2025-12-05,Central,Widget,29,12.5,Dev Patel,shipped
+11083,2025-10-05,South,Gadget,38,30.0,Eve Moss,shipped
+11084,2025-08-17,West,Doohickey,21,7.25,Dev Patel,shipped
+11085,2025-03-23,Central,Gizmo,14,54.0,  ana lima,shipped
+11086,2025-06-02,South,Widget,16,12.5,Dev Patel,returned
+11087,2025-02-03,Central,Sprocket,5,3.1,  ana lima,shipped
+11088,2025-06-04,West,Widget,10,12.5,Eve Moss,shipped
+11089,2025-03-05,East,Gizmo,28,54.0,Bo Chen,shipped
+11090,2025-07-10,North,Doohickey,26,7.25,carla  diaz ,shipped
+11091,2025-03-23,South,Doohickey,30,7.25,Bo Chen,shipped
+11092,2025-10-15,South,Doohickey,39,7.25,Dev Patel,shipped
+11093,2025-11-24,East,Doohickey,35,7.25,Bo Chen,returned
+11094,2025-06-13,West,Doohickey,15,7.25,Eve Moss,shipped
+11095,2025-04-29,East,Sprocket,20,3.1,Dev Patel,shipped
+11096,2025-09-02,South,Doohickey,23,7.25,Eve Moss,shipped
+11097,2025-10-29,North,Widget,37,12.5,  ana lima,shipped
+11098,2025-11-29,West,Doohickey,14,7.25,Dev Patel,shipped
+11099,2025-06-17,North,Sprocket,31,3.1,Bo Chen,shipped
+11100,2025-11-16,East,Doohickey,9,7.25,Dev Patel,shipped
+11101,2025-04-05,Central,Doohickey,32,7.25,Eve Moss,shipped
+11102,2025-02-19,West,Doohickey,22,7.25,  ana lima,shipped
+11103,2025-05-27,South,Gizmo,12,54.0,Dev Patel,cancelled
+11104,2025-09-21,North,Gadget,20,30.0,carla  diaz ,shipped
+11105,2025-12-04,Central,Doohickey,22,7.25,carla  diaz ,shipped
+11106,2025-04-12,East,Gadget,15,30.0,carla  diaz ,shipped
+11107,2025-01-07,North,Doohickey,20,7.25,carla  diaz ,shipped
+11108,2025-11-23,South,Gadget,24,30.0,  ana lima,shipped
+11109,2025-02-14,South,Gizmo,28,54.0,carla  diaz ,shipped
+11110,2025-09-22,East,Sprocket,24,3.1,Eve Moss,shipped
+11111,2025-10-15,West,Doohickey,40,7.25,carla  diaz ,shipped
+11112,2025-11-08,South,Doohickey,16,7.25,carla  diaz ,shipped
+11113,2025-12-25,South,Gadget,3,30.0,Bo Chen,shipped
+11114,2025-07-11,West,Gizmo,23,54.0,Dev Patel,shipped
+11115,2025-04-07,West,Gadget,34,30.0,Dev Patel,shipped
+11116,2025-03-02,North,Widget,18,12.5,carla  diaz ,returned
+11117,2025-11-15,South,Gizmo,7,54.0,Eve Moss,shipped
+11118,2025-06-21,East,Gadget,14,30.0,Eve Moss,shipped
+11119,2025-01-11,West,Doohickey,14,7.25,carla  diaz ,shipped
+11120,2025-03-02,South,Gadget,35,30.0,Eve Moss,shipped
+11121,2025-03-18,Central,Gadget,7,30.0,carla  diaz ,returned
+11122,2025-02-23,East,Doohickey,6,7.25,Dev Patel,shipped
+11123,2025-05-19,West,Doohickey,30,7.25,Dev Patel,shipped
+11124,2025-04-01,North,Gizmo,13,54.0,Dev Patel,shipped
+11125,2025-12-09,West,Gizmo,13,54.0,  ana lima,shipped
+11126,2025-09-07,South,Gizmo,2,54.0,Eve Moss,cancelled
+11127,2025-10-17,East,Doohickey,2,7.25,Dev Patel,shipped
+11128,2025-04-18,South,Doohickey,30,7.25,Bo Chen,shipped
+11129,2025-07-31,East,Gizmo,9,54.0,Dev Patel,shipped
+11130,2025-02-23,West,Sprocket,4,3.1,Eve Moss,cancelled
+11131,2025-09-09,West,Widget,9,12.5,Dev Patel,returned
+11132,2025-05-23,South,Sprocket,33,3.1,Dev Patel,shipped
+11133,2025-02-20,West,Widget,24,12.5,Eve Moss,returned
+11134,2025-04-21,Central,Gizmo,12,54.0,Eve Moss,shipped
+11135,2025-03-05,South,Doohickey,21,7.25,Bo Chen,shipped
+11136,2025-12-03,North,Widget,31,12.5,Dev Patel,shipped
+11137,2025-10-12,East,Sprocket,14,3.1,Bo Chen,shipped
+11138,2025-10-12,South,Sprocket,3,3.1,carla  diaz ,shipped
+11139,2025-03-02,South,Widget,29,12.5,  ana lima,shipped
+11140,2025-03-17,Central,Gizmo,38,54.0,Eve Moss,shipped
+11141,2025-10-23,Central,Doohickey,1,7.25,Dev Patel,cancelled
+11142,2025-11-18,South,Widget,22,12.5,Dev Patel,shipped
+11143,2025-09-22,Central,Gadget,34,30.0,carla  diaz ,shipped
+11144,2025-02-16,East,Doohickey,20,7.25,Eve Moss,shipped
+11145,2025-03-31,West,Widget,32,12.5,Dev Patel,shipped
+11146,2025-03-19,South,Widget,37,12.5,  ana lima,shipped
+11147,2025-12-09,East,Sprocket,4,3.1,Bo Chen,shipped
+11148,2025-04-30,West,Sprocket,25,3.1,  ana lima,shipped
+11149,2025-03-16,East,Widget,38,12.5,Dev Patel,shipped
+11150,2025-08-31,North,Gadget,29,30.0,Eve Moss,cancelled
+11151,2025-08-04,North,Gadget,38,30.0,  ana lima,returned
+11152,2025-06-25,Central,Widget,15,12.5,Dev Patel,shipped
+11153,2025-09-23,West,Widget,40,12.5,Bo Chen,shipped
+11154,2025-05-09,Central,Doohickey,2,7.25,  ana lima,cancelled
+11155,2025-08-18,Central,Gadget,22,30.0,  ana lima,returned
+11156,2025-11-13,South,Gadget,20,30.0,Eve Moss,returned
+11157,2025-08-17,East,Doohickey,38,7.25,carla  diaz ,shipped
+11158,2025-11-08,East,Doohickey,29,7.25,Bo Chen,shipped
+11159,2025-03-30,South,Sprocket,14,3.1,carla  diaz ,shipped
+11160,2025-07-06,West,Sprocket,26,3.1,Bo Chen,shipped
+11161,2025-12-16,South,Doohickey,34,7.25,carla  diaz ,shipped
+11162,2025-09-20,South,Gadget,24,30.0,Dev Patel,shipped
+11163,2025-05-16,,Gadget,22,30.0,Eve Moss,shipped
+11164,2025-04-19,North,Gadget,17,30.0,  ana lima,shipped
+11165,2025-05-08,West,Gizmo,21,54.0,Eve Moss,shipped
+11166,2025-10-21,North,Doohickey,37,7.25,  ana lima,shipped
+11167,2025-11-19,East,Gizmo,34,54.0,  ana lima,shipped
+11168,2025-06-24,South,Gadget,32,30.0,Eve Moss,shipped
+11169,2025-10-11,North,Doohickey,26,7.25,carla  diaz ,shipped
+11170,2025-05-21,Central,Gadget,21,30.0,carla  diaz ,shipped
+11171,2025-07-15,North,Gadget,6,30.0,Eve Moss,shipped
+11172,2025-11-17,East,Sprocket,18,3.1,Bo Chen,returned
+11173,2025-02-26,East,Gizmo,12,54.0,Eve Moss,shipped
+11174,2025-09-01,East,Gadget,33,30.0,Eve Moss,shipped
+11175,2025-07-10,West,Gizmo,11,54.0,  ana lima,shipped
+11176,2025-01-31,South,Doohickey,2,7.25,Eve Moss,shipped
+11177,2025-12-18,East,Doohickey,7,7.25,Eve Moss,shipped
+11178,2025-03-31,Central,Gadget,19,30.0,carla  diaz ,shipped
+11179,2025-06-05,West,Sprocket,12,3.1,Bo Chen,returned
+11180,2025-07-09,Central,Doohickey,16,7.25,Dev Patel,shipped
+11181,2025-02-18,East,Gizmo,39,54.0,Dev Patel,returned
+11182,2025-05-11,Central,Gizmo,8,54.0,Eve Moss,shipped
+11183,2025-10-03,East,Doohickey,27,7.25,  ana lima,shipped
+11184,2025-03-16,East,Sprocket,21,3.1,  ana lima,shipped
+11185,2025-11-30,East,Widget,23,12.5,carla  diaz ,shipped
+11186,2025-06-14,North,Sprocket,22,3.1,carla  diaz ,shipped
+11187,2025-07-26,North,Doohickey,23,7.25,Eve Moss,shipped
+11188,2025-08-19,Central,Gizmo,38,54.0,carla  diaz ,shipped
+11189,2025-01-21,North,Doohickey,13,7.25,Dev Patel,returned
+11190,2025-07-30,Central,Doohickey,35,7.25,Bo Chen,returned
+11191,2025-12-15,South,Widget,16,12.5,  ana lima,shipped
+11192,2025-04-26,North,Gizmo,16,54.0,  ana lima,shipped
+11193,2025-03-22,West,Gadget,35,30.0,Bo Chen,cancelled
+11194,2025-04-29,West,Sprocket,18,3.1,  ana lima,shipped
+11195,2025-08-12,West,Gizmo,3,54.0,carla  diaz ,cancelled
+11196,2025-12-05,South,Sprocket,37,3.1,Eve Moss,shipped
+11197,2025-01-05,Central,Sprocket,36,3.1,Bo Chen,shipped
+11198,2025-01-24,Central,Doohickey,2,7.25,Dev Patel,shipped
+11199,2025-06-14,North,Widget,37,12.5,Dev Patel,shipped
+11200,2025-08-16,West,Widget,35,12.5,Eve Moss,returned
+11201,2025-04-22,Central,Gizmo,23,54.0,Dev Patel,shipped
+11202,2025-12-31,North,Sprocket,33,3.1,carla  diaz ,shipped
+11203,2025-04-24,South,Gadget,15,30.0,Bo Chen,shipped
+11204,2025-09-28,East,Doohickey,4,7.25,  ana lima,returned
+11205,2025-12-19,Central,Sprocket,20,3.1,Eve Moss,shipped
+11206,2025-07-25,West,Sprocket,30,3.1,carla  diaz ,shipped
+11207,2025-01-15,East,Gizmo,12,54.0,Eve Moss,shipped
+11208,2025-11-09,South,Gadget,18,30.0,carla  diaz ,shipped
+11209,2025-06-28,North,Doohickey,38,7.25,carla  diaz ,shipped
+11210,2025-03-14,East,Doohickey,22,7.25,carla  diaz ,shipped
+11211,2025-06-10,North,Gizmo,30,54.0,Eve Moss,returned
+11212,2025-07-29,North,Widget,24,12.5,Bo Chen,shipped
+11213,2025-10-01,Central,Doohickey,2,7.25,  ana lima,returned
+11214,2025-12-30,North,Doohickey,37,7.25,Eve Moss,cancelled
+11215,2025-01-13,North,Doohickey,23,7.25,Dev Patel,shipped
+11216,2025-01-31,East,Widget,4,12.5,Eve Moss,returned
+11217,2025-02-06,North,Sprocket,39,3.1,carla  diaz ,shipped
+11218,2025-08-23,North,Doohickey,10,7.25,  ana lima,shipped
+11219,2025-06-24,Central,Gadget,18,30.0,Eve Moss,shipped
+11220,2025-10-21,West,Doohickey,40,7.25,Eve Moss,shipped
+11221,2025-10-22,North,Widget,35,12.5,Eve Moss,shipped
+11222,2025-10-30,South,Doohickey,27,7.25,Dev Patel,shipped
+11223,2025-03-07,North,Widget,35,12.5,Bo Chen,cancelled
+11224,2025-07-06,North,Gadget,2,30.0,Eve Moss,shipped
+11225,2025-10-29,East,Sprocket,16,3.1,Bo Chen,shipped
+11226,2025-04-28,North,Gadget,15,30.0,  ana lima,shipped
+11227,2025-06-11,North,Gizmo,21,54.0,Dev Patel,shipped
+11228,2025-07-14,West,Sprocket,11,3.1,carla  diaz ,shipped
+11229,2025-10-15,North,Gizmo,7,54.0,Dev Patel,shipped
+11230,2025-02-12,South,Widget,24,12.5,Bo Chen,shipped
+11231,2025-11-09,West,Sprocket,25,3.1,Bo Chen,shipped
+11232,2025-02-18,West,Gadget,19,30.0,Eve Moss,returned
+11233,2025-11-02,East,Gadget,24,30.0,Bo Chen,shipped
+11234,2025-09-11,West,Gadget,26,30.0,Eve Moss,shipped
+11235,2025-02-03,South,Gadget,23,30.0,carla  diaz ,shipped
+11236,2025-01-01,South,Sprocket,30,3.1,Dev Patel,cancelled
+11237,2025-01-14,Central,Widget,28,12.5,Bo Chen,shipped
+11238,2025-04-18,East,Gadget,27,30.0,carla  diaz ,cancelled
+11239,2025-01-03,Central,Gadget,17,30.0,Bo Chen,shipped
+11240,2025-01-08,North,Gizmo,3,54.0,carla  diaz ,shipped
+11241,2025-08-13,West,Widget,34,12.5,Dev Patel,shipped
+11242,2025-01-19,West,Gizmo,10,54.0,Eve Moss,shipped
+11243,2025-08-28,Central,Doohickey,18,7.25,Eve Moss,shipped
+11244,2025-08-15,North,Doohickey,5,7.25,  ana lima,shipped
+11245,2025-02-16,West,Gizmo,8,54.0,Dev Patel,shipped
+11246,2025-09-30,North,Doohickey,25,7.25,  ana lima,returned
+11247,2025-12-18,West,Gadget,15,30.0,  ana lima,shipped
+11248,2025-03-26,West,Gizmo,37,54.0,Eve Moss,shipped
+11249,2025-03-31,South,Widget,15,12.5,Bo Chen,shipped
+11250,2025-12-07,North,Sprocket,23,3.1,Dev Patel,shipped
+11251,2025-04-14,East,Gadget,34,30.0,  ana lima,shipped
+11252,2025-01-22,West,Gadget,15,30.0,carla  diaz ,shipped
+11253,2025-07-17,South,Gizmo,27,54.0,Eve Moss,shipped
+11254,2025-09-06,East,Widget,35,12.5,  ana lima,shipped
+11255,2025-03-06,North,Gizmo,14,54.0,  ana lima,cancelled
+11256,2025-08-04,South,Gizmo,40,54.0,Eve Moss,shipped
+11257,2025-03-30,South,Doohickey,22,7.25,Dev Patel,returned
+11258,2025-10-04,North,Sprocket,20,3.1,Bo Chen,shipped
+11259,2025-07-07,Central,Gizmo,38,54.0,Eve Moss,returned
+11260,2025-12-03,North,Gadget,8,30.0,Bo Chen,shipped
+11261,2025-10-05,West,Gadget,11,30.0,  ana lima,shipped
+11262,2025-12-18,West,Gadget,1,30.0,carla  diaz ,shipped
+11263,2025-06-17,West,Gadget,17,30.0,carla  diaz ,shipped
+11264,2025-12-06,,Gizmo,39,54.0,Dev Patel,shipped
+11265,2025-09-05,West,Widget,30,12.5,Bo Chen,shipped
+11266,2025-01-03,West,Gizmo,36,54.0,  ana lima,cancelled
+11267,2025-07-13,South,Gizmo,39,54.0,Eve Moss,shipped
+11268,2025-03-01,Central,Gadget,20,30.0,  ana lima,shipped
+11269,2025-05-23,South,Widget,37,12.5,Dev Patel,shipped
+11270,2025-04-30,Central,Sprocket,8,3.1,Dev Patel,shipped
+11271,2025-03-25,West,Widget,34,12.5,Bo Chen,shipped
+11272,2025-09-10,South,Gadget,34,30.0,Bo Chen,shipped
+11273,2025-07-20,South,Gadget,12,30.0,Bo Chen,shipped
+11274,2025-10-30,North,Doohickey,15,7.25,  ana lima,shipped
+11275,2025-11-04,North,Widget,37,12.5,Eve Moss,shipped
+11276,2025-09-29,South,Doohickey,38,7.25,Dev Patel,shipped
+11277,2025-10-04,Central,Sprocket,28,3.1,Eve Moss,shipped
+11278,2025-04-21,North,Gizmo,20,54.0,Bo Chen,shipped
+11279,2025-04-24,South,Sprocket,28,3.1,Dev Patel,shipped
+11280,2025-06-04,West,Sprocket,27,3.1,carla  diaz ,shipped
+11281,2025-09-12,West,Doohickey,3,7.25,Dev Patel,shipped
+11282,2025-06-02,South,Sprocket,35,3.1,carla  diaz ,shipped
+11283,2025-08-16,North,Widget,11,12.5,Dev Patel,shipped
+11284,2025-07-18,East,Gizmo,34,54.0,carla  diaz ,shipped
+11285,2025-05-25,Central,Widget,6,12.5,carla  diaz ,shipped
+11286,2025-01-03,West,Doohickey,32,7.25,Eve Moss,shipped
+11287,2025-07-17,South,Doohickey,26,7.25,carla  diaz ,cancelled
+11288,2025-01-21,Central,Sprocket,37,3.1,Eve Moss,cancelled
+11289,2025-10-01,East,Gadget,3,30.0,Bo Chen,cancelled
+11290,2025-11-26,East,Widget,24,12.5,Dev Patel,shipped
+11291,2025-09-22,East,Gizmo,13,54.0,carla  diaz ,shipped
+11292,2025-10-08,East,Sprocket,12,3.1,Dev Patel,shipped
+11293,2025-12-20,North,Sprocket,27,3.1,Eve Moss,shipped
+11294,2025-04-25,North,Widget,23,12.5,Dev Patel,shipped
+11295,2025-03-06,East,Doohickey,10,7.25,Dev Patel,shipped
+11296,2025-03-19,Central,Gadget,32,30.0,Eve Moss,shipped
+11297,2025-05-15,North,Sprocket,7,3.1,Dev Patel,shipped
+11298,2025-05-30,Central,Gizmo,19,54.0,  ana lima,shipped
+11299,2025-11-12,South,Doohickey,16,7.25,Bo Chen,cancelled
+11300,2025-03-14,South,Sprocket,31,3.1,  ana lima,returned
+11301,2025-06-12,East,Doohickey,19,7.25,  ana lima,shipped
+11302,2025-03-21,West,Gadget,17,30.0,Dev Patel,shipped
+11303,2025-08-19,South,Gadget,33,30.0,Bo Chen,shipped
+11304,2025-04-03,East,Sprocket,34,3.1,Dev Patel,shipped
+11305,2025-02-18,North,Sprocket,40,3.1,Dev Patel,shipped
+11306,2025-04-27,South,Sprocket,15,3.1,  ana lima,shipped
+11307,2025-07-01,North,Widget,25,12.5,Eve Moss,shipped
+11308,2025-02-20,South,Gizmo,35,54.0,Eve Moss,shipped
+11309,2025-03-03,North,Doohickey,21,7.25,  ana lima,shipped
+11310,2025-11-22,South,Widget,17,12.5,Eve Moss,shipped
+11311,2025-05-05,East,Doohickey,8,7.25,Dev Patel,shipped
+11312,2025-11-09,South,Gadget,9,30.0,  ana lima,shipped
+11313,2025-10-21,North,Widget,12,12.5,carla  diaz ,shipped
+11314,2025-11-08,East,Widget,16,12.5,Eve Moss,shipped
+11315,2025-09-17,South,Gizmo,40,54.0,Dev Patel,shipped
+11316,2025-02-10,South,Widget,12,12.5,  ana lima,shipped
+11317,2025-07-02,West,Doohickey,35,7.25,Dev Patel,shipped
+11318,2025-08-20,South,Gizmo,5,54.0,Eve Moss,shipped
+11319,2025-11-05,West,Sprocket,37,3.1,Dev Patel,shipped
+11320,2025-08-31,Central,Widget,21,12.5,Eve Moss,shipped
+11321,2025-10-01,Central,Widget,17,12.5,carla  diaz ,shipped
+11322,2025-03-08,East,Widget,8,12.5,carla  diaz ,returned
+11323,2025-07-02,West,Gadget,32,30.0,Bo Chen,shipped
+11324,2025-02-06,East,Doohickey,16,7.25,carla  diaz ,cancelled
+11325,2025-11-12,North,Widget,20,12.5,carla  diaz ,shipped
+11326,2025-02-15,West,Gadget,24,30.0,Bo Chen,cancelled
+11327,2025-05-12,North,Widget,14,12.5,Eve Moss,shipped
+11328,2025-12-26,West,Gizmo,32,54.0,Eve Moss,shipped
+11329,2025-01-17,Central,Widget,23,12.5,carla  diaz ,shipped
+11330,2025-04-12,North,Sprocket,21,3.1,carla  diaz ,shipped
+11331,2025-05-08,Central,Gizmo,31,54.0,carla  diaz ,shipped
+11332,2025-11-02,North,Sprocket,24,3.1,Dev Patel,cancelled
+11333,2025-08-20,North,Gizmo,3,54.0,Dev Patel,shipped
+11334,2025-03-05,South,Gizmo,3,54.0,carla  diaz ,shipped
+11335,2025-05-18,South,Gizmo,13,54.0,  ana lima,shipped
+11336,2025-12-27,South,Doohickey,12,7.25,Eve Moss,shipped
+11337,2025-02-23,Central,Widget,40,12.5,Dev Patel,shipped
+11338,2025-12-30,East,Gadget,10,30.0,Dev Patel,shipped
+11339,2025-10-05,North,Gadget,5,30.0,Eve Moss,shipped
+11340,2025-10-04,North,Sprocket,21,3.1,Bo Chen,shipped
+11341,2025-12-06,Central,Sprocket,21,3.1,carla  diaz ,shipped
+11342,2025-06-07,Central,Sprocket,18,3.1,Dev Patel,shipped
+11343,2025-07-06,South,Gadget,19,30.0,Dev Patel,shipped
+11344,2025-11-22,West,Doohickey,4,7.25,carla  diaz ,shipped
+11345,2025-01-25,West,Widget,10,12.5,carla  diaz ,cancelled
+11346,2025-10-26,West,Sprocket,14,3.1,Eve Moss,shipped
+11347,2025-10-18,East,Gadget,19,30.0,  ana lima,shipped
+11348,2025-12-02,South,Sprocket,25,3.1,Eve Moss,shipped
+11349,2025-02-06,North,Sprocket,17,3.1,Eve Moss,shipped
+11350,2025-02-28,South,Sprocket,19,3.1,Dev Patel,cancelled
+11351,2025-05-11,East,Doohickey,35,7.25,Bo Chen,shipped
+11352,2025-12-18,Central,Doohickey,5,7.25,Eve Moss,shipped
+11353,2025-01-28,Central,Gizmo,29,54.0,  ana lima,shipped
+11354,2025-04-25,North,Gizmo,32,54.0,carla  diaz ,shipped
+11355,2025-05-22,North,Doohickey,40,7.25,carla  diaz ,shipped
+11356,2025-02-08,North,Widget,23,12.5,carla  diaz ,shipped
+11357,2025-01-27,South,Sprocket,24,3.1,carla  diaz ,cancelled
+11358,2025-08-06,North,Gadget,14,30.0,Dev Patel,shipped
+11359,2025-04-19,,Gizmo,35,54.0,carla  diaz ,returned
+11360,2025-04-07,North,Gizmo,32,54.0,  ana lima,shipped
+11361,2025-10-23,West,Gizmo,1,54.0,Bo Chen,shipped
+11362,2025-03-22,Central,Doohickey,33,7.25,Eve Moss,shipped
+11363,2025-08-28,East,Gadget,13,30.0,Eve Moss,returned
+11364,2025-09-04,East,Gadget,5,30.0,carla  diaz ,shipped
+11365,2025-01-27,West,Doohickey,35,7.25,  ana lima,shipped
+11366,2025-07-18,Central,Widget,12,12.5,carla  diaz ,shipped
+11367,2025-08-24,South,Gizmo,29,54.0,Eve Moss,returned
+11368,2025-04-16,Central,Doohickey,31,7.25,Bo Chen,returned
+11369,2025-01-31,West,Widget,28,12.5,  ana lima,shipped
+11370,2025-09-15,Central,Widget,10,12.5,carla  diaz ,shipped
+11371,2025-09-24,West,Sprocket,21,3.1,Dev Patel,shipped
+11372,2025-06-29,South,Gizmo,9,54.0,Eve Moss,shipped
+11373,2025-06-03,East,Widget,24,12.5,Bo Chen,shipped
+11374,2025-05-24,Central,Doohickey,35,7.25,  ana lima,shipped
+11375,2025-08-22,East,Sprocket,19,3.1,Bo Chen,shipped
+11376,2025-06-01,West,Gizmo,27,54.0,  ana lima,shipped
+11377,2025-12-05,South,Doohickey,40,7.25,Bo Chen,shipped
+11378,2025-03-15,South,Gadget,12,30.0,Dev Patel,cancelled
+11379,2025-08-08,North,Doohickey,5,7.25,Dev Patel,returned
+11380,2025-07-11,North,Sprocket,24,3.1,Dev Patel,shipped
+11381,2025-06-09,West,Widget,5,12.5,carla  diaz ,returned
+11382,2025-02-03,North,Doohickey,14,7.25,Bo Chen,returned
+11383,2025-08-10,East,Gadget,30,30.0,Bo Chen,shipped
+11384,2025-05-18,East,Gadget,19,30.0,Eve Moss,shipped
+11385,2025-12-08,West,Gadget,38,30.0,Bo Chen,shipped
+11386,2025-10-22,North,Gadget,18,30.0,Dev Patel,shipped
+11387,2025-04-18,East,Gizmo,3,54.0,  ana lima,shipped
+11388,2025-03-21,East,Gizmo,4,54.0,  ana lima,returned
+11389,2025-06-06,West,Gadget,12,30.0,Eve Moss,shipped
+11390,2025-09-19,South,Gadget,9,30.0,  ana lima,returned
+11391,2025-08-31,East,Sprocket,8,3.1,Eve Moss,shipped
+11392,2025-10-10,North,Gizmo,27,54.0,Eve Moss,cancelled
+11393,2025-12-03,North,Doohickey,19,7.25,Bo Chen,shipped
+11394,2025-10-04,North,Gizmo,36,54.0,Bo Chen,shipped
+11395,2025-01-12,Central,Gizmo,2,54.0,Dev Patel,shipped
+11396,2025-09-25,North,Gizmo,36,54.0,Dev Patel,shipped
+11397,2025-02-12,North,Sprocket,14,3.1,Dev Patel,shipped
+11398,2025-04-23,Central,Widget,38,12.5,Dev Patel,shipped
+11399,2025-02-12,West,Gadget,31,30.0,Eve Moss,cancelled
+11400,2025-07-08,West,Doohickey,3,7.25,Dev Patel,cancelled
+11401,2025-09-10,Central,Gizmo,16,54.0,carla  diaz ,shipped
+11402,2025-12-14,East,Gadget,34,30.0,  ana lima,cancelled
+11403,2025-08-10,West,Gizmo,26,54.0,carla  diaz ,returned
+11404,2025-05-04,South,Gizmo,3,54.0,  ana lima,shipped
+11405,2025-10-30,South,Gizmo,6,54.0,  ana lima,shipped
+11406,2025-10-11,West,Doohickey,39,7.25,  ana lima,returned
+11407,2025-04-06,Central,Widget,27,12.5,Dev Patel,shipped
+11408,2025-06-30,North,Sprocket,35,3.1,Dev Patel,cancelled
+11409,2025-04-04,Central,Widget,35,12.5,Eve Moss,shipped
+11410,2025-04-06,West,Gadget,10,30.0,Dev Patel,cancelled
+11411,2025-06-04,South,Gizmo,29,54.0,Dev Patel,shipped
+11412,2025-04-25,North,Sprocket,27,3.1,Dev Patel,shipped
+11413,2025-04-20,East,Sprocket,32,3.1,  ana lima,shipped
+11414,2025-02-02,East,Gizmo,11,54.0,Bo Chen,shipped
+11415,2025-01-22,North,Gadget,34,30.0,Bo Chen,returned
+11416,2025-08-16,South,Doohickey,20,7.25,Bo Chen,cancelled
+11417,2025-11-28,North,Widget,34,12.5,  ana lima,returned
+11418,2025-04-03,East,Sprocket,36,3.1,Eve Moss,cancelled
+11419,2025-02-13,South,Gizmo,27,54.0,Bo Chen,shipped
+11420,2025-05-25,Central,Widget,27,12.5,  ana lima,returned
+11421,2025-02-05,North,Gizmo,34,54.0,carla  diaz ,shipped
+11422,2025-12-29,West,Doohickey,5,7.25,Eve Moss,shipped
+11423,2025-11-21,South,Sprocket,1,3.1,carla  diaz ,returned
+11424,2025-01-18,South,Widget,13,12.5,  ana lima,shipped
+11425,2025-12-23,South,Gadget,17,30.0,  ana lima,shipped
+11426,2025-03-08,North,Doohickey,33,7.25,Dev Patel,shipped
+11427,2025-09-11,Central,Sprocket,5,3.1,Bo Chen,shipped
+11428,2025-04-22,Central,Gizmo,11,54.0,Bo Chen,shipped
+11429,2025-06-16,East,Gadget,40,30.0,  ana lima,shipped
+11430,2025-05-27,East,Gizmo,6,54.0,carla  diaz ,shipped
+11431,2025-03-13,Central,Sprocket,38,3.1,carla  diaz ,shipped
+11432,2025-06-18,,Gadget,18,30.0,  ana lima,returned
+11433,2025-03-21,Central,Sprocket,5,3.1,Eve Moss,cancelled
+11434,2025-04-29,West,Doohickey,14,7.25,Bo Chen,cancelled
+11435,2025-10-11,North,Doohickey,18,7.25,carla  diaz ,shipped
+11436,2025-09-18,West,Gizmo,31,54.0,carla  diaz ,cancelled
+11437,2025-03-08,North,Sprocket,11,3.1,Dev Patel,shipped
+11438,2025-05-08,North,Sprocket,5,3.1,carla  diaz ,returned
+11439,2025-10-21,West,Gadget,26,30.0,carla  diaz ,returned
+11440,2025-09-18,Central,Sprocket,32,3.1,Eve Moss,shipped
+11441,2025-12-19,South,Sprocket,22,3.1,carla  diaz ,cancelled
+11442,2025-06-01,Central,Gadget,1,30.0,Dev Patel,shipped
+11443,2025-05-27,West,Doohickey,4,7.25,  ana lima,shipped
+11444,2025-03-07,East,Widget,39,12.5,Dev Patel,shipped
+11445,2025-06-27,Central,Doohickey,29,7.25,Eve Moss,shipped
+11446,2025-02-24,North,Widget,17,12.5,Dev Patel,shipped
+11447,2025-02-08,South,Gizmo,21,54.0,Eve Moss,shipped
+11448,2025-04-27,Central,Widget,16,12.5,carla  diaz ,shipped
+11449,2025-02-17,Central,Sprocket,12,3.1,Bo Chen,shipped
+11450,2025-03-01,North,Widget,36,12.5,  ana lima,shipped
+11451,2025-10-05,South,Doohickey,23,7.25,carla  diaz ,shipped
+11452,2025-11-05,Central,Gizmo,25,54.0,Eve Moss,shipped
+11453,2025-12-18,East,Sprocket,8,3.1,Bo Chen,cancelled
+11454,2025-07-08,North,Gizmo,19,54.0,Eve Moss,shipped
+11455,2025-10-21,North,Widget,31,12.5,carla  diaz ,shipped
+11456,2025-10-29,West,Doohickey,9,7.25,Eve Moss,shipped
+11457,2025-11-22,East,Doohickey,18,7.25,Bo Chen,shipped
+11458,2025-10-02,South,Gadget,24,30.0,  ana lima,shipped
+11459,2025-04-22,West,Doohickey,5,7.25,Bo Chen,shipped
+11460,2025-12-16,East,Gizmo,31,54.0,Eve Moss,shipped
+11461,2025-03-04,East,Gizmo,6,54.0,Bo Chen,cancelled
+11462,2025-11-30,Central,Widget,32,12.5,Bo Chen,shipped
+11463,2025-03-03,North,Sprocket,31,3.1,  ana lima,shipped
+11464,2025-08-06,North,Gadget,38,30.0,  ana lima,shipped
+11465,2025-09-02,West,Doohickey,15,7.25,Dev Patel,shipped
+11466,2025-11-14,South,Gizmo,4,54.0,carla  diaz ,returned
+11467,2025-10-10,Central,Gadget,39,30.0,Dev Patel,shipped
+11468,2025-01-03,Central,Gadget,14,30.0,Dev Patel,shipped
+11469,2025-12-30,Central,Gadget,33,30.0,Eve Moss,shipped
+11470,2025-01-05,West,Gizmo,1,54.0,Eve Moss,shipped
+11471,2025-05-27,East,Widget,27,12.5,carla  diaz ,shipped
+11472,2025-07-10,West,Doohickey,16,7.25,carla  diaz ,returned
+11473,2025-09-25,South,Doohickey,19,7.25,Dev Patel,shipped
+11474,2025-08-13,West,Gadget,39,30.0,Dev Patel,shipped
+11475,2025-04-01,West,Sprocket,33,3.1,carla  diaz ,shipped
+11476,2025-06-24,North,Widget,13,12.5,carla  diaz ,shipped
+11477,2025-05-07,South,Sprocket,27,3.1,Bo Chen,shipped
+11478,2025-05-31,East,Doohickey,2,7.25,Bo Chen,shipped
+11479,2025-10-08,South,Sprocket,1,3.1,  ana lima,shipped
+11480,2025-10-30,West,Doohickey,10,7.25,Eve Moss,shipped
+11481,2025-02-07,South,Gadget,16,30.0,Bo Chen,returned
+11482,2025-01-20,South,Widget,13,12.5,Bo Chen,shipped
+11483,2025-12-07,South,Doohickey,5,7.25,Bo Chen,shipped
+11484,2025-10-06,East,Gizmo,7,54.0,  ana lima,shipped
+11485,2025-03-06,North,Widget,7,12.5,Eve Moss,shipped
+11486,2025-03-21,East,Sprocket,14,3.1,  ana lima,shipped
+11487,2025-10-03,West,Gizmo,17,54.0,Bo Chen,shipped
+11488,2025-11-24,East,Gadget,3,30.0,Dev Patel,shipped
+11489,2025-09-23,South,Widget,37,12.5,carla  diaz ,shipped
+11490,2025-04-07,West,Gizmo,32,54.0,  ana lima,shipped
+11491,2025-04-24,East,Gadget,26,30.0,  ana lima,shipped
+11492,2025-02-13,South,Sprocket,33,3.1,Bo Chen,shipped
+11493,2025-09-12,West,Sprocket,11,3.1,Eve Moss,shipped
+11494,2025-07-27,North,Widget,37,12.5,Bo Chen,shipped
+11495,2025-11-02,Central,Gadget,37,30.0,Eve Moss,shipped
+11496,2025-04-08,Central,Gizmo,39,54.0,Bo Chen,shipped
+11497,2025-11-24,East,Gizmo,32,54.0,carla  diaz ,shipped
+11498,2025-10-01,North,Doohickey,1,7.25,carla  diaz ,shipped
+11499,2025-10-31,North,Sprocket,5,3.1,Eve Moss,shipped
+11500,2025-03-16,East,Gizmo,34,54.0,Bo Chen,shipped
+11501,2025-07-15,East,Gadget,36,30.0,Bo Chen,shipped
+11502,2025-03-01,West,Widget,4,12.5,  ana lima,shipped
+11503,2025-06-15,East,Widget,37,12.5,Eve Moss,shipped
+11504,2025-07-27,North,Gizmo,13,54.0,Bo Chen,cancelled
+11505,2025-04-03,East,Sprocket,4,3.1,Eve Moss,cancelled
+11506,2025-02-27,Central,Gizmo,2,54.0,Dev Patel,returned
+11507,2025-08-28,East,Doohickey,2,7.25,Eve Moss,shipped
+11508,2025-01-29,Central,Doohickey,36,7.25,Dev Patel,shipped
+11509,2025-09-17,South,Sprocket,7,3.1,Dev Patel,shipped
+11510,2025-12-31,North,Sprocket,25,3.1,  ana lima,shipped
+11511,2025-04-09,South,Gizmo,2,54.0,Eve Moss,shipped
+11512,2025-02-20,North,Doohickey,2,7.25,  ana lima,cancelled
+11513,2025-01-18,Central,Widget,29,12.5,  ana lima,shipped
+11514,2025-01-07,South,Doohickey,1,7.25,  ana lima,cancelled
+11515,2025-06-28,West,Gizmo,12,54.0,Eve Moss,shipped
+11516,2025-08-28,East,Gadget,29,30.0,Dev Patel,shipped
+11517,2025-09-02,Central,Widget,18,12.5,Bo Chen,shipped
+11518,2025-01-03,West,Gizmo,32,54.0,Bo Chen,shipped
+11519,2025-05-15,North,Gadget,26,30.0,carla  diaz ,returned
+11520,2025-09-28,Central,Gadget,23,30.0,Dev Patel,returned
+11521,2025-06-21,East,Gizmo,13,54.0,Dev Patel,shipped
+11522,2025-04-19,East,Gizmo,3,54.0,Eve Moss,shipped
+11523,2025-03-11,North,Widget,12,12.5,Dev Patel,shipped
+11524,2025-10-30,Central,Widget,17,12.5,Bo Chen,shipped
+11525,2025-09-07,Central,Widget,38,12.5,  ana lima,shipped
+11526,2025-09-08,East,Widget,27,12.5,Eve Moss,shipped
+11527,2025-07-05,South,Gadget,21,30.0,Dev Patel,shipped
+11528,2025-03-01,South,Sprocket,1,3.1,Dev Patel,cancelled
+11529,2025-02-23,Central,Sprocket,32,3.1,  ana lima,shipped
+11530,2025-01-22,Central,Gizmo,11,54.0,Eve Moss,shipped
+11531,2025-05-17,East,Sprocket,12,3.1,Bo Chen,shipped
+11532,2025-05-02,Central,Doohickey,22,7.25,  ana lima,shipped
+11533,2025-01-26,South,Widget,37,12.5,Bo Chen,shipped
+11534,2025-05-05,South,Gadget,8,30.0,Dev Patel,cancelled
+11535,2025-03-10,South,Gizmo,7,54.0,carla  diaz ,shipped
+11536,2025-12-23,South,Widget,29,12.5,Bo Chen,shipped
+11537,2025-04-12,West,Doohickey,39,7.25,Eve Moss,shipped
+11538,2025-03-13,North,Widget,32,12.5,  ana lima,shipped
+11539,2025-04-10,North,Sprocket,4,3.1,carla  diaz ,cancelled
+11540,2025-05-21,East,Sprocket,23,3.1,  ana lima,shipped
+11541,2025-05-02,North,Gizmo,33,54.0,Eve Moss,cancelled
+11542,2025-10-17,South,Doohickey,10,7.25,  ana lima,shipped
+11543,2025-02-27,North,Sprocket,1,3.1,Eve Moss,shipped
+11544,2025-08-12,East,Doohickey,40,7.25,Eve Moss,shipped
+11545,2025-07-18,East,Gadget,22,30.0,  ana lima,shipped
+11546,2025-03-21,North,Gadget,12,30.0,carla  diaz ,shipped
+11547,2025-08-11,South,Doohickey,32,7.25,Bo Chen,shipped
+11548,2025-05-31,South,Gizmo,34,54.0,Eve Moss,returned
+11549,2025-03-14,West,Widget,29,12.5,  ana lima,shipped
+11550,2025-03-28,Central,Gadget,18,30.0,Eve Moss,returned
+11551,2025-09-06,North,Sprocket,32,3.1,  ana lima,shipped
+11552,2025-10-03,Central,Sprocket,33,3.1,carla  diaz ,shipped
+11553,2025-06-13,North,Sprocket,10,3.1,  ana lima,shipped
+11554,2025-11-21,North,Sprocket,34,3.1,Bo Chen,returned
+11555,2025-11-07,North,Gizmo,22,54.0,Eve Moss,shipped
+11556,2025-03-25,East,Sprocket,1,3.1,carla  diaz ,shipped
+11557,2025-07-20,East,Sprocket,19,3.1,Dev Patel,shipped
+11558,2025-02-18,East,Gadget,15,30.0,Eve Moss,shipped
+11559,2025-02-16,East,Widget,25,12.5,Eve Moss,shipped
+11560,2025-02-05,West,Gizmo,21,54.0,  ana lima,shipped
+11561,2025-03-11,South,Gadget,15,30.0,Dev Patel,cancelled
+11562,2025-05-22,East,Doohickey,34,7.25,Bo Chen,shipped
+11563,2025-07-17,West,Sprocket,35,3.1,carla  diaz ,shipped
+11564,2025-09-11,West,Gadget,40,30.0,  ana lima,shipped
+11565,2025-02-26,West,Gizmo,32,54.0,carla  diaz ,shipped
+11566,2025-07-20,North,Doohickey,19,7.25,carla  diaz ,shipped
+11567,2025-01-24,East,Sprocket,5,3.1,Eve Moss,shipped
+11568,2025-07-13,South,Sprocket,24,3.1,Bo Chen,shipped
+11569,2025-12-14,Central,Doohickey,34,7.25,  ana lima,shipped
+11570,2025-03-14,East,Sprocket,31,3.1,Bo Chen,shipped
+11571,2025-08-30,North,Sprocket,27,3.1,Bo Chen,shipped
+11572,2025-12-24,South,Doohickey,11,7.25,Bo Chen,shipped
+11573,2025-06-03,East,Gizmo,2,54.0,  ana lima,shipped
+11574,2025-12-25,North,Doohickey,19,7.25,  ana lima,shipped
+11575,2025-07-06,East,Gizmo,15,54.0,Dev Patel,shipped
+11576,2025-06-09,Central,Sprocket,29,3.1,Dev Patel,shipped
+11577,2025-05-15,South,Sprocket,7,3.1,Dev Patel,shipped
+11578,2025-04-03,,Doohickey,35,7.25,Dev Patel,returned
+11579,2025-01-20,East,Doohickey,1,7.25,Bo Chen,shipped
+11580,2025-09-07,East,Widget,1,12.5,carla  diaz ,shipped
+11581,2025-08-06,West,Gizmo,36,54.0,Bo Chen,shipped
+11582,2025-10-27,West,Gizmo,31,54.0,carla  diaz ,shipped
+11583,2025-06-29,North,Sprocket,7,3.1,Dev Patel,cancelled
+11584,2025-09-23,North,Gizmo,35,54.0,carla  diaz ,cancelled
+11585,2025-08-18,East,Gadget,26,30.0,  ana lima,shipped
+11586,2025-11-07,Central,Gadget,10,30.0,Bo Chen,returned
+11587,2025-09-07,West,Doohickey,30,7.25,Dev Patel,shipped
+11588,2025-11-02,North,Gadget,25,30.0,Eve Moss,shipped
+11589,2025-09-10,Central,Doohickey,13,7.25,carla  diaz ,shipped
+11590,2025-01-11,South,Doohickey,1,7.25,carla  diaz ,shipped
+11591,2025-08-17,West,Sprocket,25,3.1,Dev Patel,shipped
+11592,2025-06-25,West,Doohickey,19,7.25,carla  diaz ,shipped
+11593,2025-09-18,South,Widget,6,12.5,Eve Moss,shipped
+11594,2025-05-09,West,Gadget,32,30.0,Bo Chen,returned
+11595,2025-07-02,West,Gizmo,12,54.0,  ana lima,shipped
+11596,2025-06-16,North,Gadget,35,30.0,  ana lima,cancelled
+11597,2025-01-17,South,Doohickey,25,7.25,Bo Chen,shipped
+11598,2025-12-12,Central,Gizmo,27,54.0,Eve Moss,shipped
+11599,2025-07-28,West,Gizmo,40,54.0,Eve Moss,shipped
+11600,2025-11-16,Central,Sprocket,12,3.1,  ana lima,cancelled
+11601,2025-04-10,West,Gadget,14,30.0,carla  diaz ,shipped
+11602,2025-09-28,East,Widget,18,12.5,carla  diaz ,shipped
+11603,2025-02-08,East,Sprocket,5,3.1,carla  diaz ,shipped
+11604,2025-08-06,South,Gizmo,19,54.0,  ana lima,shipped
+11605,2025-02-03,North,Gadget,21,30.0,carla  diaz ,shipped
+11606,2025-01-29,South,Widget,26,12.5,Dev Patel,shipped
+11607,2025-09-19,West,Widget,38,12.5,carla  diaz ,shipped
+11608,2025-12-14,East,Sprocket,26,3.1,Eve Moss,shipped
+11609,2025-04-18,East,Doohickey,28,7.25,Dev Patel,shipped
+11610,2025-10-24,South,Sprocket,19,3.1,  ana lima,shipped
+11611,2025-05-03,Central,Widget,32,12.5,Bo Chen,shipped
+11612,2025-06-18,South,Sprocket,36,3.1,carla  diaz ,shipped
+11613,2025-11-17,West,Sprocket,13,3.1,Dev Patel,shipped
+11614,2025-09-26,Central,Sprocket,13,3.1,carla  diaz ,shipped
+11615,2025-05-15,Central,Gadget,26,30.0,Dev Patel,shipped
+11616,2025-07-05,North,Gizmo,16,54.0,Dev Patel,returned
+11617,2025-12-18,North,Widget,39,12.5,  ana lima,shipped
+11618,2025-04-16,North,Sprocket,40,3.1,carla  diaz ,cancelled
+11619,2025-08-18,West,Widget,7,12.5,carla  diaz ,returned
+11620,2025-08-18,North,Gizmo,15,54.0,Bo Chen,shipped
+11621,2025-04-20,Central,Widget,39,12.5,  ana lima,cancelled
+11622,2025-12-18,North,Widget,22,12.5,Bo Chen,shipped
+11623,2025-10-04,North,Widget,9,12.5,Bo Chen,shipped
+11624,2025-05-10,Central,Sprocket,1,3.1,Eve Moss,shipped
+11625,2025-08-26,South,Widget,26,12.5,Bo Chen,shipped
+11626,2025-02-13,East,Gizmo,40,54.0,  ana lima,shipped
+11627,2025-06-19,Central,Gadget,36,30.0,  ana lima,shipped
+11628,2025-07-14,Central,Widget,32,12.5,Bo Chen,shipped
+11629,2025-03-13,East,Widget,14,12.5,Eve Moss,shipped
+11630,2025-12-20,South,Doohickey,23,7.25,Bo Chen,returned
+11631,2025-03-15,East,Widget,19,12.5,carla  diaz ,returned
+11632,2025-02-08,Central,Doohickey,4,7.25,carla  diaz ,shipped
+11633,2025-08-08,North,Gizmo,19,54.0,carla  diaz ,shipped
+11634,2025-10-12,East,Gizmo,7,54.0,Dev Patel,shipped
+11635,2025-02-18,West,Widget,12,12.5,Bo Chen,shipped
+11636,2025-08-01,North,Gizmo,21,54.0,Dev Patel,shipped
+11637,2025-10-12,South,Widget,28,12.5,Eve Moss,cancelled
+11638,2025-12-18,North,Doohickey,2,7.25,carla  diaz ,shipped
+11639,2025-06-11,South,Doohickey,34,7.25,  ana lima,shipped
+11640,2025-09-06,Central,Doohickey,18,7.25,Dev Patel,shipped
+11641,2025-06-02,East,Widget,31,12.5,Eve Moss,returned
+11642,2025-11-30,North,Gizmo,15,54.0,  ana lima,shipped
+11643,2025-07-24,South,Doohickey,25,7.25,  ana lima,shipped
+11644,2025-12-16,Central,Sprocket,35,3.1,  ana lima,cancelled
+11645,2025-12-04,Central,Widget,3,12.5,  ana lima,shipped
+11646,2025-08-31,South,Widget,9,12.5,carla  diaz ,returned
+11647,2025-07-29,North,Sprocket,33,3.1,carla  diaz ,shipped
+11648,2025-10-09,South,Widget,30,12.5,Bo Chen,shipped
+11649,2025-02-24,North,Doohickey,14,7.25,Dev Patel,returned
+11650,2025-07-20,South,Gadget,34,30.0,Eve Moss,shipped
+11651,2025-12-15,West,Gizmo,26,54.0,Eve Moss,shipped
+11652,2025-09-26,North,Sprocket,38,3.1,Dev Patel,shipped
+11653,2025-05-30,North,Widget,40,12.5,Dev Patel,shipped
+11654,2025-06-14,West,Widget,6,12.5,Dev Patel,shipped
+11655,2025-06-27,North,Gadget,17,30.0,carla  diaz ,returned
+11656,2025-01-23,South,Gizmo,21,54.0,Eve Moss,shipped
+11657,2025-01-29,West,Gadget,4,30.0,Eve Moss,shipped
+11658,2025-11-02,South,Sprocket,36,3.1,Eve Moss,shipped
+11659,2025-06-23,North,Doohickey,24,7.25,Dev Patel,shipped
+11660,2025-03-16,West,Gadget,17,30.0,Bo Chen,cancelled
+11661,2025-03-04,East,Widget,38,12.5,Dev Patel,shipped
+11662,2025-10-24,West,Gizmo,21,54.0,Dev Patel,shipped
+11663,2025-01-26,Central,Gadget,11,30.0,Eve Moss,shipped
+11664,2025-11-25,East,Doohickey,38,7.25,  ana lima,shipped
+11665,2025-05-15,West,Doohickey,22,7.25,Eve Moss,shipped
+11666,2025-09-24,South,Gadget,14,30.0,Dev Patel,shipped
+11667,2025-10-19,East,Gadget,1,30.0,  ana lima,shipped
+11668,2025-06-18,Central,Sprocket,6,3.1,Dev Patel,shipped
+11669,2025-11-02,East,Gizmo,9,54.0,  ana lima,shipped
+11670,2025-07-24,North,Sprocket,37,3.1,Bo Chen,shipped
+11671,2025-10-03,East,Sprocket,22,3.1,Eve Moss,shipped
+11672,2025-01-06,Central,Doohickey,7,7.25,Eve Moss,shipped
+11673,2025-02-20,West,Gizmo,29,54.0,Dev Patel,cancelled
+11674,2025-04-10,North,Widget,22,12.5,carla  diaz ,shipped
+11675,2025-04-27,North,Sprocket,15,3.1,  ana lima,cancelled
+11676,2025-05-28,South,Widget,1,12.5,Eve Moss,shipped
+11677,2025-10-29,West,Sprocket,12,3.1,Dev Patel,shipped
+11678,2025-08-08,West,Doohickey,33,7.25,Bo Chen,returned
+11679,2025-10-19,North,Gadget,12,30.0,carla  diaz ,shipped
+11680,2025-03-03,Central,Sprocket,3,3.1,carla  diaz ,shipped
+11681,2025-10-11,East,Widget,15,12.5,  ana lima,shipped
+11682,2025-06-11,South,Sprocket,21,3.1,  ana lima,cancelled
+11683,2025-10-17,West,Doohickey,30,7.25,carla  diaz ,cancelled
+11684,2025-06-25,East,Gadget,11,30.0,Dev Patel,shipped
+11685,2025-09-01,West,Gizmo,8,54.0,carla  diaz ,shipped
+11686,2025-09-26,South,Sprocket,27,3.1,carla  diaz ,shipped
+11687,2025-04-01,West,Sprocket,5,3.1,carla  diaz ,shipped
+11688,2025-04-27,West,Sprocket,29,3.1,  ana lima,shipped
+11689,2025-10-14,,Sprocket,35,3.1,Eve Moss,shipped
+11690,2025-01-21,Central,Gizmo,29,54.0,  ana lima,shipped
+11691,2025-07-15,Central,Widget,18,12.5,Eve Moss,shipped
+11692,2025-01-07,South,Sprocket,29,3.1,  ana lima,shipped
+11693,2025-07-06,North,Gadget,19,30.0,  ana lima,shipped
+11694,2025-11-16,North,Widget,37,12.5,  ana lima,returned
+11695,2025-02-20,North,Doohickey,29,7.25,Dev Patel,shipped
+11696,2025-08-11,East,Gadget,15,30.0,carla  diaz ,shipped
+11697,2025-08-02,South,Widget,8,12.5,Bo Chen,shipped
+11698,2025-06-27,North,Doohickey,34,7.25,carla  diaz ,shipped
+11699,2025-11-14,East,Sprocket,23,3.1,Bo Chen,shipped
+11700,2025-07-07,South,Doohickey,30,7.25,Eve Moss,shipped
+11701,2025-05-19,West,Gadget,35,30.0,Dev Patel,shipped
+11702,2025-06-24,South,Gizmo,37,54.0,Dev Patel,shipped
+11703,2025-11-13,South,Gadget,37,30.0,Dev Patel,shipped
+11704,2025-09-27,East,Widget,28,12.5,Bo Chen,shipped
+11705,2025-06-18,North,Gizmo,4,54.0,Dev Patel,shipped
+11706,2025-01-24,Central,Sprocket,33,3.1,carla  diaz ,shipped
+11707,2025-03-10,Central,Doohickey,30,7.25,Dev Patel,shipped
+11708,2025-07-01,West,Doohickey,39,7.25,Eve Moss,shipped
+11709,2025-01-07,North,Sprocket,8,3.1,Bo Chen,shipped
+11710,2025-02-22,West,Sprocket,19,3.1,  ana lima,shipped
+11711,2025-01-31,West,Widget,21,12.5,Dev Patel,shipped
+11712,2025-06-01,South,Doohickey,28,7.25,  ana lima,shipped
+11713,2025-12-12,South,Doohickey,14,7.25,  ana lima,shipped
+11714,2025-01-28,South,Sprocket,2,3.1,Eve Moss,cancelled
+11715,2025-10-01,West,Gizmo,7,54.0,  ana lima,shipped
+11716,2025-12-11,West,Sprocket,39,3.1,Bo Chen,shipped
+11717,2025-07-31,North,Widget,12,12.5,Dev Patel,shipped
+11718,2025-06-19,West,Gizmo,35,54.0,Dev Patel,shipped
+11719,2025-05-29,Central,Gadget,3,30.0,Eve Moss,shipped
+11720,2025-10-06,North,Gizmo,22,54.0,Bo Chen,shipped
+11721,2025-08-28,West,Gadget,29,30.0,  ana lima,shipped
+11722,2025-05-16,East,Doohickey,15,7.25,Bo Chen,cancelled
+11723,2025-02-26,South,Sprocket,13,3.1,Dev Patel,shipped
+11724,2025-10-26,South,Gadget,4,30.0,  ana lima,shipped
+11725,2025-07-17,Central,Doohickey,28,7.25,  ana lima,returned
+11726,2025-08-21,East,Gadget,37,30.0,  ana lima,returned
+11727,2025-01-23,West,Widget,23,12.5,Dev Patel,shipped
+11728,2025-11-28,West,Gizmo,34,54.0,Bo Chen,shipped
+11729,2025-04-19,East,Sprocket,17,3.1,Dev Patel,shipped
+11730,2025-07-29,East,Gadget,18,30.0,Eve Moss,shipped
+11731,2025-08-13,East,Doohickey,19,7.25,Bo Chen,shipped
+11732,2025-12-16,Central,Gizmo,34,54.0,Bo Chen,returned
+11733,2025-07-31,South,Sprocket,5,3.1,Dev Patel,shipped
+11734,2025-11-06,Central,Gadget,30,30.0,  ana lima,shipped
+11735,2025-08-16,Central,Gadget,27,30.0,Eve Moss,shipped
+11736,2025-09-25,West,Doohickey,7,7.25,carla  diaz ,shipped
+11737,2025-10-13,East,Gadget,27,30.0,carla  diaz ,cancelled
+11738,2025-06-11,West,Gizmo,13,54.0,Bo Chen,shipped
+11739,2025-09-03,West,Widget,30,12.5,Eve Moss,shipped
+11740,2025-10-01,Central,Widget,9,12.5,Eve Moss,shipped
+11741,2025-07-28,West,Gizmo,21,54.0,Bo Chen,returned
+11742,2025-11-18,East,Sprocket,14,3.1,Dev Patel,shipped
+11743,2025-09-10,Central,Doohickey,23,7.25,Eve Moss,shipped
+11744,2025-09-25,West,Sprocket,37,3.1,Eve Moss,cancelled
+11745,2025-05-24,South,Gadget,17,30.0,carla  diaz ,shipped
+11746,2025-05-06,South,Widget,34,12.5,Eve Moss,returned
+11747,2025-02-05,Central,Gadget,12,30.0,Dev Patel,shipped
+11748,2025-12-19,North,Sprocket,19,3.1,carla  diaz ,shipped
+11749,2025-05-02,Central,Sprocket,15,3.1,carla  diaz ,shipped
+11750,2025-03-23,North,Gadget,36,30.0,Eve Moss,shipped
+11751,2025-07-13,South,Gadget,14,30.0,Eve Moss,returned
+11752,2025-04-28,East,Gadget,28,30.0,  ana lima,shipped
+11753,2025-04-03,South,Sprocket,35,3.1,Bo Chen,shipped
+11754,2025-08-09,South,Doohickey,2,7.25,  ana lima,shipped
+11755,2025-09-05,East,Sprocket,26,3.1,Dev Patel,shipped
+11756,2025-08-07,East,Widget,24,12.5,carla  diaz ,returned
+11757,2025-12-21,South,Gadget,5,30.0,Dev Patel,shipped
+11758,2025-03-08,South,Gadget,4,30.0,Bo Chen,returned
+11759,2025-04-23,East,Gizmo,15,54.0,  ana lima,shipped
+11760,2025-04-05,North,Sprocket,9,3.1,Bo Chen,shipped
+11761,2025-04-15,West,Gizmo,30,54.0,  ana lima,shipped
+11762,2025-01-22,East,Sprocket,2,3.1,Eve Moss,shipped
+11763,2025-08-10,South,Sprocket,8,3.1,Dev Patel,shipped
+11764,2025-03-22,East,Gadget,15,30.0,Bo Chen,shipped
+11765,2025-08-12,North,Gadget,12,30.0,Eve Moss,shipped
+11766,2025-11-23,North,Doohickey,11,7.25,carla  diaz ,shipped
+11767,2025-04-02,North,Doohickey,9,7.25,Dev Patel,shipped
+11768,2025-09-21,South,Doohickey,33,7.25,  ana lima,returned
+11769,2025-11-21,South,Widget,27,12.5,carla  diaz ,shipped
+11770,2025-09-08,East,Sprocket,27,3.1,Bo Chen,shipped
+11771,2025-05-19,North,Widget,36,12.5,Dev Patel,shipped
+11772,2025-12-02,East,Widget,40,12.5,Eve Moss,shipped
+11773,2025-02-18,North,Gizmo,20,54.0,Eve Moss,shipped
+11774,2025-10-07,West,Widget,27,12.5,Bo Chen,shipped
+11775,2025-03-02,Central,Doohickey,27,7.25,  ana lima,cancelled
+11776,2025-06-06,West,Gizmo,17,54.0,Eve Moss,shipped
+11777,2025-10-26,West,Gizmo,8,54.0,Dev Patel,shipped
+11778,2025-11-13,North,Doohickey,37,7.25,Dev Patel,shipped
+11779,2025-04-08,North,Gizmo,28,54.0,Eve Moss,shipped
+11780,2025-09-24,East,Gizmo,9,54.0,carla  diaz ,shipped
+11781,2025-05-07,North,Sprocket,27,3.1,Bo Chen,shipped
+11782,2025-06-26,South,Gizmo,13,54.0,  ana lima,shipped
+11783,2025-05-27,Central,Sprocket,26,3.1,carla  diaz ,cancelled
+11784,2025-05-11,East,Gizmo,19,54.0,Dev Patel,shipped
+11785,2025-11-23,West,Gadget,1,30.0,carla  diaz ,cancelled
+11786,2025-12-02,East,Gizmo,36,54.0,  ana lima,shipped
+11787,2025-02-14,East,Widget,18,12.5,Eve Moss,shipped
+11788,2025-02-16,North,Sprocket,20,3.1,Dev Patel,shipped
+11789,2025-07-11,Central,Widget,29,12.5,Eve Moss,cancelled
+11790,2025-04-20,East,Widget,9,12.5,Eve Moss,shipped
+11791,2025-08-18,East,Gizmo,28,54.0,carla  diaz ,shipped
+11792,2025-03-31,Central,Doohickey,18,7.25,carla  diaz ,shipped
+11793,2025-01-01,West,Gizmo,20,54.0,carla  diaz ,cancelled
+11794,2025-10-25,East,Sprocket,2,3.1,carla  diaz ,shipped
+11795,2025-05-27,East,Gizmo,19,54.0,carla  diaz ,shipped
+11796,2025-10-20,North,Gadget,17,30.0,Bo Chen,shipped
+11797,2025-11-11,Central,Doohickey,1,7.25,  ana lima,shipped
+11798,2025-04-09,Central,Gadget,27,30.0,  ana lima,cancelled
+11799,2025-09-09,Central,Widget,31,12.5,Bo Chen,shipped
+11800,2025-10-06,West,Widget,24,12.5,  ana lima,shipped
+11801,2025-10-06,South,Gadget,21,30.0,Dev Patel,shipped
+11802,2025-09-23,North,Doohickey,25,7.25,  ana lima,shipped
+11803,2025-03-16,Central,Doohickey,39,7.25,Dev Patel,cancelled
+11804,2025-12-15,East,Sprocket,21,3.1,carla  diaz ,shipped
+11805,2025-07-09,North,Sprocket,28,3.1,carla  diaz ,shipped
+11806,2025-06-18,Central,Widget,3,12.5,Bo Chen,shipped
+11807,2025-09-13,East,Widget,35,12.5,Dev Patel,returned
+11808,2025-09-04,West,Gizmo,1,54.0,Eve Moss,returned
+11809,2025-04-05,Central,Gizmo,23,54.0,  ana lima,shipped
+11810,2025-01-21,North,Widget,19,12.5,  ana lima,shipped
+11811,2025-08-20,North,Gizmo,16,54.0,Eve Moss,shipped
+11812,2025-10-08,East,Sprocket,40,3.1,  ana lima,shipped
+11813,2025-01-18,East,Sprocket,15,3.1,carla  diaz ,shipped
+11814,2025-07-30,East,Widget,25,12.5,  ana lima,shipped
+11815,2025-04-26,West,Gadget,21,30.0,  ana lima,shipped
+11816,2025-03-16,East,Gizmo,40,54.0,Eve Moss,shipped
+11817,2025-07-31,East,Gadget,23,30.0,Eve Moss,shipped
+11818,2025-10-29,North,Gadget,14,30.0,Eve Moss,returned
+11819,2025-05-28,Central,Gizmo,1,54.0,carla  diaz ,cancelled
+11820,2025-04-22,East,Gizmo,32,54.0,Dev Patel,shipped
+11821,2025-10-27,Central,Sprocket,34,3.1,  ana lima,shipped
+11822,2025-06-06,West,Sprocket,39,3.1,Bo Chen,shipped
+11823,2025-11-27,East,Gizmo,19,54.0,Bo Chen,shipped
+11824,2025-09-04,West,Gadget,9,30.0,carla  diaz ,shipped
+11825,2025-01-20,South,Widget,16,12.5,  ana lima,shipped
+11826,2025-02-06,West,Gizmo,2,54.0,Eve Moss,shipped
+11827,2025-06-30,North,Gadget,33,30.0,Eve Moss,shipped
+11828,2025-11-27,East,Doohickey,9,7.25,Eve Moss,cancelled
+11829,2025-05-22,East,Sprocket,6,3.1,carla  diaz ,shipped
+11830,2025-07-19,West,Widget,16,12.5,carla  diaz ,shipped
+11831,2025-02-14,West,Gadget,35,30.0,Bo Chen,shipped
+11832,2025-03-26,East,Sprocket,2,3.1,  ana lima,shipped
+11833,2025-11-29,North,Gadget,15,30.0,Eve Moss,returned
+11834,2025-05-01,North,Gizmo,12,54.0,carla  diaz ,shipped
+11835,2025-03-23,South,Gizmo,23,54.0,  ana lima,shipped
+11836,2025-11-19,West,Doohickey,10,7.25,  ana lima,shipped
+11837,2025-06-14,West,Doohickey,33,7.25,Bo Chen,shipped
+11838,2025-12-05,Central,Gizmo,32,54.0,Eve Moss,shipped
+11839,2025-07-04,East,Widget,19,12.5,Eve Moss,shipped
+11840,2025-02-24,East,Gadget,13,30.0,  ana lima,shipped
+11841,2025-11-23,East,Gizmo,33,54.0,Bo Chen,shipped
+11842,2025-07-06,Central,Sprocket,33,3.1,Bo Chen,shipped
+11843,2025-03-25,East,Gadget,20,30.0,Bo Chen,cancelled
+11844,2025-04-22,South,Widget,34,12.5,Bo Chen,shipped
+11845,2025-01-06,South,Widget,31,12.5,Eve Moss,shipped
+11846,2025-04-05,West,Gizmo,18,54.0,Eve Moss,shipped
+11847,2025-06-04,North,Gadget,3,30.0,Dev Patel,shipped
+11848,2025-04-14,East,Sprocket,15,3.1,  ana lima,shipped
+11849,2025-06-18,North,Gizmo,38,54.0,  ana lima,shipped
+11850,2025-08-06,East,Sprocket,23,3.1,carla  diaz ,shipped
+11851,2025-11-12,Central,Gizmo,8,54.0,carla  diaz ,shipped
+11852,2025-10-18,West,Gizmo,29,54.0,Eve Moss,shipped
+11853,2025-12-18,Central,Doohickey,6,7.25,carla  diaz ,shipped
+11854,2025-07-16,South,Sprocket,1,3.1,carla  diaz ,shipped
+11855,2025-03-20,West,Doohickey,2,7.25,Dev Patel,shipped
+11856,2025-12-05,East,Widget,7,12.5,carla  diaz ,shipped
+11857,2025-09-21,South,Gadget,38,30.0,Eve Moss,shipped
+11858,2025-03-04,Central,Widget,6,12.5,carla  diaz ,shipped
+11859,2025-11-21,South,Widget,30,12.5,Bo Chen,shipped
+11860,2025-10-26,Central,Sprocket,26,3.1,Dev Patel,shipped
+11861,2025-02-23,South,Doohickey,20,7.25,Bo Chen,shipped
+11862,2025-07-26,West,Doohickey,25,7.25,Eve Moss,shipped
+11863,2025-04-26,West,Doohickey,26,7.25,Bo Chen,shipped
+11864,2025-09-01,South,Sprocket,33,3.1,  ana lima,returned
+11865,2025-12-07,Central,Gizmo,23,54.0,carla  diaz ,cancelled
+11866,2025-02-10,East,Sprocket,25,3.1,Eve Moss,cancelled
+11867,2025-08-14,South,Doohickey,38,7.25,Dev Patel,returned
+11868,2025-09-06,East,Gizmo,24,54.0,Dev Patel,shipped
+11869,2025-08-29,West,Gizmo,8,54.0,  ana lima,cancelled
+11870,2025-09-27,North,Gadget,34,30.0,Eve Moss,shipped
+11871,2025-01-05,West,Gizmo,14,54.0,Bo Chen,returned
+11872,2025-06-25,East,Sprocket,26,3.1,Dev Patel,shipped
+11873,2025-10-17,North,Doohickey,18,7.25,Dev Patel,shipped
+11874,2025-06-14,Central,Gadget,35,30.0,carla  diaz ,shipped
+11875,2025-02-25,North,Doohickey,21,7.25,  ana lima,returned
+11876,2025-09-17,West,Gadget,20,30.0,  ana lima,shipped
+11877,2025-04-26,South,Gizmo,29,54.0,Eve Moss,shipped
+11878,2025-06-10,North,Sprocket,30,3.1,Eve Moss,shipped
+11879,2025-06-05,East,Doohickey,18,7.25,Bo Chen,shipped
+11880,2025-09-24,North,Gizmo,40,54.0,Bo Chen,shipped
+11881,2025-01-04,Central,Doohickey,10,7.25,  ana lima,shipped
+11882,2025-06-25,North,Gizmo,5,54.0,carla  diaz ,cancelled
+11883,2025-09-13,South,Widget,6,12.5,  ana lima,shipped
+11884,2025-05-06,West,Sprocket,15,3.1,  ana lima,returned
+11885,2025-05-22,North,Sprocket,20,3.1,Bo Chen,shipped
+11886,2025-06-05,Central,Sprocket,29,3.1,Dev Patel,shipped
+11887,2025-01-22,East,Widget,27,12.5,Bo Chen,shipped
+11888,2025-05-06,North,Doohickey,11,7.25,  ana lima,shipped
+11889,2025-05-27,Central,Gizmo,18,54.0,carla  diaz ,shipped
+11890,2025-02-25,South,Doohickey,38,7.25,Dev Patel,shipped
+11891,2025-04-07,West,Gadget,36,30.0,carla  diaz ,shipped
+11892,2025-03-04,South,Doohickey,8,7.25,Eve Moss,returned
+11893,2025-09-18,East,Sprocket,33,3.1,carla  diaz ,shipped
+11894,2025-11-03,West,Gizmo,21,54.0,Bo Chen,shipped
+11895,2025-12-01,,Sprocket,16,3.1,Dev Patel,shipped
+11896,2025-12-09,South,Widget,6,12.5,Dev Patel,cancelled
+11897,2025-10-28,East,Gadget,28,30.0,Eve Moss,shipped
+11898,2025-12-15,Central,Widget,21,12.5,Eve Moss,shipped
+11899,2025-01-29,South,Sprocket,33,3.1,  ana lima,shipped
+11900,2025-03-25,North,Gizmo,18,54.0,carla  diaz ,shipped
+11901,2025-08-28,Central,Gizmo,37,54.0,carla  diaz ,shipped
+11902,2025-10-12,South,Widget,26,12.5,Eve Moss,shipped
+11903,2025-07-11,South,Doohickey,37,7.25,Dev Patel,shipped
+11904,2025-06-25,South,Sprocket,15,3.1,carla  diaz ,shipped
+11905,2025-06-24,North,Doohickey,10,7.25,Bo Chen,shipped
+11906,2025-05-06,South,Doohickey,28,7.25,Eve Moss,shipped
+11907,2025-11-14,South,Gadget,28,30.0,Eve Moss,shipped
+11908,2025-05-12,East,Gadget,24,30.0,Bo Chen,shipped
+11909,2025-09-05,Central,Widget,17,12.5,carla  diaz ,shipped
+11910,2025-10-27,North,Widget,9,12.5,Bo Chen,shipped
+11911,2025-07-09,South,Gizmo,1,54.0,carla  diaz ,shipped
+11912,2025-12-20,East,Widget,9,12.5,Eve Moss,shipped
+11913,2025-09-06,West,Doohickey,35,7.25,Eve Moss,shipped
+11914,2025-03-03,South,Gadget,30,30.0,Eve Moss,shipped
+11915,2025-11-29,East,Sprocket,24,3.1,Eve Moss,shipped
+11916,2025-07-22,West,Widget,32,12.5,Bo Chen,shipped
+11917,2025-12-25,South,Widget,28,12.5,Bo Chen,shipped
+11918,2025-03-29,Central,Doohickey,10,7.25,carla  diaz ,cancelled
+11919,2025-08-09,North,Sprocket,22,3.1,Bo Chen,returned
+11920,2025-08-27,Central,Widget,11,12.5,carla  diaz ,shipped
+11921,2025-04-22,East,Doohickey,37,7.25,Eve Moss,returned
+11922,2025-11-05,West,Sprocket,38,3.1,Bo Chen,shipped
+11923,2025-09-29,South,Widget,1,12.5,carla  diaz ,shipped
+11924,2025-04-22,North,Doohickey,13,7.25,Bo Chen,shipped
+11925,2025-02-24,Central,Gadget,5,30.0,carla  diaz ,shipped
+11926,2025-04-04,South,Widget,31,12.5,carla  diaz ,returned
+11927,2025-08-19,North,Doohickey,4,7.25,  ana lima,shipped
+11928,2025-11-23,Central,Gizmo,26,54.0,Bo Chen,shipped
+11929,2025-05-16,West,Widget,10,12.5,Bo Chen,cancelled
+11930,2025-12-03,East,Gizmo,11,54.0,  ana lima,returned
+11931,2025-12-01,Central,Sprocket,18,3.1,Dev Patel,shipped
+11932,2025-01-16,South,Gizmo,4,54.0,Eve Moss,shipped
+11933,2025-01-13,North,Gizmo,8,54.0,  ana lima,returned
+11934,2025-04-29,North,Sprocket,14,3.1,Dev Patel,shipped
+11935,2025-08-15,North,Gadget,13,30.0,Bo Chen,shipped
+11936,2025-10-28,West,Widget,23,12.5,Bo Chen,shipped
+11937,2025-08-02,Central,Sprocket,2,3.1,Eve Moss,shipped
+11938,2025-08-04,South,Widget,37,12.5,carla  diaz ,shipped
+11939,2025-01-07,South,Gizmo,37,54.0,Eve Moss,cancelled
+11940,2025-05-27,South,Gadget,29,30.0,Bo Chen,returned
+11941,2025-07-16,East,Gizmo,16,54.0,Bo Chen,shipped
+11942,2025-12-24,South,Doohickey,21,7.25,  ana lima,returned
+11943,2025-06-30,Central,Gadget,22,30.0,carla  diaz ,shipped
+11944,2025-07-24,South,Widget,12,12.5,Dev Patel,shipped
+11945,2025-04-30,South,Doohickey,38,7.25,carla  diaz ,shipped
+11946,2025-12-09,East,Gadget,22,30.0,Eve Moss,shipped
+11947,2025-08-16,East,Gizmo,4,54.0,Eve Moss,shipped
+11948,2025-02-06,North,Widget,23,12.5,Bo Chen,shipped
+11949,2025-03-30,South,Widget,19,12.5,  ana lima,returned
+11950,2025-06-30,South,Doohickey,17,7.25,carla  diaz ,shipped
+11951,2025-09-30,Central,Sprocket,24,3.1,Bo Chen,returned
+11952,2025-04-27,South,Gizmo,17,54.0,  ana lima,shipped
+11953,2025-01-18,Central,Doohickey,18,7.25,Eve Moss,shipped
+11954,2025-07-21,West,Doohickey,2,7.25,Dev Patel,shipped
+11955,2025-01-26,West,Gadget,7,30.0,  ana lima,returned
+11956,2025-01-15,East,Gadget,39,30.0,  ana lima,shipped
+11957,2025-03-08,North,Sprocket,13,3.1,  ana lima,shipped
+11958,2025-03-23,West,Gizmo,4,54.0,Eve Moss,shipped
+11959,2025-06-22,South,Sprocket,22,3.1,  ana lima,shipped
+11960,2025-08-05,North,Doohickey,9,7.25,carla  diaz ,shipped
+11961,2025-11-01,South,Gadget,14,30.0,Eve Moss,shipped
+11962,2025-10-17,West,Gadget,1,30.0,carla  diaz ,shipped
+11963,2025-06-04,South,Doohickey,29,7.25,Dev Patel,shipped
+11964,2025-02-24,Central,Gizmo,26,54.0,  ana lima,shipped
+11965,2025-11-01,North,Widget,19,12.5,Eve Moss,shipped
+11966,2025-10-13,South,Doohickey,39,7.25,  ana lima,shipped
+11967,2025-06-07,East,Gizmo,37,54.0,Dev Patel,shipped
+11968,2025-08-28,Central,Gadget,1,30.0,Bo Chen,shipped
+11969,2025-10-25,North,Gadget,32,30.0,  ana lima,shipped
+11970,2025-07-11,North,Widget,3,12.5,Bo Chen,shipped
+11971,2025-01-20,Central,Gadget,6,30.0,carla  diaz ,shipped
+11972,2025-11-13,North,Gadget,12,30.0,Bo Chen,shipped
+11973,2025-08-20,West,Widget,21,12.5,Eve Moss,shipped
+11974,2025-10-03,South,Sprocket,9,3.1,Eve Moss,cancelled
+11975,2025-05-11,North,Doohickey,19,7.25,Eve Moss,shipped
+11976,2025-11-14,West,Gizmo,34,54.0,carla  diaz ,returned
+11977,2025-03-09,Central,Gadget,23,30.0,Dev Patel,shipped
+11978,2025-07-15,West,Widget,36,12.5,carla  diaz ,returned
+11979,2025-09-25,South,Gadget,8,30.0,Dev Patel,shipped
+11980,2025-08-06,West,Sprocket,37,3.1,Eve Moss,shipped
+11981,2025-04-13,North,Sprocket,20,3.1,carla  diaz ,shipped
+11982,2025-03-28,East,Gadget,8,30.0,  ana lima,shipped
+11983,2025-01-08,South,Gizmo,16,54.0,Eve Moss,cancelled
+11984,2025-01-10,West,Gadget,4,30.0,Bo Chen,shipped
+11985,2025-05-20,East,Sprocket,16,3.1,  ana lima,cancelled
+11986,2025-02-22,West,Widget,22,12.5,  ana lima,cancelled
+11987,2025-07-05,West,Gadget,12,30.0,  ana lima,shipped
+11988,2025-03-12,South,Gadget,18,30.0,carla  diaz ,shipped
+11989,2025-04-26,Central,Doohickey,37,7.25,carla  diaz ,shipped
+11990,2025-03-26,West,Gizmo,29,54.0,carla  diaz ,shipped
+11991,2025-03-05,Central,Gizmo,7,54.0,Bo Chen,returned
+11992,2025-07-12,West,Sprocket,17,3.1,Bo Chen,returned
+11993,2025-12-31,West,Sprocket,1,3.1,  ana lima,shipped
+11994,2025-01-16,South,Widget,30,12.5,carla  diaz ,shipped
+11995,2025-11-20,North,Sprocket,10,3.1,  ana lima,returned
+11996,2025-09-25,East,Sprocket,9,3.1,Eve Moss,shipped
+11997,2025-08-31,North,Gadget,23,30.0,carla  diaz ,shipped
+11998,2025-03-15,South,Sprocket,27,3.1,Bo Chen,shipped
+11999,2025-10-10,East,Doohickey,27,7.25,Dev Patel,shipped
+12000,2025-03-02,East,Widget,21,12.5,Eve Moss,shipped

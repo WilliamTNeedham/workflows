@@ -1,0 +1,1033 @@
+{
+  "format": "runtime.workflow",
+  "version": 1,
+  "name": "customer_orders",
+  "nodes": [
+    {
+      "id": "n1",
+      "tool": "input",
+      "x": 0,
+      "y": 0,
+      "note": "Orders (JSON lines)",
+      "config": {
+        "path": "data/orders.ndjson"
+      }
+    },
+    {
+      "id": "n2",
+      "tool": "unnest",
+      "x": 260,
+      "y": 0,
+      "note": "Shipping + payment",
+      "config": {
+        "fields": [
+          "shipping",
+          "payment"
+        ],
+        "prefix": true,
+        "separator": "."
+      }
+    },
+    {
+      "id": "n3",
+      "tool": "explode",
+      "x": 520,
+      "y": 0,
+      "note": "One row per line item",
+      "config": {
+        "fields": [
+          "line_items"
+        ],
+        "keep_empty": true,
+        "position": "line_no"
+      }
+    },
+    {
+      "id": "n4",
+      "tool": "unnest",
+      "x": 780,
+      "y": 0,
+      "note": "Line item fields",
+      "config": {
+        "fields": [
+          "line_items"
+        ],
+        "prefix": false
+      }
+    },
+    {
+      "id": "n5",
+      "tool": "formula",
+      "x": 1040,
+      "y": 0,
+      "note": "Revenue, month, weekday",
+      "config": {
+        "formulas": [
+          {
+            "field": "order_date",
+            "type": "Date",
+            "expression": "ToDate([order_date])"
+          },
+          {
+            "field": "line_revenue",
+            "type": "Float64",
+            "expression": "Round([quantity] * [unit_price] * (1 - [discount]), 2)"
+          },
+          {
+            "field": "month",
+            "type": "",
+            "expression": "DateFormat([order_date], '%Y-%m')"
+          },
+          {
+            "field": "quarter",
+            "type": "",
+            "expression": "'Q' + ToString(Quarter([order_date]))"
+          },
+          {
+            "field": "weekday",
+            "type": "",
+            "expression": "DayName([order_date])"
+          },
+          {
+            "field": "weekend",
+            "type": "",
+            "expression": "IsWeekend([order_date])"
+          },
+          {
+            "field": "has_coupon",
+            "type": "",
+            "expression": "NOT IsNull([coupon])"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "tool": "filter",
+      "x": 1300,
+      "y": 0,
+      "note": "Not cancelled",
+      "config": {
+        "mode": "Expression",
+        "expression": "[status] != 'cancelled'"
+      }
+    },
+    {
+      "id": "n7",
+      "tool": "input",
+      "x": 0,
+      "y": 200,
+      "note": "Customers (JSON)",
+      "config": {
+        "path": "data/customers.json"
+      }
+    },
+    {
+      "id": "n8",
+      "tool": "unnest",
+      "x": 260,
+      "y": 200,
+      "note": "Address + contact",
+      "config": {
+        "fields": [
+          "address",
+          "contact"
+        ],
+        "prefix": true,
+        "separator": "."
+      }
+    },
+    {
+      "id": "n9",
+      "tool": "formula",
+      "x": 520,
+      "y": 200,
+      "note": "Tags, email domain",
+      "config": {
+        "formulas": [
+          {
+            "field": "joined",
+            "type": "Date",
+            "expression": "ToDate([joined])"
+          },
+          {
+            "field": "tag_count",
+            "type": "",
+            "expression": "ListLength([tags])"
+          },
+          {
+            "field": "tags_text",
+            "type": "",
+            "expression": "ListJoin([tags], ', ')"
+          },
+          {
+            "field": "is_vip",
+            "type": "",
+            "expression": "ListContains([tags], 'vip')"
+          },
+          {
+            "field": "email_domain",
+            "type": "",
+            "expression": "TextAfter([contact.email], '@')"
+          },
+          {
+            "field": "has_phone",
+            "type": "",
+            "expression": "NOT IsNull([contact.phone])"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "tool": "select",
+      "x": 780,
+      "y": 200,
+      "note": "Customer dimension",
+      "config": {
+        "fields": [
+          {
+            "field": "id",
+            "keep": true,
+            "rename": "customer_id",
+            "type": ""
+          },
+          {
+            "field": "name",
+            "keep": true,
+            "rename": "customer_name",
+            "type": ""
+          },
+          {
+            "field": "segment",
+            "keep": true,
+            "rename": "",
+            "type": ""
+          },
+          {
+            "field": "address.city",
+            "keep": true,
+            "rename": "city",
+            "type": ""
+          },
+          {
+            "field": "address.country",
+            "keep": true,
+            "rename": "country",
+            "type": ""
+          },
+          {
+            "field": "is_vip",
+            "keep": true,
+            "rename": "",
+            "type": ""
+          },
+          {
+            "field": "tag_count",
+            "keep": true,
+            "rename": "",
+            "type": ""
+          },
+          {
+            "field": "tags_text",
+            "keep": true,
+            "rename": "",
+            "type": ""
+          },
+          {
+            "field": "email_domain",
+            "keep": true,
+            "rename": "",
+            "type": ""
+          },
+          {
+            "field": "joined",
+            "keep": true,
+            "rename": "",
+            "type": ""
+          }
+        ],
+        "keep_unlisted": false
+      }
+    },
+    {
+      "id": "n11",
+      "tool": "join",
+      "x": 1560,
+      "y": 100,
+      "note": "Match customers",
+      "config": {
+        "keys": [
+          {
+            "left": "customer_id",
+            "right": "customer_id"
+          }
+        ],
+        "prefix": "Right_"
+      }
+    },
+    {
+      "id": "n12",
+      "tool": "output",
+      "x": 1820,
+      "y": 0,
+      "note": "Orders without a customer",
+      "config": {
+        "path": "output/unmatched_orders.csv"
+      }
+    },
+    {
+      "id": "n13",
+      "tool": "input",
+      "x": 1560,
+      "y": 300,
+      "note": "Products (CSV)",
+      "config": {
+        "path": "data/products.csv"
+      }
+    },
+    {
+      "id": "n14",
+      "tool": "join",
+      "x": 1820,
+      "y": 100,
+      "note": "Add products",
+      "config": {
+        "keys": [
+          {
+            "left": "sku",
+            "right": "sku"
+          }
+        ],
+        "prefix": "Right_"
+      }
+    },
+    {
+      "id": "n15",
+      "tool": "input",
+      "x": 1820,
+      "y": 300,
+      "note": "Countries (Parquet)",
+      "config": {
+        "path": "data/countries.parquet"
+      }
+    },
+    {
+      "id": "n16",
+      "tool": "join",
+      "x": 2080,
+      "y": 100,
+      "note": "Add area + FX rate",
+      "config": {
+        "keys": [
+          {
+            "left": "country",
+            "right": "country"
+          }
+        ],
+        "prefix": "Right_"
+      }
+    },
+    {
+      "id": "n17",
+      "tool": "formula",
+      "x": 2340,
+      "y": 100,
+      "note": "USD revenue + margin",
+      "config": {
+        "formulas": [
+          {
+            "field": "revenue_usd",
+            "type": "Float64",
+            "expression": "Round([line_revenue] * [to_usd], 2)"
+          },
+          {
+            "field": "margin_usd",
+            "type": "Float64",
+            "expression": "Round(([line_revenue] - [unit_cost] * [quantity]) * [to_usd], 2)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n18",
+      "tool": "summarize",
+      "x": 2600,
+      "y": 0,
+      "note": "Revenue by country",
+      "config": {
+        "fields": [
+          {
+            "field": "country",
+            "action": "Group By",
+            "name": ""
+          },
+          {
+            "field": "area",
+            "action": "Group By",
+            "name": ""
+          },
+          {
+            "field": "order_id",
+            "action": "Count Distinct",
+            "name": "orders"
+          },
+          {
+            "field": "revenue_usd",
+            "action": "Sum",
+            "name": "revenue_usd"
+          },
+          {
+            "field": "margin_usd",
+            "action": "Sum",
+            "name": "margin_usd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n19",
+      "tool": "input",
+      "x": 2600,
+      "y": 100,
+      "note": "Targets (Excel)",
+      "config": {
+        "path": "data/targets.xlsx",
+        "sheet": "Targets"
+      }
+    },
+    {
+      "id": "n20",
+      "tool": "join",
+      "x": 2860,
+      "y": 0,
+      "note": "Add annual target",
+      "config": {
+        "keys": [
+          {
+            "left": "country",
+            "right": "country"
+          }
+        ],
+        "prefix": "Right_"
+      }
+    },
+    {
+      "id": "n21",
+      "tool": "formula",
+      "x": 3120,
+      "y": 0,
+      "note": "Target attainment",
+      "config": {
+        "formulas": [
+          {
+            "field": "revenue_usd",
+            "type": "Float64",
+            "expression": "Round([revenue_usd], 2)"
+          },
+          {
+            "field": "margin_usd",
+            "type": "Float64",
+            "expression": "Round([margin_usd], 2)"
+          },
+          {
+            "field": "attainment_pct",
+            "type": "Float64",
+            "expression": "Round([revenue_usd] / [annual_target] * 100, 1)"
+          },
+          {
+            "field": "status",
+            "type": "",
+            "expression": "IF [attainment_pct] >= 100 THEN 'Above target' ELSEIF [attainment_pct] >= 50 THEN 'On the way' ELSE 'Behind' ENDIF"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n22",
+      "tool": "sort",
+      "x": 3380,
+      "y": 0,
+      "note": "Best first",
+      "config": {
+        "fields": [
+          {
+            "field": "attainment_pct",
+            "order": "Descending"
+          }
+        ],
+        "nulls_last": true
+      }
+    },
+    {
+      "id": "n23",
+      "tool": "output",
+      "x": 3640,
+      "y": 0,
+      "note": "Revenue vs target (Excel)",
+      "config": {
+        "path": "output/revenue_vs_target.xlsx",
+        "sheet": "Targets"
+      }
+    },
+    {
+      "id": "n24",
+      "tool": "cross_tab",
+      "x": 2600,
+      "y": 200,
+      "note": "Country by segment",
+      "config": {
+        "group": [
+          "country"
+        ],
+        "header": "segment",
+        "value": "revenue_usd",
+        "method": "Sum"
+      }
+    },
+    {
+      "id": "n25",
+      "tool": "multi_field_formula",
+      "x": 2860,
+      "y": 200,
+      "note": "Round to cents",
+      "config": {
+        "fields": [
+          "Consumer",
+          "Corporate",
+          "Home Office"
+        ],
+        "expression": "Round([_CurrentField_], 2)",
+        "output": "Replace the fields",
+        "type": ""
+      }
+    },
+    {
+      "id": "n26",
+      "tool": "output",
+      "x": 3120,
+      "y": 200,
+      "note": "Segment grid (CSV)",
+      "config": {
+        "path": "output/revenue_country_by_segment.csv"
+      }
+    },
+    {
+      "id": "n27",
+      "tool": "summarize",
+      "x": 2600,
+      "y": 300,
+      "note": "Revenue by product",
+      "config": {
+        "fields": [
+          {
+            "field": "product_name",
+            "action": "Group By",
+            "name": ""
+          },
+          {
+            "field": "category",
+            "action": "Group By",
+            "name": ""
+          },
+          {
+            "field": "quantity",
+            "action": "Sum",
+            "name": "units"
+          },
+          {
+            "field": "revenue_usd",
+            "action": "Sum",
+            "name": "revenue_usd"
+          },
+          {
+            "field": "margin_usd",
+            "action": "Sum",
+            "name": "margin_usd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n28",
+      "tool": "sort",
+      "x": 2860,
+      "y": 300,
+      "note": "Best sellers first",
+      "config": {
+        "fields": [
+          {
+            "field": "revenue_usd",
+            "order": "Descending"
+          }
+        ],
+        "nulls_last": true
+      }
+    },
+    {
+      "id": "n29",
+      "tool": "sample",
+      "x": 3120,
+      "y": 300,
+      "note": "Top 10",
+      "config": {
+        "mode": "First N",
+        "n": 10,
+        "seed": 1
+      }
+    },
+    {
+      "id": "n30",
+      "tool": "multi_field_formula",
+      "x": 3380,
+      "y": 300,
+      "note": "Round to cents",
+      "config": {
+        "fields": [
+          "revenue_usd",
+          "margin_usd"
+        ],
+        "expression": "Round([_CurrentField_], 2)",
+        "output": "Replace the fields",
+        "type": ""
+      }
+    },
+    {
+      "id": "n31",
+      "tool": "output",
+      "x": 3640,
+      "y": 300,
+      "note": "Top products (CSV)",
+      "config": {
+        "path": "output/top_products.csv"
+      }
+    },
+    {
+      "id": "n32",
+      "tool": "summarize",
+      "x": 2600,
+      "y": 400,
+      "note": "Per customer",
+      "config": {
+        "fields": [
+          {
+            "field": "customer_id",
+            "action": "Group By",
+            "name": ""
+          },
+          {
+            "field": "customer_name",
+            "action": "Group By",
+            "name": ""
+          },
+          {
+            "field": "country",
+            "action": "Group By",
+            "name": ""
+          },
+          {
+            "field": "segment",
+            "action": "Group By",
+            "name": ""
+          },
+          {
+            "field": "order_id",
+            "action": "Count Distinct",
+            "name": "orders"
+          },
+          {
+            "field": "revenue_usd",
+            "action": "Sum",
+            "name": "revenue_usd"
+          },
+          {
+            "field": "order_date",
+            "action": "Max",
+            "name": "last_order"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n33",
+      "tool": "formula",
+      "x": 2860,
+      "y": 400,
+      "note": "Customer tier",
+      "config": {
+        "formulas": [
+          {
+            "field": "revenue_usd",
+            "type": "Float64",
+            "expression": "Round([revenue_usd], 2)"
+          },
+          {
+            "field": "tier",
+            "type": "",
+            "expression": "IF [revenue_usd] >= 1500 THEN 'gold' ELSEIF [revenue_usd] >= 500 THEN 'silver' ELSE 'bronze' ENDIF"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n34",
+      "tool": "json_build",
+      "x": 3120,
+      "y": 400,
+      "note": "Stats as a JSON object",
+      "config": {
+        "fields": [
+          "orders",
+          "revenue_usd",
+          "tier",
+          "last_order"
+        ],
+        "output": "stats",
+        "drop": true
+      }
+    },
+    {
+      "id": "n35",
+      "tool": "output",
+      "x": 3380,
+      "y": 400,
+      "note": "Customer summary (JSON)",
+      "config": {
+        "path": "output/customer_summary.json"
+      }
+    },
+    {
+      "id": "n36",
+      "tool": "summarize",
+      "x": 2600,
+      "y": 500,
+      "note": "Revenue by month",
+      "config": {
+        "fields": [
+          {
+            "field": "month",
+            "action": "Group By",
+            "name": ""
+          },
+          {
+            "field": "revenue_usd",
+            "action": "Sum",
+            "name": "revenue_usd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n37",
+      "tool": "formula",
+      "x": 2860,
+      "y": 500,
+      "note": "Round to cents",
+      "config": {
+        "formulas": [
+          {
+            "field": "revenue_usd",
+            "type": "Float64",
+            "expression": "Round([revenue_usd], 2)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n38",
+      "tool": "sort",
+      "x": 3120,
+      "y": 500,
+      "note": "Oldest first",
+      "config": {
+        "fields": [
+          {
+            "field": "month",
+            "order": "Ascending"
+          }
+        ],
+        "nulls_last": true
+      }
+    },
+    {
+      "id": "n39",
+      "tool": "multi_row_formula",
+      "x": 3380,
+      "y": 500,
+      "note": "Growth vs last month",
+      "config": {
+        "field": "growth_pct",
+        "type": "Float64",
+        "expression": "Round(([revenue_usd] - [Row-1:revenue_usd]) / [Row-1:revenue_usd] * 100, 1)",
+        "group_by": [],
+        "missing": "Null"
+      }
+    },
+    {
+      "id": "n40",
+      "tool": "running_total",
+      "x": 3640,
+      "y": 500,
+      "note": "Cumulative revenue",
+      "config": {
+        "fields": [
+          "revenue_usd"
+        ],
+        "group_by": [],
+        "prefix": "cumulative_"
+      }
+    },
+    {
+      "id": "n41",
+      "tool": "output",
+      "x": 3900,
+      "y": 500,
+      "note": "Monthly trend (CSV)",
+      "config": {
+        "path": "output/monthly_trend.csv"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "n1",
+      "from_port": "out",
+      "to": "n2",
+      "to_port": "in"
+    },
+    {
+      "from": "n2",
+      "from_port": "out",
+      "to": "n3",
+      "to_port": "in"
+    },
+    {
+      "from": "n3",
+      "from_port": "out",
+      "to": "n4",
+      "to_port": "in"
+    },
+    {
+      "from": "n4",
+      "from_port": "out",
+      "to": "n5",
+      "to_port": "in"
+    },
+    {
+      "from": "n5",
+      "from_port": "out",
+      "to": "n6",
+      "to_port": "in"
+    },
+    {
+      "from": "n7",
+      "from_port": "out",
+      "to": "n8",
+      "to_port": "in"
+    },
+    {
+      "from": "n8",
+      "from_port": "out",
+      "to": "n9",
+      "to_port": "in"
+    },
+    {
+      "from": "n9",
+      "from_port": "out",
+      "to": "n10",
+      "to_port": "in"
+    },
+    {
+      "from": "n6",
+      "from_port": "true",
+      "to": "n11",
+      "to_port": "left"
+    },
+    {
+      "from": "n10",
+      "from_port": "out",
+      "to": "n11",
+      "to_port": "right"
+    },
+    {
+      "from": "n11",
+      "from_port": "left",
+      "to": "n12",
+      "to_port": "in"
+    },
+    {
+      "from": "n11",
+      "from_port": "joined",
+      "to": "n14",
+      "to_port": "left"
+    },
+    {
+      "from": "n13",
+      "from_port": "out",
+      "to": "n14",
+      "to_port": "right"
+    },
+    {
+      "from": "n14",
+      "from_port": "joined",
+      "to": "n16",
+      "to_port": "left"
+    },
+    {
+      "from": "n15",
+      "from_port": "out",
+      "to": "n16",
+      "to_port": "right"
+    },
+    {
+      "from": "n16",
+      "from_port": "joined",
+      "to": "n17",
+      "to_port": "in"
+    },
+    {
+      "from": "n17",
+      "from_port": "out",
+      "to": "n18",
+      "to_port": "in"
+    },
+    {
+      "from": "n18",
+      "from_port": "out",
+      "to": "n20",
+      "to_port": "left"
+    },
+    {
+      "from": "n19",
+      "from_port": "out",
+      "to": "n20",
+      "to_port": "right"
+    },
+    {
+      "from": "n20",
+      "from_port": "joined",
+      "to": "n21",
+      "to_port": "in"
+    },
+    {
+      "from": "n21",
+      "from_port": "out",
+      "to": "n22",
+      "to_port": "in"
+    },
+    {
+      "from": "n22",
+      "from_port": "out",
+      "to": "n23",
+      "to_port": "in"
+    },
+    {
+      "from": "n17",
+      "from_port": "out",
+      "to": "n24",
+      "to_port": "in"
+    },
+    {
+      "from": "n24",
+      "from_port": "out",
+      "to": "n25",
+      "to_port": "in"
+    },
+    {
+      "from": "n25",
+      "from_port": "out",
+      "to": "n26",
+      "to_port": "in"
+    },
+    {
+      "from": "n17",
+      "from_port": "out",
+      "to": "n27",
+      "to_port": "in"
+    },
+    {
+      "from": "n27",
+      "from_port": "out",
+      "to": "n28",
+      "to_port": "in"
+    },
+    {
+      "from": "n28",
+      "from_port": "out",
+      "to": "n29",
+      "to_port": "in"
+    },
+    {
+      "from": "n29",
+      "from_port": "out",
+      "to": "n30",
+      "to_port": "in"
+    },
+    {
+      "from": "n30",
+      "from_port": "out",
+      "to": "n31",
+      "to_port": "in"
+    },
+    {
+      "from": "n17",
+      "from_port": "out",
+      "to": "n32",
+      "to_port": "in"
+    },
+    {
+      "from": "n32",
+      "from_port": "out",
+      "to": "n33",
+      "to_port": "in"
+    },
+    {
+      "from": "n33",
+      "from_port": "out",
+      "to": "n34",
+      "to_port": "in"
+    },
+    {
+      "from": "n34",
+      "from_port": "out",
+      "to": "n35",
+      "to_port": "in"
+    },
+    {
+      "from": "n17",
+      "from_port": "out",
+      "to": "n36",
+      "to_port": "in"
+    },
+    {
+      "from": "n36",
+      "from_port": "out",
+      "to": "n37",
+      "to_port": "in"
+    },
+    {
+      "from": "n37",
+      "from_port": "out",
+      "to": "n38",
+      "to_port": "in"
+    },
+    {
+      "from": "n38",
+      "from_port": "out",
+      "to": "n39",
+      "to_port": "in"
+    },
+    {
+      "from": "n39",
+      "from_port": "out",
+      "to": "n40",
+      "to_port": "in"
+    },
+    {
+      "from": "n40",
+      "from_port": "out",
+      "to": "n41",
+      "to_port": "in"
+    }
+  ]
+}

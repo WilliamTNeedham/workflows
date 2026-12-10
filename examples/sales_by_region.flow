@@ -1,0 +1,258 @@
+{
+  "format": "runtime.workflow",
+  "version": 1,
+  "name": "sales_by_region",
+  "nodes": [
+    {
+      "id": "n1",
+      "tool": "input",
+      "x": 0.0,
+      "y": 0.0,
+      "note": "Orders",
+      "config": {
+        "path": "data/orders.csv"
+      }
+    },
+    {
+      "id": "n2",
+      "tool": "cleanse",
+      "x": 240.0,
+      "y": 0.0,
+      "note": "Tidy names",
+      "config": {
+        "fields": [
+          "sales_rep"
+        ],
+        "trim": true,
+        "collapse": true,
+        "case": "Title"
+      }
+    },
+    {
+      "id": "n3",
+      "tool": "filter",
+      "x": 480.0,
+      "y": 0.0,
+      "note": "Shipped only",
+      "config": {
+        "mode": "Conditions",
+        "conditions": [
+          {
+            "join": "And",
+            "field": "status",
+            "operator": "equals",
+            "value": "shipped",
+            "value2": "",
+            "values": []
+          }
+        ],
+        "expression": ""
+      }
+    },
+    {
+      "id": "n4",
+      "tool": "formula",
+      "x": 720.0,
+      "y": 0.0,
+      "note": "Revenue + month",
+      "config": {
+        "formulas": [
+          {
+            "field": "revenue",
+            "type": "Float64",
+            "expression": "[quantity] * [unit_price]"
+          },
+          {
+            "field": "month",
+            "type": "",
+            "expression": "DateFormat([order_date], '%Y-%m')"
+          },
+          {
+            "field": "size",
+            "type": "",
+            "expression": "IF [revenue] >= 500 THEN 'large' ELSEIF [revenue] >= 100 THEN 'medium' ELSE 'small' ENDIF"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "tool": "input",
+      "x": 720.0,
+      "y": 112.0,
+      "note": "Regions",
+      "config": {
+        "path": "data/regions.csv"
+      }
+    },
+    {
+      "id": "n6",
+      "tool": "join",
+      "x": 960.0,
+      "y": 0.0,
+      "note": "Add managers",
+      "config": {
+        "keys": [
+          {
+            "left": "region",
+            "right": "region"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n7",
+      "tool": "summarize",
+      "x": 1200.0,
+      "y": 0.0,
+      "note": "By region",
+      "config": {
+        "fields": [
+          {
+            "field": "region",
+            "action": "Group By",
+            "name": ""
+          },
+          {
+            "field": "manager",
+            "action": "First",
+            "name": "manager"
+          },
+          {
+            "field": "target",
+            "action": "First",
+            "name": "target"
+          },
+          {
+            "field": "revenue",
+            "action": "Sum",
+            "name": "revenue"
+          },
+          {
+            "field": "order_id",
+            "action": "Count",
+            "name": "orders"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "tool": "formula",
+      "x": 1440.0,
+      "y": 0.0,
+      "note": "Vs target",
+      "config": {
+        "formulas": [
+          {
+            "field": "pct_of_target",
+            "type": "",
+            "expression": "Round([revenue] / [target] * 100, 1)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "tool": "sort",
+      "x": 1680.0,
+      "y": 0.0,
+      "note": "Best first",
+      "config": {
+        "fields": [
+          {
+            "field": "revenue",
+            "order": "Descending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "tool": "output",
+      "x": 1920.0,
+      "y": 0.0,
+      "note": "Write report",
+      "config": {
+        "path": "output/sales_by_region.csv"
+      }
+    },
+    {
+      "id": "n11",
+      "tool": "cross_tab",
+      "x": 1200.0,
+      "y": 112.0,
+      "note": "Region x product",
+      "config": {
+        "group": [
+          "region"
+        ],
+        "header": "product",
+        "value": "revenue",
+        "method": "Sum"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "n1",
+      "from_port": "out",
+      "to": "n2",
+      "to_port": "in"
+    },
+    {
+      "from": "n2",
+      "from_port": "out",
+      "to": "n3",
+      "to_port": "in"
+    },
+    {
+      "from": "n3",
+      "from_port": "true",
+      "to": "n4",
+      "to_port": "in"
+    },
+    {
+      "from": "n4",
+      "from_port": "out",
+      "to": "n6",
+      "to_port": "left"
+    },
+    {
+      "from": "n5",
+      "from_port": "out",
+      "to": "n6",
+      "to_port": "right"
+    },
+    {
+      "from": "n6",
+      "from_port": "joined",
+      "to": "n7",
+      "to_port": "in"
+    },
+    {
+      "from": "n7",
+      "from_port": "out",
+      "to": "n8",
+      "to_port": "in"
+    },
+    {
+      "from": "n8",
+      "from_port": "out",
+      "to": "n9",
+      "to_port": "in"
+    },
+    {
+      "from": "n9",
+      "from_port": "out",
+      "to": "n10",
+      "to_port": "in"
+    },
+    {
+      "from": "n6",
+      "from_port": "joined",
+      "to": "n11",
+      "to_port": "in"
+    }
+  ]
+}

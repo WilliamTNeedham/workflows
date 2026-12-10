@@ -1,0 +1,21 @@
+sku,product_name,category,unit_cost
+SKU-100,Aero Keyboard,Hardware,22.0
+SKU-101,Aero Mouse,Hardware,11.5
+SKU-102,Vista Monitor 24in,Hardware,98.0
+SKU-103,Vista Monitor 27in,Hardware,142.0
+SKU-104,Dock Station,Hardware,64.0
+SKU-105,Webcam HD,Hardware,18.0
+SKU-200,USB-C Cable 1m,Accessories,2.1
+SKU-201,USB-C Cable 2m,Accessories,3.0
+SKU-202,Laptop Sleeve 14in,Accessories,7.5
+SKU-203,Laptop Stand,Accessories,14.0
+SKU-204,Cable Organiser,Accessories,1.6
+SKU-205,Desk Mat,Accessories,6.2
+SKU-300,Office Suite Licence,Software,35.0
+SKU-301,Antivirus 3 Devices,Software,12.0
+SKU-302,Backup Pro,Software,20.0
+SKU-303,Design Studio Licence,Software,58.0
+SKU-400,Setup Service,Services,25.0
+SKU-401,Extended Warranty 1y,Services,9.0
+SKU-402,Extended Warranty 3y,Services,21.0
+SKU-403,Training Session,Services,80.0

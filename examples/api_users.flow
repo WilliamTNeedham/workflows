@@ -1,0 +1,450 @@
+{
+  "format": "runtime.workflow",
+  "version": 1,
+  "name": "api_users",
+  "nodes": [
+    {
+      "id": "n1",
+      "tool": "api_input",
+      "x": 0,
+      "y": 0,
+      "note": "Users (API)",
+      "config": {
+        "url": "https://jsonplaceholder.typicode.com/users",
+        "method": "GET"
+      }
+    },
+    {
+      "id": "n2",
+      "tool": "unnest",
+      "x": 260,
+      "y": 0,
+      "note": "Address + company",
+      "config": {
+        "fields": [
+          "address",
+          "company"
+        ],
+        "prefix": true,
+        "separator": "."
+      }
+    },
+    {
+      "id": "n3",
+      "tool": "unnest",
+      "x": 520,
+      "y": 0,
+      "note": "Map position",
+      "config": {
+        "fields": [
+          "address.geo"
+        ],
+        "prefix": true,
+        "separator": "."
+      }
+    },
+    {
+      "id": "n4",
+      "tool": "select",
+      "x": 780,
+      "y": 0,
+      "note": "Keep what matters",
+      "config": {
+        "fields": [
+          {
+            "field": "id",
+            "keep": true,
+            "rename": "user_id",
+            "type": ""
+          },
+          {
+            "field": "name",
+            "keep": true,
+            "rename": "",
+            "type": ""
+          },
+          {
+            "field": "username",
+            "keep": true,
+            "rename": "",
+            "type": ""
+          },
+          {
+            "field": "email",
+            "keep": true,
+            "rename": "",
+            "type": ""
+          },
+          {
+            "field": "address.city",
+            "keep": true,
+            "rename": "city",
+            "type": ""
+          },
+          {
+            "field": "company.name",
+            "keep": true,
+            "rename": "company",
+            "type": ""
+          },
+          {
+            "field": "address.geo.lat",
+            "keep": true,
+            "rename": "lat",
+            "type": ""
+          },
+          {
+            "field": "address.geo.lng",
+            "keep": true,
+            "rename": "lng",
+            "type": ""
+          }
+        ],
+        "keep_unlisted": false
+      }
+    },
+    {
+      "id": "n5",
+      "tool": "formula",
+      "x": 1040,
+      "y": 0,
+      "note": "Email domain, position",
+      "config": {
+        "formulas": [
+          {
+            "field": "email_domain",
+            "type": "",
+            "expression": "TextAfter([email], '@')"
+          },
+          {
+            "field": "lat",
+            "type": "Float64",
+            "expression": "[lat]"
+          },
+          {
+            "field": "lng",
+            "type": "Float64",
+            "expression": "[lng]"
+          },
+          {
+            "field": "hemisphere",
+            "type": "",
+            "expression": "IF [lat] >= 0 THEN 'North' ELSE 'South' ENDIF"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n6",
+      "tool": "api_input",
+      "x": 0,
+      "y": 200,
+      "note": "Posts (API)",
+      "config": {
+        "url": "https://jsonplaceholder.typicode.com/posts",
+        "method": "GET"
+      }
+    },
+    {
+      "id": "n7",
+      "tool": "formula",
+      "x": 260,
+      "y": 200,
+      "note": "Title words, body length",
+      "config": {
+        "formulas": [
+          {
+            "field": "title_words",
+            "type": "",
+            "expression": "ListLength(Split([title], ' '))"
+          },
+          {
+            "field": "body_length",
+            "type": "",
+            "expression": "Length([body])"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n8",
+      "tool": "summarize",
+      "x": 520,
+      "y": 200,
+      "note": "Posts per user",
+      "config": {
+        "fields": [
+          {
+            "field": "userId",
+            "action": "Group By",
+            "name": ""
+          },
+          {
+            "field": "id",
+            "action": "Count",
+            "name": "posts"
+          },
+          {
+            "field": "title_words",
+            "action": "Average",
+            "name": "avg_title_words"
+          },
+          {
+            "field": "body_length",
+            "action": "Sum",
+            "name": "body_characters"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "tool": "api_input",
+      "x": 0,
+      "y": 400,
+      "note": "Completed to-dos (API)",
+      "config": {
+        "url": "https://jsonplaceholder.typicode.com/todos",
+        "method": "GET",
+        "params": [
+          {
+            "name": "completed",
+            "value": "true"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n10",
+      "tool": "summarize",
+      "x": 520,
+      "y": 400,
+      "note": "Done per user",
+      "config": {
+        "fields": [
+          {
+            "field": "userId",
+            "action": "Group By",
+            "name": ""
+          },
+          {
+            "field": "id",
+            "action": "Count",
+            "name": "done_todos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n11",
+      "tool": "join",
+      "x": 1300,
+      "y": 100,
+      "note": "Add post counts",
+      "config": {
+        "keys": [
+          {
+            "left": "user_id",
+            "right": "userId"
+          }
+        ],
+        "prefix": "Right_"
+      }
+    },
+    {
+      "id": "n12",
+      "tool": "join",
+      "x": 1560,
+      "y": 100,
+      "note": "Add finished to-dos",
+      "config": {
+        "keys": [
+          {
+            "left": "user_id",
+            "right": "userId"
+          }
+        ],
+        "prefix": "Right_"
+      }
+    },
+    {
+      "id": "n13",
+      "tool": "formula",
+      "x": 1820,
+      "y": 100,
+      "note": "Activity score",
+      "config": {
+        "formulas": [
+          {
+            "field": "activity",
+            "type": "",
+            "expression": "[posts] + [done_todos]"
+          },
+          {
+            "field": "avg_title_words",
+            "type": "Float64",
+            "expression": "Round([avg_title_words], 1)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n14",
+      "tool": "sort",
+      "x": 2080,
+      "y": 100,
+      "note": "Most active first",
+      "config": {
+        "fields": [
+          {
+            "field": "activity",
+            "order": "Descending"
+          }
+        ],
+        "nulls_last": true
+      }
+    },
+    {
+      "id": "n15",
+      "tool": "select",
+      "x": 2340,
+      "y": 100,
+      "note": "Drop the key copies",
+      "config": {
+        "fields": [
+          {
+            "field": "userId",
+            "keep": false,
+            "rename": "",
+            "type": ""
+          },
+          {
+            "field": "Right_userId",
+            "keep": false,
+            "rename": "",
+            "type": ""
+          }
+        ],
+        "keep_unlisted": true
+      }
+    },
+    {
+      "id": "n16",
+      "tool": "output",
+      "x": 2600,
+      "y": 0,
+      "note": "Users (CSV)",
+      "config": {
+        "path": "output/api_users.csv"
+      }
+    },
+    {
+      "id": "n17",
+      "tool": "output",
+      "x": 2600,
+      "y": 200,
+      "note": "Users (JSON)",
+      "config": {
+        "path": "output/api_users.json"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "n1",
+      "from_port": "out",
+      "to": "n2",
+      "to_port": "in"
+    },
+    {
+      "from": "n2",
+      "from_port": "out",
+      "to": "n3",
+      "to_port": "in"
+    },
+    {
+      "from": "n3",
+      "from_port": "out",
+      "to": "n4",
+      "to_port": "in"
+    },
+    {
+      "from": "n4",
+      "from_port": "out",
+      "to": "n5",
+      "to_port": "in"
+    },
+    {
+      "from": "n6",
+      "from_port": "out",
+      "to": "n7",
+      "to_port": "in"
+    },
+    {
+      "from": "n7",
+      "from_port": "out",
+      "to": "n8",
+      "to_port": "in"
+    },
+    {
+      "from": "n9",
+      "from_port": "out",
+      "to": "n10",
+      "to_port": "in"
+    },
+    {
+      "from": "n5",
+      "from_port": "out",
+      "to": "n11",
+      "to_port": "left"
+    },
+    {
+      "from": "n8",
+      "from_port": "out",
+      "to": "n11",
+      "to_port": "right"
+    },
+    {
+      "from": "n11",
+      "from_port": "joined",
+      "to": "n12",
+      "to_port": "left"
+    },
+    {
+      "from": "n10",
+      "from_port": "out",
+      "to": "n12",
+      "to_port": "right"
+    },
+    {
+      "from": "n12",
+      "from_port": "joined",
+      "to": "n13",
+      "to_port": "in"
+    },
+    {
+      "from": "n13",
+      "from_port": "out",
+      "to": "n14",
+      "to_port": "in"
+    },
+    {
+      "from": "n14",
+      "from_port": "out",
+      "to": "n15",
+      "to_port": "in"
+    },
+    {
+      "from": "n15",
+      "from_port": "out",
+      "to": "n16",
+      "to_port": "in"
+    },
+    {
+      "from": "n15",
+      "from_port": "out",
+      "to": "n17",
+      "to_port": "in"
+    }
+  ]
+}

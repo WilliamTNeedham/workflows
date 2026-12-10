@@ -1,0 +1,3 @@
+# Conditions editor (`web/src/editors/conditions-editor.tsx`)
+
+The CONDITIONS setting, shown as Power Query style cards: for each condition a field [Select Columns](select.md) of the input's columns, a [value row](value-row.md) with operators for that column's type family, a remove button, and for every card after the first an And/Or select joining it to the previous. "Add condition" appends a blank one from the catalogue's `blank`. Changing the field resets the operator and values when the new type family does not offer them. The operators, labels and defaults come from the registry's `conditions` catalogue; the distinct values for "one of" come from the input port's upstream through the editor context.

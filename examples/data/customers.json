@@ -1,0 +1,8260 @@
+[
+ {
+  "id": "C0001",
+  "name": "Ines Tanaka",
+  "segment": "Consumer",
+  "joined": "2021-05-27",
+  "active": true,
+  "address": {
+   "street": "140 Market Square",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "21153"
+  },
+  "contact": {
+   "email": "ines.tanaka1@example.com",
+   "preferred": "email"
+  },
+  "tags": [
+   "beta",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0002",
+  "name": "Ana Ivanov",
+  "segment": "Home Office",
+  "joined": "2023-03-19",
+  "active": true,
+  "address": {
+   "street": "90 Church Road",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "68658"
+  },
+  "contact": {
+   "email": "ana.ivanov2@example.com",
+   "preferred": "post"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0003",
+  "name": "Leo Brandt",
+  "segment": "Consumer",
+  "joined": "2023-07-23",
+  "active": true,
+  "address": {
+   "street": "55 Park Lane",
+   "city": "Milan",
+   "country": "Italy",
+   "postcode": "80772"
+  },
+  "contact": {
+   "email": "leo.brandt3@corp.example",
+   "preferred": "phone"
+  },
+  "tags": [
+   "vip",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0004",
+  "name": "Jonas Dubois",
+  "segment": "Corporate",
+  "joined": "2024-06-13",
+  "active": true,
+  "address": {
+   "street": "105 High Street",
+   "city": "Rome",
+   "country": "Italy",
+   "postcode": "99019"
+  },
+  "contact": {
+   "email": "jonas.dubois4@mail.test",
+   "preferred": "phone",
+   "phone": "+42 194 4581"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0005",
+  "name": "Sven Ivanov",
+  "segment": "Home Office",
+  "joined": "2022-03-24",
+  "active": true,
+  "address": {
+   "street": "29 Station Road",
+   "city": "Munich",
+   "country": "Germany",
+   "postcode": "43473"
+  },
+  "contact": {
+   "email": "sven.ivanov5@mail.test",
+   "preferred": "email",
+   "phone": "+43 922 2863"
+  },
+  "tags": [
+   "referral",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0006",
+  "name": "Ben Novak",
+  "segment": "Consumer",
+  "joined": "2023-11-07",
+  "active": true,
+  "address": {
+   "street": "60 Station Road",
+   "city": "Milan",
+   "country": "Italy",
+   "postcode": "38427"
+  },
+  "contact": {
+   "email": "ben.novak6@corp.example",
+   "preferred": "post",
+   "phone": "+48 451 3464"
+  },
+  "tags": [
+   "referral",
+   "newsletter",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0007",
+  "name": "Chloe Jansen",
+  "segment": "Consumer",
+  "joined": "2023-12-29",
+  "active": true,
+  "address": {
+   "street": "86 Mill Lane",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "68432"
+  },
+  "contact": {
+   "email": "chloe.jansen7@example.com",
+   "preferred": "email",
+   "phone": "+42 118 5603"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0008",
+  "name": "Tara Dubois",
+  "segment": "Corporate",
+  "joined": "2023-05-22",
+  "active": true,
+  "address": {
+   "street": "71 Station Road",
+   "city": "Rome",
+   "country": "Italy",
+   "postcode": "30242"
+  },
+  "contact": {
+   "email": "tara.dubois8@mail.test",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0009",
+  "name": "Tara Schmidt",
+  "segment": "Home Office",
+  "joined": "2022-06-12",
+  "active": true,
+  "address": {
+   "street": "103 Market Square",
+   "city": "Naples",
+   "country": "Italy",
+   "postcode": "77458"
+  },
+  "contact": {
+   "email": "tara.schmidt9@mail.test",
+   "preferred": "phone"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0010",
+  "name": "Leo Fischer",
+  "segment": "Corporate",
+  "joined": "2024-11-13",
+  "active": true,
+  "address": {
+   "street": "90 Church Road",
+   "city": "Barcelona",
+   "country": "Spain",
+   "postcode": "76567"
+  },
+  "contact": {
+   "email": "leo.fischer10@mail.test",
+   "preferred": "email",
+   "phone": "+46 848 5120"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0011",
+  "name": "Kira Rossi",
+  "segment": "Home Office",
+  "joined": "2023-11-25",
+  "active": true,
+  "address": {
+   "street": "53 Park Lane",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "45693"
+  },
+  "contact": {
+   "email": "kira.rossi11@mail.test",
+   "preferred": "email"
+  },
+  "tags": [
+   "referral",
+   "wholesale",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0012",
+  "name": "Hugo Ivanov",
+  "segment": "Consumer",
+  "joined": "2022-10-13",
+  "active": true,
+  "address": {
+   "street": "124 Market Square",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "34640"
+  },
+  "contact": {
+   "email": "hugo.ivanov12@example.com",
+   "preferred": "post"
+  },
+  "tags": [
+   "referral",
+   "late-payer",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0013",
+  "name": "Uma Costa",
+  "segment": "Corporate",
+  "joined": "2023-06-10",
+  "active": false,
+  "address": {
+   "street": "158 Church Road",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "26487"
+  },
+  "contact": {
+   "email": "uma.costa13@mail.test",
+   "preferred": "phone",
+   "phone": "+40 882 9633"
+  },
+  "tags": [
+   "wholesale",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0014",
+  "name": "Greta Meyer",
+  "segment": "Consumer",
+  "joined": "2021-01-17",
+  "active": true,
+  "address": {
+   "street": "123 Park Lane",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "96008"
+  },
+  "contact": {
+   "email": "greta.meyer14@mail.test",
+   "preferred": "email",
+   "phone": "+36 508 6621"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0015",
+  "name": "Uma Evans",
+  "segment": "Corporate",
+  "joined": "2022-09-11",
+  "active": true,
+  "address": {
+   "street": "58 Market Square",
+   "city": "Madrid",
+   "country": "Spain",
+   "postcode": "47278"
+  },
+  "contact": {
+   "email": "uma.evans15@corp.example",
+   "preferred": "phone"
+  },
+  "tags": [
+   "referral",
+   "beta",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0016",
+  "name": "Kira Tanaka",
+  "segment": "Corporate",
+  "joined": "2022-03-28",
+  "active": true,
+  "address": {
+   "street": "6 Market Square",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "84179"
+  },
+  "contact": {
+   "email": "kira.tanaka16@example.com",
+   "preferred": "phone"
+  },
+  "tags": [
+   "wholesale",
+   "vip",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0017",
+  "name": "Sven Schmidt",
+  "segment": "Consumer",
+  "joined": "2022-02-01",
+  "active": true,
+  "address": {
+   "street": "131 Church Road",
+   "city": "Madrid",
+   "country": "Spain",
+   "postcode": "45671"
+  },
+  "contact": {
+   "email": "sven.schmidt17@example.com",
+   "preferred": "email",
+   "phone": "+38 372 3037"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0018",
+  "name": "Finn Garcia",
+  "segment": "Consumer",
+  "joined": "2021-06-28",
+  "active": true,
+  "address": {
+   "street": "72 Market Square",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "66199"
+  },
+  "contact": {
+   "email": "finn.garcia18@mail.test",
+   "preferred": "phone",
+   "phone": "+41 813 1037"
+  },
+  "tags": [
+   "beta",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0019",
+  "name": "Omar Hansen",
+  "segment": "Home Office",
+  "joined": "2022-06-14",
+  "active": true,
+  "address": {
+   "street": "98 Market Square",
+   "city": "Hamburg",
+   "country": "Germany",
+   "postcode": "90480"
+  },
+  "contact": {
+   "email": "omar.hansen19@corp.example",
+   "preferred": "phone",
+   "phone": "+33 393 5457"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0020",
+  "name": "Ben Olsen",
+  "segment": "Consumer",
+  "joined": "2024-04-25",
+  "active": true,
+  "address": {
+   "street": "86 Main Street",
+   "city": "Barcelona",
+   "country": "Spain",
+   "postcode": "87244"
+  },
+  "contact": {
+   "email": "ben.olsen20@corp.example",
+   "preferred": "post",
+   "phone": "+37 988 4900"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0021",
+  "name": "Yara Evans",
+  "segment": "Consumer",
+  "joined": "2024-11-13",
+  "active": true,
+  "address": {
+   "street": "146 Market Square",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "43653"
+  },
+  "contact": {
+   "email": "yara.evans21@mail.test",
+   "preferred": "phone"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0022",
+  "name": "Ines Garcia",
+  "segment": "Consumer",
+  "joined": "2024-02-28",
+  "active": true,
+  "address": {
+   "street": "112 Park Lane",
+   "city": "Galway",
+   "country": "Ireland",
+   "postcode": "18818"
+  },
+  "contact": {
+   "email": "ines.garcia22@corp.example",
+   "preferred": "phone"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0023",
+  "name": "Greta Vega",
+  "segment": "Consumer",
+  "joined": "2021-11-14",
+  "active": true,
+  "address": {
+   "street": "174 High Street",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "77642"
+  },
+  "contact": {
+   "email": "greta.vega23@corp.example",
+   "preferred": "phone"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0024",
+  "name": "Sven Costa",
+  "segment": "Corporate",
+  "joined": "2022-07-11",
+  "active": false,
+  "address": {
+   "street": "52 High Street",
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "postcode": "18339"
+  },
+  "contact": {
+   "email": "sven.costa24@example.com",
+   "preferred": "phone",
+   "phone": "+48 931 1109"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0025",
+  "name": "Petra Fischer",
+  "segment": "Corporate",
+  "joined": "2022-01-16",
+  "active": true,
+  "address": {
+   "street": "168 High Street",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "67064"
+  },
+  "contact": {
+   "email": "petra.fischer25@example.com",
+   "preferred": "post",
+   "phone": "+44 155 6235"
+  },
+  "tags": [
+   "late-payer",
+   "beta",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0026",
+  "name": "Rosa Hansen",
+  "segment": "Home Office",
+  "joined": "2022-04-14",
+  "active": true,
+  "address": {
+   "street": "153 Church Road",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "36594"
+  },
+  "contact": {
+   "email": "rosa.hansen26@mail.test",
+   "preferred": "phone"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0027",
+  "name": "Sven Tanaka",
+  "segment": "Corporate",
+  "joined": "2022-01-15",
+  "active": true,
+  "address": {
+   "street": "54 High Street",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "20721"
+  },
+  "contact": {
+   "email": "sven.tanaka27@example.com",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0028",
+  "name": "Yara Alvarez",
+  "segment": "Consumer",
+  "joined": "2023-09-10",
+  "active": true,
+  "address": {
+   "street": "25 Main Street",
+   "city": "Paris",
+   "country": "France",
+   "postcode": "82357"
+  },
+  "contact": {
+   "email": "yara.alvarez28@corp.example",
+   "preferred": "post",
+   "phone": "+33 101 7834"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0029",
+  "name": "Yara Weber",
+  "segment": "Consumer",
+  "joined": "2024-06-03",
+  "active": true,
+  "address": {
+   "street": "145 Mill Lane",
+   "city": "Milan",
+   "country": "Italy",
+   "postcode": "95748"
+  },
+  "contact": {
+   "email": "yara.weber29@example.com",
+   "preferred": "phone",
+   "phone": "+41 196 7662"
+  },
+  "tags": [
+   "referral",
+   "beta",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0030",
+  "name": "Tara Tanaka",
+  "segment": "Consumer",
+  "joined": "2021-08-18",
+  "active": true,
+  "address": {
+   "street": "83 Church Road",
+   "city": "Hamburg",
+   "country": "Germany",
+   "postcode": "80924"
+  },
+  "contact": {
+   "email": "tara.tanaka30@mail.test",
+   "preferred": "post",
+   "phone": "+38 945 9031"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0031",
+  "name": "Tara Vega",
+  "segment": "Corporate",
+  "joined": "2023-04-01",
+  "active": true,
+  "address": {
+   "street": "67 Market Square",
+   "city": "London",
+   "country": "United Kingdom",
+   "postcode": "29585"
+  },
+  "contact": {
+   "email": "tara.vega31@mail.test",
+   "preferred": "phone",
+   "phone": "+43 324 9401"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0032",
+  "name": "Finn Keller",
+  "segment": "Home Office",
+  "joined": "2024-11-29",
+  "active": true,
+  "address": {
+   "street": "44 Main Street",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "52683"
+  },
+  "contact": {
+   "email": "finn.keller32@example.com",
+   "preferred": "post",
+   "phone": "+31 229 6066"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0033",
+  "name": "Rosa Garcia",
+  "segment": "Corporate",
+  "joined": "2024-07-28",
+  "active": true,
+  "address": {
+   "street": "6 Station Road",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "91410"
+  },
+  "contact": {
+   "email": "rosa.garcia33@example.com",
+   "preferred": "post",
+   "phone": "+31 138 5146"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0034",
+  "name": "Jonas Lopez",
+  "segment": "Home Office",
+  "joined": "2021-11-02",
+  "active": true,
+  "address": {
+   "street": "1 Church Road",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "26734"
+  },
+  "contact": {
+   "email": "jonas.lopez34@corp.example",
+   "preferred": "post"
+  },
+  "tags": [
+   "wholesale",
+   "vip",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0035",
+  "name": "Sven Ivanov",
+  "segment": "Corporate",
+  "joined": "2023-09-10",
+  "active": true,
+  "address": {
+   "street": "58 Park Lane",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "14111"
+  },
+  "contact": {
+   "email": "sven.ivanov35@corp.example",
+   "preferred": "phone",
+   "phone": "+43 702 5127"
+  },
+  "tags": [
+   "wholesale",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0036",
+  "name": "Viktor Lopez",
+  "segment": "Home Office",
+  "joined": "2024-06-16",
+  "active": true,
+  "address": {
+   "street": "40 Church Road",
+   "city": "Hamburg",
+   "country": "Germany",
+   "postcode": "65545"
+  },
+  "contact": {
+   "email": "viktor.lopez36@corp.example",
+   "preferred": "phone",
+   "phone": "+44 455 6262"
+  },
+  "tags": [
+   "vip",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0037",
+  "name": "Viktor Evans",
+  "segment": "Home Office",
+  "joined": "2023-08-04",
+  "active": true,
+  "address": {
+   "street": "42 High Street",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "82437"
+  },
+  "contact": {
+   "email": "viktor.evans37@corp.example",
+   "preferred": "email",
+   "phone": "+32 491 2384"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0038",
+  "name": "Wen Evans",
+  "segment": "Consumer",
+  "joined": "2024-03-20",
+  "active": true,
+  "address": {
+   "street": "145 Main Street",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "67269"
+  },
+  "contact": {
+   "email": "wen.evans38@mail.test",
+   "preferred": "email",
+   "phone": "+48 379 5958"
+  },
+  "tags": [
+   "vip",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0039",
+  "name": "Omar Meyer",
+  "segment": "Home Office",
+  "joined": "2024-09-14",
+  "active": true,
+  "address": {
+   "street": "112 Station Road",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "97255"
+  },
+  "contact": {
+   "email": "omar.meyer39@example.com",
+   "preferred": "phone",
+   "phone": "+32 107 7036"
+  },
+  "tags": [
+   "newsletter",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0040",
+  "name": "Sven Weber",
+  "segment": "Home Office",
+  "joined": "2024-02-26",
+  "active": true,
+  "address": {
+   "street": "35 Mill Lane",
+   "city": "Milan",
+   "country": "Italy",
+   "postcode": "44577"
+  },
+  "contact": {
+   "email": "sven.weber40@example.com",
+   "preferred": "email"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0041",
+  "name": "Ines Ivanov",
+  "segment": "Consumer",
+  "joined": "2023-10-21",
+  "active": true,
+  "address": {
+   "street": "161 Church Road",
+   "city": "Berlin",
+   "country": "Germany",
+   "postcode": "59960"
+  },
+  "contact": {
+   "email": "ines.ivanov41@example.com",
+   "preferred": "post",
+   "phone": "+43 496 3564"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0042",
+  "name": "Uma Jansen",
+  "segment": "Home Office",
+  "joined": "2024-08-24",
+  "active": true,
+  "address": {
+   "street": "102 Market Square",
+   "city": "Rome",
+   "country": "Italy",
+   "postcode": "78476"
+  },
+  "contact": {
+   "email": "uma.jansen42@corp.example",
+   "preferred": "phone",
+   "phone": "+36 162 8593"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0043",
+  "name": "Jonas Evans",
+  "segment": "Consumer",
+  "joined": "2022-02-17",
+  "active": true,
+  "address": {
+   "street": "170 Station Road",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "85113"
+  },
+  "contact": {
+   "email": "jonas.evans43@mail.test",
+   "preferred": "phone",
+   "phone": "+31 610 3687"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0044",
+  "name": "Kira Olsen",
+  "segment": "Corporate",
+  "joined": "2021-07-08",
+  "active": true,
+  "address": {
+   "street": "89 Church Road",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "86467"
+  },
+  "contact": {
+   "email": "kira.olsen44@corp.example",
+   "preferred": "phone",
+   "phone": "+38 381 6256"
+  },
+  "tags": [
+   "newsletter",
+   "wholesale",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0045",
+  "name": "Ana Lopez",
+  "segment": "Corporate",
+  "joined": "2022-04-07",
+  "active": true,
+  "address": {
+   "street": "27 Main Street",
+   "city": "Turin",
+   "country": "Italy",
+   "postcode": "84467"
+  },
+  "contact": {
+   "email": "ana.lopez45@corp.example",
+   "preferred": "phone",
+   "phone": "+41 236 2315"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0046",
+  "name": "Elif Olsen",
+  "segment": "Corporate",
+  "joined": "2022-03-07",
+  "active": true,
+  "address": {
+   "street": "61 Mill Lane",
+   "city": "London",
+   "country": "United Kingdom",
+   "postcode": "14976"
+  },
+  "contact": {
+   "email": "elif.olsen46@example.com",
+   "preferred": "phone"
+  },
+  "tags": [
+   "referral",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0047",
+  "name": "Sven Garcia",
+  "segment": "Corporate",
+  "joined": "2024-08-26",
+  "active": false,
+  "address": {
+   "street": "41 Mill Lane",
+   "city": "Malmo",
+   "country": "Sweden",
+   "postcode": "46536"
+  },
+  "contact": {
+   "email": "sven.garcia47@corp.example",
+   "preferred": "email",
+   "phone": "+37 849 6153"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0048",
+  "name": "Hugo Keller",
+  "segment": "Consumer",
+  "joined": "2022-01-03",
+  "active": true,
+  "address": {
+   "street": "170 High Street",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "25126"
+  },
+  "contact": {
+   "email": "hugo.keller48@mail.test",
+   "preferred": "post",
+   "phone": "+30 923 5923"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0049",
+  "name": "Ben Olsen",
+  "segment": "Home Office",
+  "joined": "2022-08-13",
+  "active": true,
+  "address": {
+   "street": "161 Church Road",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "13346"
+  },
+  "contact": {
+   "email": "ben.olsen49@example.com",
+   "preferred": "email",
+   "phone": "+49 247 2752"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0050",
+  "name": "Uma Jansen",
+  "segment": "Consumer",
+  "joined": "2022-08-24",
+  "active": true,
+  "address": {
+   "street": "176 Market Square",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "47280"
+  },
+  "contact": {
+   "email": "uma.jansen50@example.com",
+   "preferred": "post"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0051",
+  "name": "Yara Olsen",
+  "segment": "Consumer",
+  "joined": "2024-01-31",
+  "active": false,
+  "address": {
+   "street": "40 Market Square",
+   "city": "Lyon",
+   "country": "France",
+   "postcode": "20758"
+  },
+  "contact": {
+   "email": "yara.olsen51@corp.example",
+   "preferred": "email"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0052",
+  "name": "Maya Evans",
+  "segment": "Consumer",
+  "joined": "2022-04-20",
+  "active": true,
+  "address": {
+   "street": "139 Mill Lane",
+   "city": "Berlin",
+   "country": "Germany",
+   "postcode": "30436"
+  },
+  "contact": {
+   "email": "maya.evans52@mail.test",
+   "preferred": "email",
+   "phone": "+34 421 9958"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0053",
+  "name": "Greta Costa",
+  "segment": "Home Office",
+  "joined": "2024-03-28",
+  "active": true,
+  "address": {
+   "street": "87 Market Square",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "83557"
+  },
+  "contact": {
+   "email": "greta.costa53@example.com",
+   "preferred": "phone",
+   "phone": "+40 464 6113"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0054",
+  "name": "Leo Weber",
+  "segment": "Home Office",
+  "joined": "2023-10-24",
+  "active": true,
+  "address": {
+   "street": "126 Station Road",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "76483"
+  },
+  "contact": {
+   "email": "leo.weber54@mail.test",
+   "preferred": "post",
+   "phone": "+30 618 1561"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0055",
+  "name": "Ben Rossi",
+  "segment": "Consumer",
+  "joined": "2023-03-19",
+  "active": false,
+  "address": {
+   "street": "83 Market Square",
+   "city": "Malmo",
+   "country": "Sweden",
+   "postcode": "54844"
+  },
+  "contact": {
+   "email": "ben.rossi55@corp.example",
+   "preferred": "phone",
+   "phone": "+42 786 6813"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0056",
+  "name": "Rosa Olsen",
+  "segment": "Home Office",
+  "joined": "2023-07-16",
+  "active": false,
+  "address": {
+   "street": "137 Mill Lane",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "58172"
+  },
+  "contact": {
+   "email": "rosa.olsen56@example.com",
+   "preferred": "email",
+   "phone": "+35 566 9391"
+  },
+  "tags": [
+   "wholesale",
+   "newsletter",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0057",
+  "name": "Leo Jansen",
+  "segment": "Consumer",
+  "joined": "2022-02-11",
+  "active": true,
+  "address": {
+   "street": "34 Station Road",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "10209"
+  },
+  "contact": {
+   "email": "leo.jansen57@mail.test",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0058",
+  "name": "Noor Hansen",
+  "segment": "Corporate",
+  "joined": "2021-01-05",
+  "active": true,
+  "address": {
+   "street": "81 Main Street",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "97748"
+  },
+  "contact": {
+   "email": "noor.hansen58@corp.example",
+   "preferred": "email",
+   "phone": "+49 820 3607"
+  },
+  "tags": [
+   "newsletter",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0059",
+  "name": "Greta Jansen",
+  "segment": "Home Office",
+  "joined": "2022-12-10",
+  "active": true,
+  "address": {
+   "street": "30 Church Road",
+   "city": "Naples",
+   "country": "Italy",
+   "postcode": "79960"
+  },
+  "contact": {
+   "email": "greta.jansen59@corp.example",
+   "preferred": "email",
+   "phone": "+47 717 7493"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0060",
+  "name": "Wen Rossi",
+  "segment": "Home Office",
+  "joined": "2024-01-30",
+  "active": true,
+  "address": {
+   "street": "118 Mill Lane",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "48638"
+  },
+  "contact": {
+   "email": "wen.rossi60@example.com",
+   "preferred": "email",
+   "phone": "+36 737 3291"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0061",
+  "name": "Petra Keller",
+  "segment": "Home Office",
+  "joined": "2024-11-10",
+  "active": true,
+  "address": {
+   "street": "118 High Street",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "74588"
+  },
+  "contact": {
+   "email": "petra.keller61@example.com",
+   "preferred": "phone"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0062",
+  "name": "Finn Olsen",
+  "segment": "Home Office",
+  "joined": "2023-02-04",
+  "active": true,
+  "address": {
+   "street": "147 Market Square",
+   "city": "Berlin",
+   "country": "Germany",
+   "postcode": "88573"
+  },
+  "contact": {
+   "email": "finn.olsen62@mail.test",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0063",
+  "name": "Kira Evans",
+  "segment": "Corporate",
+  "joined": "2021-01-20",
+  "active": true,
+  "address": {
+   "street": "147 Mill Lane",
+   "city": "Turin",
+   "country": "Italy",
+   "postcode": "41809"
+  },
+  "contact": {
+   "email": "kira.evans63@corp.example",
+   "preferred": "phone",
+   "phone": "+49 465 6703"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0064",
+  "name": "Ines Meyer",
+  "segment": "Consumer",
+  "joined": "2023-11-10",
+  "active": true,
+  "address": {
+   "street": "146 Park Lane",
+   "city": "Paris",
+   "country": "France",
+   "postcode": "41186"
+  },
+  "contact": {
+   "email": "ines.meyer64@corp.example",
+   "preferred": "post"
+  },
+  "tags": [
+   "vip",
+   "referral",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0065",
+  "name": "Rosa Dubois",
+  "segment": "Home Office",
+  "joined": "2022-05-15",
+  "active": false,
+  "address": {
+   "street": "121 Main Street",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "85819"
+  },
+  "contact": {
+   "email": "rosa.dubois65@mail.test",
+   "preferred": "post",
+   "phone": "+38 905 2813"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0066",
+  "name": "Wen Costa",
+  "segment": "Consumer",
+  "joined": "2024-03-22",
+  "active": true,
+  "address": {
+   "street": "165 Mill Lane",
+   "city": "Munich",
+   "country": "Germany",
+   "postcode": "57536"
+  },
+  "contact": {
+   "email": "wen.costa66@example.com",
+   "preferred": "email",
+   "phone": "+30 897 4442"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0067",
+  "name": "Viktor Rossi",
+  "segment": "Consumer",
+  "joined": "2021-06-08",
+  "active": true,
+  "address": {
+   "street": "8 Market Square",
+   "city": "Hamburg",
+   "country": "Germany",
+   "postcode": "12650"
+  },
+  "contact": {
+   "email": "viktor.rossi67@corp.example",
+   "preferred": "post",
+   "phone": "+36 539 6173"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0068",
+  "name": "Dev Dubois",
+  "segment": "Consumer",
+  "joined": "2023-07-13",
+  "active": true,
+  "address": {
+   "street": "142 Mill Lane",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "83331"
+  },
+  "contact": {
+   "email": "dev.dubois68@corp.example",
+   "preferred": "email"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0069",
+  "name": "Maya Tanaka",
+  "segment": "Home Office",
+  "joined": "2021-08-25",
+  "active": true,
+  "address": {
+   "street": "161 Church Road",
+   "city": "Madrid",
+   "country": "Spain",
+   "postcode": "18563"
+  },
+  "contact": {
+   "email": "maya.tanaka69@corp.example",
+   "preferred": "phone",
+   "phone": "+40 835 9801"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0070",
+  "name": "Greta Olsen",
+  "segment": "Consumer",
+  "joined": "2023-04-05",
+  "active": true,
+  "address": {
+   "street": "39 Station Road",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "41281"
+  },
+  "contact": {
+   "email": "greta.olsen70@mail.test",
+   "preferred": "email"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0071",
+  "name": "Yara Evans",
+  "segment": "Consumer",
+  "joined": "2024-08-10",
+  "active": true,
+  "address": {
+   "street": "153 Market Square",
+   "city": "Galway",
+   "country": "Ireland",
+   "postcode": "37910"
+  },
+  "contact": {
+   "email": "yara.evans71@example.com",
+   "preferred": "phone",
+   "phone": "+49 607 6442"
+  },
+  "tags": [
+   "late-payer",
+   "beta",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0072",
+  "name": "Tara Lopez",
+  "segment": "Consumer",
+  "joined": "2022-06-24",
+  "active": true,
+  "address": {
+   "street": "103 Station Road",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "postcode": "32364"
+  },
+  "contact": {
+   "email": "tara.lopez72@example.com",
+   "preferred": "phone",
+   "phone": "+31 707 2587"
+  },
+  "tags": [
+   "newsletter",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0073",
+  "name": "Wen Lopez",
+  "segment": "Corporate",
+  "joined": "2023-07-12",
+  "active": true,
+  "address": {
+   "street": "11 Park Lane",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "16176"
+  },
+  "contact": {
+   "email": "wen.lopez73@corp.example",
+   "preferred": "email",
+   "phone": "+45 208 6137"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0074",
+  "name": "Wen Novak",
+  "segment": "Home Office",
+  "joined": "2024-08-25",
+  "active": true,
+  "address": {
+   "street": "133 Mill Lane",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "60565"
+  },
+  "contact": {
+   "email": "wen.novak74@example.com",
+   "preferred": "phone",
+   "phone": "+48 556 8951"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0075",
+  "name": "Uma Alvarez",
+  "segment": "Corporate",
+  "joined": "2023-06-23",
+  "active": true,
+  "address": {
+   "street": "80 Church Road",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "41727"
+  },
+  "contact": {
+   "email": "uma.alvarez75@mail.test",
+   "preferred": "email",
+   "phone": "+41 169 1199"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0076",
+  "name": "Viktor Brandt",
+  "segment": "Consumer",
+  "joined": "2022-08-24",
+  "active": false,
+  "address": {
+   "street": "27 Park Lane",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "78286"
+  },
+  "contact": {
+   "email": "viktor.brandt76@mail.test",
+   "preferred": "phone",
+   "phone": "+33 732 6672"
+  },
+  "tags": [
+   "wholesale",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0077",
+  "name": "Sven Jansen",
+  "segment": "Corporate",
+  "joined": "2021-08-28",
+  "active": true,
+  "address": {
+   "street": "105 Church Road",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "postcode": "63879"
+  },
+  "contact": {
+   "email": "sven.jansen77@corp.example",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0078",
+  "name": "Yara Weber",
+  "segment": "Home Office",
+  "joined": "2022-08-17",
+  "active": true,
+  "address": {
+   "street": "150 Park Lane",
+   "city": "Rome",
+   "country": "Italy",
+   "postcode": "31150"
+  },
+  "contact": {
+   "email": "yara.weber78@example.com",
+   "preferred": "email",
+   "phone": "+33 659 2158"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0079",
+  "name": "Leo Costa",
+  "segment": "Corporate",
+  "joined": "2023-09-05",
+  "active": true,
+  "address": {
+   "street": "172 Church Road",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "postcode": "86887"
+  },
+  "contact": {
+   "email": "leo.costa79@mail.test",
+   "preferred": "email",
+   "phone": "+37 525 5078"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0080",
+  "name": "Elif Schmidt",
+  "segment": "Consumer",
+  "joined": "2024-10-14",
+  "active": true,
+  "address": {
+   "street": "155 Mill Lane",
+   "city": "Turin",
+   "country": "Italy",
+   "postcode": "47155"
+  },
+  "contact": {
+   "email": "elif.schmidt80@example.com",
+   "preferred": "phone",
+   "phone": "+48 655 2427"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0081",
+  "name": "Leo Evans",
+  "segment": "Corporate",
+  "joined": "2021-12-27",
+  "active": false,
+  "address": {
+   "street": "15 Church Road",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "53654"
+  },
+  "contact": {
+   "email": "leo.evans81@mail.test",
+   "preferred": "phone",
+   "phone": "+39 963 1605"
+  },
+  "tags": [
+   "beta",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0082",
+  "name": "Greta Vega",
+  "segment": "Corporate",
+  "joined": "2023-08-20",
+  "active": true,
+  "address": {
+   "street": "162 Market Square",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "34851"
+  },
+  "contact": {
+   "email": "greta.vega82@example.com",
+   "preferred": "phone",
+   "phone": "+44 999 9144"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0083",
+  "name": "Jonas Costa",
+  "segment": "Corporate",
+  "joined": "2023-03-23",
+  "active": true,
+  "address": {
+   "street": "51 Market Square",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "96140"
+  },
+  "contact": {
+   "email": "jonas.costa83@example.com",
+   "preferred": "email",
+   "phone": "+43 399 2600"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0084",
+  "name": "Chloe Tanaka",
+  "segment": "Consumer",
+  "joined": "2021-11-09",
+  "active": false,
+  "address": {
+   "street": "66 Mill Lane",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "27185"
+  },
+  "contact": {
+   "email": "chloe.tanaka84@example.com",
+   "preferred": "email"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0085",
+  "name": "Omar Vega",
+  "segment": "Home Office",
+  "joined": "2022-08-27",
+  "active": true,
+  "address": {
+   "street": "41 Church Road",
+   "city": "Munich",
+   "country": "Germany",
+   "postcode": "11426"
+  },
+  "contact": {
+   "email": "omar.vega85@corp.example",
+   "preferred": "post",
+   "phone": "+30 758 6099"
+  },
+  "tags": [
+   "beta",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0086",
+  "name": "Finn Garcia",
+  "segment": "Consumer",
+  "joined": "2022-05-13",
+  "active": true,
+  "address": {
+   "street": "110 Station Road",
+   "city": "Munich",
+   "country": "Germany",
+   "postcode": "59840"
+  },
+  "contact": {
+   "email": "finn.garcia86@corp.example",
+   "preferred": "post"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0087",
+  "name": "Leo Ivanov",
+  "segment": "Corporate",
+  "joined": "2022-03-02",
+  "active": true,
+  "address": {
+   "street": "116 Station Road",
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "postcode": "97148"
+  },
+  "contact": {
+   "email": "leo.ivanov87@corp.example",
+   "preferred": "phone",
+   "phone": "+38 962 3445"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0088",
+  "name": "Ben Dubois",
+  "segment": "Consumer",
+  "joined": "2025-01-04",
+  "active": true,
+  "address": {
+   "street": "167 High Street",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "23966"
+  },
+  "contact": {
+   "email": "ben.dubois88@corp.example",
+   "preferred": "phone"
+  },
+  "tags": [
+   "referral",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0089",
+  "name": "Elif Tanaka",
+  "segment": "Corporate",
+  "joined": "2022-04-30",
+  "active": true,
+  "address": {
+   "street": "166 Church Road",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "38888"
+  },
+  "contact": {
+   "email": "elif.tanaka89@corp.example",
+   "preferred": "email",
+   "phone": "+48 781 3736"
+  },
+  "tags": [
+   "beta",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0090",
+  "name": "Chloe Vega",
+  "segment": "Consumer",
+  "joined": "2022-06-15",
+  "active": true,
+  "address": {
+   "street": "170 Park Lane",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "97452"
+  },
+  "contact": {
+   "email": "chloe.vega90@example.com",
+   "preferred": "email",
+   "phone": "+37 275 1006"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0091",
+  "name": "Zane Costa",
+  "segment": "Corporate",
+  "joined": "2024-12-16",
+  "active": true,
+  "address": {
+   "street": "124 Park Lane",
+   "city": "Rome",
+   "country": "Italy",
+   "postcode": "25871"
+  },
+  "contact": {
+   "email": "zane.costa91@example.com",
+   "preferred": "post",
+   "phone": "+36 823 8770"
+  },
+  "tags": [
+   "late-payer",
+   "referral",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0092",
+  "name": "Jonas Jansen",
+  "segment": "Corporate",
+  "joined": "2021-11-04",
+  "active": true,
+  "address": {
+   "street": "9 Station Road",
+   "city": "Barcelona",
+   "country": "Spain",
+   "postcode": "89887"
+  },
+  "contact": {
+   "email": "jonas.jansen92@corp.example",
+   "preferred": "post",
+   "phone": "+34 146 4469"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0093",
+  "name": "Finn Dubois",
+  "segment": "Corporate",
+  "joined": "2021-11-10",
+  "active": true,
+  "address": {
+   "street": "34 Church Road",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "16538"
+  },
+  "contact": {
+   "email": "finn.dubois93@example.com",
+   "preferred": "post",
+   "phone": "+34 898 6397"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0094",
+  "name": "Omar Vega",
+  "segment": "Consumer",
+  "joined": "2024-11-17",
+  "active": true,
+  "address": {
+   "street": "122 Market Square",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "57192"
+  },
+  "contact": {
+   "email": "omar.vega94@example.com",
+   "preferred": "email",
+   "phone": "+34 812 7291"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0095",
+  "name": "Noor Evans",
+  "segment": "Consumer",
+  "joined": "2025-01-13",
+  "active": true,
+  "address": {
+   "street": "171 Main Street",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "52560"
+  },
+  "contact": {
+   "email": "noor.evans95@corp.example",
+   "preferred": "phone",
+   "phone": "+36 958 5630"
+  },
+  "tags": [
+   "wholesale",
+   "vip",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0096",
+  "name": "Dev Brandt",
+  "segment": "Corporate",
+  "joined": "2023-05-20",
+  "active": true,
+  "address": {
+   "street": "24 Main Street",
+   "city": "Barcelona",
+   "country": "Spain",
+   "postcode": "12419"
+  },
+  "contact": {
+   "email": "dev.brandt96@mail.test",
+   "preferred": "post",
+   "phone": "+39 406 7741"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0097",
+  "name": "Noor Jansen",
+  "segment": "Consumer",
+  "joined": "2022-10-20",
+  "active": true,
+  "address": {
+   "street": "162 High Street",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "23344"
+  },
+  "contact": {
+   "email": "noor.jansen97@mail.test",
+   "preferred": "post",
+   "phone": "+34 559 6240"
+  },
+  "tags": [
+   "late-payer",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0098",
+  "name": "Uma Rossi",
+  "segment": "Consumer",
+  "joined": "2021-06-02",
+  "active": true,
+  "address": {
+   "street": "15 Station Road",
+   "city": "Madrid",
+   "country": "Spain",
+   "postcode": "64719"
+  },
+  "contact": {
+   "email": "uma.rossi98@example.com",
+   "preferred": "phone"
+  },
+  "tags": [
+   "newsletter",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0099",
+  "name": "Viktor Vega",
+  "segment": "Corporate",
+  "joined": "2023-10-21",
+  "active": true,
+  "address": {
+   "street": "127 Main Street",
+   "city": "Barcelona",
+   "country": "Spain",
+   "postcode": "90296"
+  },
+  "contact": {
+   "email": "viktor.vega99@corp.example",
+   "preferred": "email"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0100",
+  "name": "Rosa Ivanov",
+  "segment": "Consumer",
+  "joined": "2023-10-20",
+  "active": true,
+  "address": {
+   "street": "149 Mill Lane",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "14018"
+  },
+  "contact": {
+   "email": "rosa.ivanov100@mail.test",
+   "preferred": "email"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0101",
+  "name": "Petra Meyer",
+  "segment": "Corporate",
+  "joined": "2022-11-07",
+  "active": true,
+  "address": {
+   "street": "116 Church Road",
+   "city": "Turin",
+   "country": "Italy",
+   "postcode": "18912"
+  },
+  "contact": {
+   "email": "petra.meyer101@mail.test",
+   "preferred": "phone",
+   "phone": "+45 671 3737"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0102",
+  "name": "Wen Dubois",
+  "segment": "Consumer",
+  "joined": "2021-03-11",
+  "active": true,
+  "address": {
+   "street": "42 Station Road",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "62258"
+  },
+  "contact": {
+   "email": "wen.dubois102@corp.example",
+   "preferred": "phone",
+   "phone": "+49 607 1458"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0103",
+  "name": "Chloe Alvarez",
+  "segment": "Consumer",
+  "joined": "2024-10-12",
+  "active": true,
+  "address": {
+   "street": "4 Mill Lane",
+   "city": "London",
+   "country": "United Kingdom",
+   "postcode": "45033"
+  },
+  "contact": {
+   "email": "chloe.alvarez103@mail.test",
+   "preferred": "phone"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0104",
+  "name": "Maya Garcia",
+  "segment": "Home Office",
+  "joined": "2024-08-17",
+  "active": true,
+  "address": {
+   "street": "113 Park Lane",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "33882"
+  },
+  "contact": {
+   "email": "maya.garcia104@example.com",
+   "preferred": "email",
+   "phone": "+31 857 9200"
+  },
+  "tags": [
+   "newsletter",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0105",
+  "name": "Dev Ivanov",
+  "segment": "Home Office",
+  "joined": "2021-06-20",
+  "active": true,
+  "address": {
+   "street": "25 Main Street",
+   "city": "Paris",
+   "country": "France",
+   "postcode": "70435"
+  },
+  "contact": {
+   "email": "dev.ivanov105@mail.test",
+   "preferred": "post",
+   "phone": "+34 449 4607"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0106",
+  "name": "Sven Olsen",
+  "segment": "Home Office",
+  "joined": "2023-03-16",
+  "active": true,
+  "address": {
+   "street": "103 Market Square",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "10064"
+  },
+  "contact": {
+   "email": "sven.olsen106@example.com",
+   "preferred": "post",
+   "phone": "+36 355 2741"
+  },
+  "tags": [
+   "wholesale",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0107",
+  "name": "Finn Lopez",
+  "segment": "Consumer",
+  "joined": "2023-05-30",
+  "active": true,
+  "address": {
+   "street": "33 Church Road",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "38856"
+  },
+  "contact": {
+   "email": "finn.lopez107@mail.test",
+   "preferred": "phone"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0108",
+  "name": "Zane Ivanov",
+  "segment": "Consumer",
+  "joined": "2021-07-04",
+  "active": true,
+  "address": {
+   "street": "176 Church Road",
+   "city": "Galway",
+   "country": "Ireland",
+   "postcode": "52225"
+  },
+  "contact": {
+   "email": "zane.ivanov108@corp.example",
+   "preferred": "phone"
+  },
+  "tags": [
+   "late-payer",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0109",
+  "name": "Ines Rossi",
+  "segment": "Corporate",
+  "joined": "2025-01-01",
+  "active": false,
+  "address": {
+   "street": "104 Mill Lane",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "86321"
+  },
+  "contact": {
+   "email": "ines.rossi109@mail.test",
+   "preferred": "phone"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0110",
+  "name": "Zane Hansen",
+  "segment": "Home Office",
+  "joined": "2022-10-06",
+  "active": true,
+  "address": {
+   "street": "176 Station Road",
+   "city": "Lyon",
+   "country": "France",
+   "postcode": "95329"
+  },
+  "contact": {
+   "email": "zane.hansen110@example.com",
+   "preferred": "post",
+   "phone": "+34 136 4139"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0111",
+  "name": "Quinn Jansen",
+  "segment": "Corporate",
+  "joined": "2022-05-05",
+  "active": false,
+  "address": {
+   "street": "12 Main Street",
+   "city": "Galway",
+   "country": "Ireland",
+   "postcode": "82722"
+  },
+  "contact": {
+   "email": "quinn.jansen111@example.com",
+   "preferred": "phone",
+   "phone": "+49 521 3163"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0112",
+  "name": "Viktor Rossi",
+  "segment": "Consumer",
+  "joined": "2022-10-08",
+  "active": true,
+  "address": {
+   "street": "126 High Street",
+   "city": "Barcelona",
+   "country": "Spain",
+   "postcode": "92879"
+  },
+  "contact": {
+   "email": "viktor.rossi112@mail.test",
+   "preferred": "post",
+   "phone": "+48 470 6465"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0113",
+  "name": "Sven Rossi",
+  "segment": "Corporate",
+  "joined": "2023-11-24",
+  "active": true,
+  "address": {
+   "street": "155 Park Lane",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "33061"
+  },
+  "contact": {
+   "email": "sven.rossi113@mail.test",
+   "preferred": "phone"
+  },
+  "tags": [
+   "beta",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0114",
+  "name": "Quinn Novak",
+  "segment": "Consumer",
+  "joined": "2024-08-16",
+  "active": true,
+  "address": {
+   "street": "123 Park Lane",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "12773"
+  },
+  "contact": {
+   "email": "quinn.novak114@corp.example",
+   "preferred": "phone",
+   "phone": "+39 389 6380"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0115",
+  "name": "Finn Lopez",
+  "segment": "Corporate",
+  "joined": "2024-02-05",
+  "active": true,
+  "address": {
+   "street": "66 Main Street",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "56984"
+  },
+  "contact": {
+   "email": "finn.lopez115@mail.test",
+   "preferred": "phone",
+   "phone": "+41 282 7792"
+  },
+  "tags": [
+   "referral",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0116",
+  "name": "Wen Weber",
+  "segment": "Corporate",
+  "joined": "2021-09-07",
+  "active": true,
+  "address": {
+   "street": "32 Main Street",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "13233"
+  },
+  "contact": {
+   "email": "wen.weber116@mail.test",
+   "preferred": "email",
+   "phone": "+46 806 8916"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0117",
+  "name": "Leo Fischer",
+  "segment": "Corporate",
+  "joined": "2022-04-26",
+  "active": true,
+  "address": {
+   "street": "60 Station Road",
+   "city": "Munich",
+   "country": "Germany",
+   "postcode": "78811"
+  },
+  "contact": {
+   "email": "leo.fischer117@example.com",
+   "preferred": "email"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0118",
+  "name": "Yara Alvarez",
+  "segment": "Consumer",
+  "joined": "2022-03-18",
+  "active": true,
+  "address": {
+   "street": "3 Mill Lane",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "38619"
+  },
+  "contact": {
+   "email": "yara.alvarez118@corp.example",
+   "preferred": "email"
+  },
+  "tags": [
+   "newsletter",
+   "referral",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0119",
+  "name": "Finn Alvarez",
+  "segment": "Corporate",
+  "joined": "2025-01-16",
+  "active": true,
+  "address": {
+   "street": "147 Park Lane",
+   "city": "Turin",
+   "country": "Italy",
+   "postcode": "83529"
+  },
+  "contact": {
+   "email": "finn.alvarez119@corp.example",
+   "preferred": "email",
+   "phone": "+47 493 3935"
+  },
+  "tags": [
+   "referral",
+   "vip",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0120",
+  "name": "Uma Dubois",
+  "segment": "Home Office",
+  "joined": "2022-11-08",
+  "active": true,
+  "address": {
+   "street": "85 High Street",
+   "city": "Barcelona",
+   "country": "Spain",
+   "postcode": "99035"
+  },
+  "contact": {
+   "email": "uma.dubois120@corp.example",
+   "preferred": "post",
+   "phone": "+42 242 1515"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0121",
+  "name": "Tara Hansen",
+  "segment": "Consumer",
+  "joined": "2021-09-02",
+  "active": true,
+  "address": {
+   "street": "32 High Street",
+   "city": "Barcelona",
+   "country": "Spain",
+   "postcode": "58642"
+  },
+  "contact": {
+   "email": "tara.hansen121@corp.example",
+   "preferred": "email",
+   "phone": "+47 728 2878"
+  },
+  "tags": [
+   "late-payer",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0122",
+  "name": "Hugo Novak",
+  "segment": "Home Office",
+  "joined": "2022-11-18",
+  "active": true,
+  "address": {
+   "street": "28 Market Square",
+   "city": "Malmo",
+   "country": "Sweden",
+   "postcode": "13809"
+  },
+  "contact": {
+   "email": "hugo.novak122@corp.example",
+   "preferred": "phone"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0123",
+  "name": "Sven Jansen",
+  "segment": "Consumer",
+  "joined": "2021-10-04",
+  "active": true,
+  "address": {
+   "street": "67 Station Road",
+   "city": "Berlin",
+   "country": "Germany",
+   "postcode": "90227"
+  },
+  "contact": {
+   "email": "sven.jansen123@mail.test",
+   "preferred": "post",
+   "phone": "+44 948 2221"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0124",
+  "name": "Uma Schmidt",
+  "segment": "Home Office",
+  "joined": "2024-05-05",
+  "active": true,
+  "address": {
+   "street": "15 Park Lane",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "92697"
+  },
+  "contact": {
+   "email": "uma.schmidt124@corp.example",
+   "preferred": "post",
+   "phone": "+41 182 3433"
+  },
+  "tags": [
+   "beta",
+   "referral",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0125",
+  "name": "Uma Keller",
+  "segment": "Home Office",
+  "joined": "2024-04-10",
+  "active": false,
+  "address": {
+   "street": "5 Church Road",
+   "city": "Rome",
+   "country": "Italy",
+   "postcode": "27260"
+  },
+  "contact": {
+   "email": "uma.keller125@mail.test",
+   "preferred": "phone",
+   "phone": "+43 651 4287"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0126",
+  "name": "Noor Lopez",
+  "segment": "Consumer",
+  "joined": "2021-01-19",
+  "active": true,
+  "address": {
+   "street": "46 High Street",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "57201"
+  },
+  "contact": {
+   "email": "noor.lopez126@example.com",
+   "preferred": "email",
+   "phone": "+40 415 7887"
+  },
+  "tags": [
+   "referral",
+   "beta",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0127",
+  "name": "Leo Dubois",
+  "segment": "Consumer",
+  "joined": "2022-06-03",
+  "active": true,
+  "address": {
+   "street": "101 Park Lane",
+   "city": "Paris",
+   "country": "France",
+   "postcode": "48904"
+  },
+  "contact": {
+   "email": "leo.dubois127@mail.test",
+   "preferred": "email"
+  },
+  "tags": [
+   "vip",
+   "late-payer",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0128",
+  "name": "Noor Lopez",
+  "segment": "Corporate",
+  "joined": "2022-01-10",
+  "active": false,
+  "address": {
+   "street": "70 Park Lane",
+   "city": "Hamburg",
+   "country": "Germany",
+   "postcode": "93889"
+  },
+  "contact": {
+   "email": "noor.lopez128@example.com",
+   "preferred": "email",
+   "phone": "+43 212 6838"
+  },
+  "tags": [
+   "late-payer",
+   "referral",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0129",
+  "name": "Uma Keller",
+  "segment": "Corporate",
+  "joined": "2024-06-09",
+  "active": true,
+  "address": {
+   "street": "48 Church Road",
+   "city": "Barcelona",
+   "country": "Spain",
+   "postcode": "75285"
+  },
+  "contact": {
+   "email": "uma.keller129@example.com",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0130",
+  "name": "Hugo Vega",
+  "segment": "Consumer",
+  "joined": "2023-10-07",
+  "active": true,
+  "address": {
+   "street": "64 Station Road",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "44433"
+  },
+  "contact": {
+   "email": "hugo.vega130@corp.example",
+   "preferred": "phone",
+   "phone": "+34 217 7247"
+  },
+  "tags": [
+   "wholesale",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0131",
+  "name": "Tara Lopez",
+  "segment": "Corporate",
+  "joined": "2023-01-19",
+  "active": false,
+  "address": {
+   "street": "158 Station Road",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "13440"
+  },
+  "contact": {
+   "email": "tara.lopez131@example.com",
+   "preferred": "phone",
+   "phone": "+30 878 3032"
+  },
+  "tags": [
+   "late-payer",
+   "referral",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0132",
+  "name": "Tara Olsen",
+  "segment": "Consumer",
+  "joined": "2024-12-10",
+  "active": true,
+  "address": {
+   "street": "52 Station Road",
+   "city": "Naples",
+   "country": "Italy",
+   "postcode": "64360"
+  },
+  "contact": {
+   "email": "tara.olsen132@mail.test",
+   "preferred": "post",
+   "phone": "+49 892 8686"
+  },
+  "tags": [
+   "late-payer",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0133",
+  "name": "Ben Meyer",
+  "segment": "Consumer",
+  "joined": "2024-09-29",
+  "active": true,
+  "address": {
+   "street": "58 Mill Lane",
+   "city": "Malmo",
+   "country": "Sweden",
+   "postcode": "35053"
+  },
+  "contact": {
+   "email": "ben.meyer133@mail.test",
+   "preferred": "post",
+   "phone": "+42 692 5840"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0134",
+  "name": "Noor Ivanov",
+  "segment": "Consumer",
+  "joined": "2022-02-25",
+  "active": true,
+  "address": {
+   "street": "79 Park Lane",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "71441"
+  },
+  "contact": {
+   "email": "noor.ivanov134@corp.example",
+   "preferred": "post",
+   "phone": "+35 142 6498"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0135",
+  "name": "Chloe Costa",
+  "segment": "Corporate",
+  "joined": "2024-02-09",
+  "active": true,
+  "address": {
+   "street": "21 Main Street",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "postcode": "25149"
+  },
+  "contact": {
+   "email": "chloe.costa135@example.com",
+   "preferred": "email",
+   "phone": "+45 392 4164"
+  },
+  "tags": [
+   "late-payer",
+   "referral",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0136",
+  "name": "Ines Meyer",
+  "segment": "Consumer",
+  "joined": "2023-08-18",
+  "active": false,
+  "address": {
+   "street": "110 Mill Lane",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "47394"
+  },
+  "contact": {
+   "email": "ines.meyer136@example.com",
+   "preferred": "email",
+   "phone": "+49 115 2902"
+  },
+  "tags": [
+   "late-payer",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0137",
+  "name": "Wen Evans",
+  "segment": "Consumer",
+  "joined": "2021-11-18",
+  "active": true,
+  "address": {
+   "street": "171 Church Road",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "89946"
+  },
+  "contact": {
+   "email": "wen.evans137@example.com",
+   "preferred": "post",
+   "phone": "+36 126 2003"
+  },
+  "tags": [
+   "wholesale",
+   "referral",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0138",
+  "name": "Ben Ivanov",
+  "segment": "Consumer",
+  "joined": "2022-09-08",
+  "active": true,
+  "address": {
+   "street": "86 Main Street",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "31429"
+  },
+  "contact": {
+   "email": "ben.ivanov138@corp.example",
+   "preferred": "email",
+   "phone": "+37 574 9510"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0139",
+  "name": "Quinn Rossi",
+  "segment": "Consumer",
+  "joined": "2022-11-21",
+  "active": true,
+  "address": {
+   "street": "162 High Street",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "55554"
+  },
+  "contact": {
+   "email": "quinn.rossi139@corp.example",
+   "preferred": "post",
+   "phone": "+36 189 5912"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0140",
+  "name": "Zane Vega",
+  "segment": "Consumer",
+  "joined": "2022-12-02",
+  "active": true,
+  "address": {
+   "street": "133 Park Lane",
+   "city": "Berlin",
+   "country": "Germany",
+   "postcode": "19625"
+  },
+  "contact": {
+   "email": "zane.vega140@mail.test",
+   "preferred": "post",
+   "phone": "+30 711 3906"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0141",
+  "name": "Elif Tanaka",
+  "segment": "Corporate",
+  "joined": "2022-01-12",
+  "active": false,
+  "address": {
+   "street": "154 Church Road",
+   "city": "Munich",
+   "country": "Germany",
+   "postcode": "38151"
+  },
+  "contact": {
+   "email": "elif.tanaka141@mail.test",
+   "preferred": "email",
+   "phone": "+39 290 7800"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0142",
+  "name": "Ines Brandt",
+  "segment": "Home Office",
+  "joined": "2022-02-21",
+  "active": true,
+  "address": {
+   "street": "82 Station Road",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "67685"
+  },
+  "contact": {
+   "email": "ines.brandt142@example.com",
+   "preferred": "post",
+   "phone": "+40 342 5683"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0143",
+  "name": "Leo Lopez",
+  "segment": "Consumer",
+  "joined": "2024-03-20",
+  "active": true,
+  "address": {
+   "street": "19 Church Road",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "49822"
+  },
+  "contact": {
+   "email": "leo.lopez143@corp.example",
+   "preferred": "post",
+   "phone": "+43 108 8925"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0144",
+  "name": "Sven Alvarez",
+  "segment": "Consumer",
+  "joined": "2024-12-11",
+  "active": true,
+  "address": {
+   "street": "154 Church Road",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "49711"
+  },
+  "contact": {
+   "email": "sven.alvarez144@example.com",
+   "preferred": "phone",
+   "phone": "+47 696 2003"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0145",
+  "name": "Maya Alvarez",
+  "segment": "Consumer",
+  "joined": "2022-01-16",
+  "active": true,
+  "address": {
+   "street": "34 Market Square",
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "postcode": "92479"
+  },
+  "contact": {
+   "email": "maya.alvarez145@corp.example",
+   "preferred": "email"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0146",
+  "name": "Finn Novak",
+  "segment": "Corporate",
+  "joined": "2025-01-26",
+  "active": true,
+  "address": {
+   "street": "138 Station Road",
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "postcode": "45655"
+  },
+  "contact": {
+   "email": "finn.novak146@example.com",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0147",
+  "name": "Maya Costa",
+  "segment": "Corporate",
+  "joined": "2022-04-11",
+  "active": true,
+  "address": {
+   "street": "131 Park Lane",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "69229"
+  },
+  "contact": {
+   "email": "maya.costa147@corp.example",
+   "preferred": "post"
+  },
+  "tags": [
+   "late-payer",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0148",
+  "name": "Finn Fischer",
+  "segment": "Corporate",
+  "joined": "2023-10-05",
+  "active": true,
+  "address": {
+   "street": "28 Park Lane",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "43378"
+  },
+  "contact": {
+   "email": "finn.fischer148@corp.example",
+   "preferred": "email",
+   "phone": "+35 112 8353"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0149",
+  "name": "Tara Brandt",
+  "segment": "Consumer",
+  "joined": "2024-10-28",
+  "active": true,
+  "address": {
+   "street": "97 Mill Lane",
+   "city": "Turin",
+   "country": "Italy",
+   "postcode": "90933"
+  },
+  "contact": {
+   "email": "tara.brandt149@mail.test",
+   "preferred": "post"
+  },
+  "tags": [
+   "beta",
+   "vip",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0150",
+  "name": "Sven Garcia",
+  "segment": "Home Office",
+  "joined": "2022-11-21",
+  "active": true,
+  "address": {
+   "street": "77 Park Lane",
+   "city": "Milan",
+   "country": "Italy",
+   "postcode": "39988"
+  },
+  "contact": {
+   "email": "sven.garcia150@example.com",
+   "preferred": "phone",
+   "phone": "+47 435 4607"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0151",
+  "name": "Yara Jansen",
+  "segment": "Consumer",
+  "joined": "2021-02-20",
+  "active": false,
+  "address": {
+   "street": "64 Church Road",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "61282"
+  },
+  "contact": {
+   "email": "yara.jansen151@corp.example",
+   "preferred": "email",
+   "phone": "+30 256 1903"
+  },
+  "tags": [
+   "late-payer",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0152",
+  "name": "Greta Jansen",
+  "segment": "Consumer",
+  "joined": "2023-05-12",
+  "active": true,
+  "address": {
+   "street": "180 Market Square",
+   "city": "Naples",
+   "country": "Italy",
+   "postcode": "72479"
+  },
+  "contact": {
+   "email": "greta.jansen152@example.com",
+   "preferred": "email",
+   "phone": "+45 711 1614"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0153",
+  "name": "Ben Dubois",
+  "segment": "Home Office",
+  "joined": "2021-12-17",
+  "active": true,
+  "address": {
+   "street": "78 Station Road",
+   "city": "Munich",
+   "country": "Germany",
+   "postcode": "43972"
+  },
+  "contact": {
+   "email": "ben.dubois153@mail.test",
+   "preferred": "email"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0154",
+  "name": "Rosa Jansen",
+  "segment": "Consumer",
+  "joined": "2024-04-25",
+  "active": true,
+  "address": {
+   "street": "47 Main Street",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "46861"
+  },
+  "contact": {
+   "email": "rosa.jansen154@example.com",
+   "preferred": "phone",
+   "phone": "+48 613 9741"
+  },
+  "tags": [
+   "beta",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0155",
+  "name": "Ines Ivanov",
+  "segment": "Consumer",
+  "joined": "2023-12-12",
+  "active": true,
+  "address": {
+   "street": "128 Main Street",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "84830"
+  },
+  "contact": {
+   "email": "ines.ivanov155@example.com",
+   "preferred": "post",
+   "phone": "+45 832 1403"
+  },
+  "tags": [
+   "wholesale",
+   "referral",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0156",
+  "name": "Zane Alvarez",
+  "segment": "Corporate",
+  "joined": "2024-10-14",
+  "active": true,
+  "address": {
+   "street": "167 Station Road",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "45448"
+  },
+  "contact": {
+   "email": "zane.alvarez156@corp.example",
+   "preferred": "post",
+   "phone": "+35 129 5425"
+  },
+  "tags": [
+   "wholesale",
+   "referral",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0157",
+  "name": "Rosa Olsen",
+  "segment": "Corporate",
+  "joined": "2024-03-11",
+  "active": true,
+  "address": {
+   "street": "10 Market Square",
+   "city": "Berlin",
+   "country": "Germany",
+   "postcode": "80101"
+  },
+  "contact": {
+   "email": "rosa.olsen157@corp.example",
+   "preferred": "post"
+  },
+  "tags": [
+   "referral",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0158",
+  "name": "Wen Rossi",
+  "segment": "Home Office",
+  "joined": "2023-01-16",
+  "active": true,
+  "address": {
+   "street": "89 Main Street",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "60346"
+  },
+  "contact": {
+   "email": "wen.rossi158@mail.test",
+   "preferred": "post",
+   "phone": "+42 686 5047"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0159",
+  "name": "Viktor Evans",
+  "segment": "Corporate",
+  "joined": "2022-09-23",
+  "active": true,
+  "address": {
+   "street": "116 Main Street",
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "postcode": "62632"
+  },
+  "contact": {
+   "email": "viktor.evans159@corp.example",
+   "preferred": "phone",
+   "phone": "+34 320 8462"
+  },
+  "tags": [
+   "vip",
+   "wholesale",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0160",
+  "name": "Leo Meyer",
+  "segment": "Consumer",
+  "joined": "2021-02-21",
+  "active": false,
+  "address": {
+   "street": "49 Main Street",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "71525"
+  },
+  "contact": {
+   "email": "leo.meyer160@mail.test",
+   "preferred": "email",
+   "phone": "+44 658 8434"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0161",
+  "name": "Sven Novak",
+  "segment": "Home Office",
+  "joined": "2023-07-15",
+  "active": true,
+  "address": {
+   "street": "112 Main Street",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "67113"
+  },
+  "contact": {
+   "email": "sven.novak161@corp.example",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0162",
+  "name": "Viktor Ivanov",
+  "segment": "Home Office",
+  "joined": "2023-11-13",
+  "active": true,
+  "address": {
+   "street": "139 Church Road",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "83524"
+  },
+  "contact": {
+   "email": "viktor.ivanov162@mail.test",
+   "preferred": "post"
+  },
+  "tags": [
+   "late-payer",
+   "referral",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0163",
+  "name": "Chloe Costa",
+  "segment": "Consumer",
+  "joined": "2021-02-19",
+  "active": true,
+  "address": {
+   "street": "74 Mill Lane",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "28255"
+  },
+  "contact": {
+   "email": "chloe.costa163@example.com",
+   "preferred": "phone",
+   "phone": "+43 235 1265"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0164",
+  "name": "Kira Brandt",
+  "segment": "Consumer",
+  "joined": "2023-03-15",
+  "active": true,
+  "address": {
+   "street": "91 Park Lane",
+   "city": "Hamburg",
+   "country": "Germany",
+   "postcode": "71062"
+  },
+  "contact": {
+   "email": "kira.brandt164@mail.test",
+   "preferred": "email"
+  },
+  "tags": [
+   "beta",
+   "referral",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0165",
+  "name": "Finn Rossi",
+  "segment": "Corporate",
+  "joined": "2021-01-09",
+  "active": true,
+  "address": {
+   "street": "102 Main Street",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "22893"
+  },
+  "contact": {
+   "email": "finn.rossi165@example.com",
+   "preferred": "phone",
+   "phone": "+40 251 7436"
+  },
+  "tags": [
+   "late-payer",
+   "referral",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0166",
+  "name": "Ines Vega",
+  "segment": "Consumer",
+  "joined": "2023-11-18",
+  "active": true,
+  "address": {
+   "street": "62 Station Road",
+   "city": "Hamburg",
+   "country": "Germany",
+   "postcode": "43044"
+  },
+  "contact": {
+   "email": "ines.vega166@corp.example",
+   "preferred": "phone",
+   "phone": "+48 807 1103"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0167",
+  "name": "Chloe Vega",
+  "segment": "Consumer",
+  "joined": "2022-02-15",
+  "active": true,
+  "address": {
+   "street": "148 High Street",
+   "city": "Malmo",
+   "country": "Sweden",
+   "postcode": "56300"
+  },
+  "contact": {
+   "email": "chloe.vega167@corp.example",
+   "preferred": "phone",
+   "phone": "+43 807 2646"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0168",
+  "name": "Jonas Jansen",
+  "segment": "Corporate",
+  "joined": "2021-09-18",
+  "active": true,
+  "address": {
+   "street": "63 Main Street",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "25205"
+  },
+  "contact": {
+   "email": "jonas.jansen168@corp.example",
+   "preferred": "post",
+   "phone": "+41 728 8004"
+  },
+  "tags": [
+   "referral",
+   "beta",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0169",
+  "name": "Wen Keller",
+  "segment": "Home Office",
+  "joined": "2024-09-30",
+  "active": true,
+  "address": {
+   "street": "24 Market Square",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "45612"
+  },
+  "contact": {
+   "email": "wen.keller169@mail.test",
+   "preferred": "phone"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0170",
+  "name": "Jonas Brandt",
+  "segment": "Consumer",
+  "joined": "2023-08-17",
+  "active": true,
+  "address": {
+   "street": "22 Station Road",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "29330"
+  },
+  "contact": {
+   "email": "jonas.brandt170@corp.example",
+   "preferred": "email"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0171",
+  "name": "Omar Costa",
+  "segment": "Home Office",
+  "joined": "2023-10-16",
+  "active": false,
+  "address": {
+   "street": "23 Park Lane",
+   "city": "Munich",
+   "country": "Germany",
+   "postcode": "39632"
+  },
+  "contact": {
+   "email": "omar.costa171@example.com",
+   "preferred": "email",
+   "phone": "+41 656 8381"
+  },
+  "tags": [
+   "newsletter",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0172",
+  "name": "Zane Evans",
+  "segment": "Consumer",
+  "joined": "2024-05-14",
+  "active": true,
+  "address": {
+   "street": "146 Market Square",
+   "city": "Lyon",
+   "country": "France",
+   "postcode": "41535"
+  },
+  "contact": {
+   "email": "zane.evans172@mail.test",
+   "preferred": "post"
+  },
+  "tags": [
+   "newsletter",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0173",
+  "name": "Finn Schmidt",
+  "segment": "Corporate",
+  "joined": "2021-11-05",
+  "active": true,
+  "address": {
+   "street": "53 Park Lane",
+   "city": "Lyon",
+   "country": "France",
+   "postcode": "84080"
+  },
+  "contact": {
+   "email": "finn.schmidt173@example.com",
+   "preferred": "email",
+   "phone": "+45 298 8720"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0174",
+  "name": "Ana Fischer",
+  "segment": "Corporate",
+  "joined": "2022-03-02",
+  "active": true,
+  "address": {
+   "street": "128 Station Road",
+   "city": "Paris",
+   "country": "France",
+   "postcode": "57308"
+  },
+  "contact": {
+   "email": "ana.fischer174@example.com",
+   "preferred": "phone",
+   "phone": "+39 168 2674"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0175",
+  "name": "Kira Tanaka",
+  "segment": "Consumer",
+  "joined": "2022-01-15",
+  "active": true,
+  "address": {
+   "street": "76 Park Lane",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "89908"
+  },
+  "contact": {
+   "email": "kira.tanaka175@example.com",
+   "preferred": "email",
+   "phone": "+30 859 9558"
+  },
+  "tags": [
+   "wholesale",
+   "beta",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0176",
+  "name": "Hugo Lopez",
+  "segment": "Home Office",
+  "joined": "2024-11-25",
+  "active": true,
+  "address": {
+   "street": "111 Station Road",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "postcode": "17220"
+  },
+  "contact": {
+   "email": "hugo.lopez176@mail.test",
+   "preferred": "post"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0177",
+  "name": "Ines Dubois",
+  "segment": "Consumer",
+  "joined": "2024-03-15",
+  "active": true,
+  "address": {
+   "street": "165 Market Square",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "95429"
+  },
+  "contact": {
+   "email": "ines.dubois177@corp.example",
+   "preferred": "post",
+   "phone": "+41 327 1206"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0178",
+  "name": "Zane Schmidt",
+  "segment": "Home Office",
+  "joined": "2022-04-29",
+  "active": true,
+  "address": {
+   "street": "2 Market Square",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "50572"
+  },
+  "contact": {
+   "email": "zane.schmidt178@corp.example",
+   "preferred": "post",
+   "phone": "+32 297 1298"
+  },
+  "tags": [
+   "vip",
+   "newsletter",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0179",
+  "name": "Wen Olsen",
+  "segment": "Consumer",
+  "joined": "2021-03-02",
+  "active": true,
+  "address": {
+   "street": "1 Main Street",
+   "city": "Paris",
+   "country": "France",
+   "postcode": "64118"
+  },
+  "contact": {
+   "email": "wen.olsen179@corp.example",
+   "preferred": "phone"
+  },
+  "tags": [
+   "referral",
+   "beta",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0180",
+  "name": "Dev Weber",
+  "segment": "Consumer",
+  "joined": "2023-03-08",
+  "active": true,
+  "address": {
+   "street": "1 Main Street",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "16952"
+  },
+  "contact": {
+   "email": "dev.weber180@mail.test",
+   "preferred": "phone",
+   "phone": "+31 965 8900"
+  },
+  "tags": [
+   "referral",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0181",
+  "name": "Dev Costa",
+  "segment": "Consumer",
+  "joined": "2022-01-05",
+  "active": true,
+  "address": {
+   "street": "177 High Street",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "51987"
+  },
+  "contact": {
+   "email": "dev.costa181@mail.test",
+   "preferred": "phone",
+   "phone": "+46 709 5511"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0182",
+  "name": "Ben Jansen",
+  "segment": "Home Office",
+  "joined": "2021-12-03",
+  "active": true,
+  "address": {
+   "street": "168 Park Lane",
+   "city": "Galway",
+   "country": "Ireland",
+   "postcode": "66649"
+  },
+  "contact": {
+   "email": "ben.jansen182@corp.example",
+   "preferred": "email",
+   "phone": "+41 828 2942"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0183",
+  "name": "Wen Dubois",
+  "segment": "Consumer",
+  "joined": "2024-02-09",
+  "active": true,
+  "address": {
+   "street": "117 Park Lane",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "85344"
+  },
+  "contact": {
+   "email": "wen.dubois183@mail.test",
+   "preferred": "post",
+   "phone": "+32 651 3789"
+  },
+  "tags": [
+   "late-payer",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0184",
+  "name": "Ben Lopez",
+  "segment": "Consumer",
+  "joined": "2021-10-01",
+  "active": true,
+  "address": {
+   "street": "23 High Street",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "42093"
+  },
+  "contact": {
+   "email": "ben.lopez184@example.com",
+   "preferred": "email",
+   "phone": "+34 931 2433"
+  },
+  "tags": [
+   "vip",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0185",
+  "name": "Chloe Vega",
+  "segment": "Corporate",
+  "joined": "2022-09-07",
+  "active": false,
+  "address": {
+   "street": "87 Mill Lane",
+   "city": "Hamburg",
+   "country": "Germany",
+   "postcode": "86980"
+  },
+  "contact": {
+   "email": "chloe.vega185@corp.example",
+   "preferred": "phone",
+   "phone": "+33 234 1744"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0186",
+  "name": "Finn Ivanov",
+  "segment": "Consumer",
+  "joined": "2021-09-21",
+  "active": true,
+  "address": {
+   "street": "42 Park Lane",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "23384"
+  },
+  "contact": {
+   "email": "finn.ivanov186@mail.test",
+   "preferred": "email",
+   "phone": "+49 790 1716"
+  },
+  "tags": [
+   "late-payer",
+   "vip",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0187",
+  "name": "Ines Lopez",
+  "segment": "Consumer",
+  "joined": "2022-12-27",
+  "active": true,
+  "address": {
+   "street": "176 Park Lane",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "11873"
+  },
+  "contact": {
+   "email": "ines.lopez187@example.com",
+   "preferred": "phone"
+  },
+  "tags": [
+   "beta",
+   "wholesale",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0188",
+  "name": "Greta Tanaka",
+  "segment": "Consumer",
+  "joined": "2023-06-22",
+  "active": true,
+  "address": {
+   "street": "171 Market Square",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "79566"
+  },
+  "contact": {
+   "email": "greta.tanaka188@mail.test",
+   "preferred": "email",
+   "phone": "+44 468 4695"
+  },
+  "tags": [
+   "referral",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0189",
+  "name": "Petra Brandt",
+  "segment": "Corporate",
+  "joined": "2024-03-15",
+  "active": true,
+  "address": {
+   "street": "81 Mill Lane",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "66229"
+  },
+  "contact": {
+   "email": "petra.brandt189@example.com",
+   "preferred": "email"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0190",
+  "name": "Viktor Evans",
+  "segment": "Corporate",
+  "joined": "2021-11-01",
+  "active": true,
+  "address": {
+   "street": "65 Station Road",
+   "city": "Munich",
+   "country": "Germany",
+   "postcode": "87357"
+  },
+  "contact": {
+   "email": "viktor.evans190@example.com",
+   "preferred": "phone",
+   "phone": "+42 352 9190"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0191",
+  "name": "Maya Fischer",
+  "segment": "Corporate",
+  "joined": "2025-01-13",
+  "active": true,
+  "address": {
+   "street": "80 Station Road",
+   "city": "Hamburg",
+   "country": "Germany",
+   "postcode": "38696"
+  },
+  "contact": {
+   "email": "maya.fischer191@corp.example",
+   "preferred": "phone",
+   "phone": "+33 225 1543"
+  },
+  "tags": [
+   "newsletter",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0192",
+  "name": "Zane Costa",
+  "segment": "Consumer",
+  "joined": "2021-02-14",
+  "active": true,
+  "address": {
+   "street": "76 High Street",
+   "city": "London",
+   "country": "United Kingdom",
+   "postcode": "57711"
+  },
+  "contact": {
+   "email": "zane.costa192@corp.example",
+   "preferred": "email",
+   "phone": "+32 804 4619"
+  },
+  "tags": [
+   "referral",
+   "newsletter",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0193",
+  "name": "Maya Evans",
+  "segment": "Home Office",
+  "joined": "2021-09-11",
+  "active": true,
+  "address": {
+   "street": "86 Main Street",
+   "city": "Galway",
+   "country": "Ireland",
+   "postcode": "44166"
+  },
+  "contact": {
+   "email": "maya.evans193@example.com",
+   "preferred": "email",
+   "phone": "+44 159 3922"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0194",
+  "name": "Hugo Dubois",
+  "segment": "Corporate",
+  "joined": "2023-03-29",
+  "active": true,
+  "address": {
+   "street": "140 Station Road",
+   "city": "Malmo",
+   "country": "Sweden",
+   "postcode": "97003"
+  },
+  "contact": {
+   "email": "hugo.dubois194@corp.example",
+   "preferred": "post",
+   "phone": "+43 181 5964"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0195",
+  "name": "Finn Evans",
+  "segment": "Corporate",
+  "joined": "2023-12-08",
+  "active": true,
+  "address": {
+   "street": "31 Main Street",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "94100"
+  },
+  "contact": {
+   "email": "finn.evans195@example.com",
+   "preferred": "phone",
+   "phone": "+49 331 4355"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0196",
+  "name": "Finn Novak",
+  "segment": "Home Office",
+  "joined": "2021-04-24",
+  "active": true,
+  "address": {
+   "street": "13 Mill Lane",
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "postcode": "47867"
+  },
+  "contact": {
+   "email": "finn.novak196@mail.test",
+   "preferred": "phone"
+  },
+  "tags": [
+   "late-payer",
+   "beta",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0197",
+  "name": "Uma Alvarez",
+  "segment": "Consumer",
+  "joined": "2022-03-16",
+  "active": true,
+  "address": {
+   "street": "31 Park Lane",
+   "city": "Naples",
+   "country": "Italy",
+   "postcode": "85041"
+  },
+  "contact": {
+   "email": "uma.alvarez197@example.com",
+   "preferred": "post",
+   "phone": "+41 706 5524"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0198",
+  "name": "Ines Fischer",
+  "segment": "Home Office",
+  "joined": "2022-08-28",
+  "active": true,
+  "address": {
+   "street": "123 Mill Lane",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "60367"
+  },
+  "contact": {
+   "email": "ines.fischer198@corp.example",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0199",
+  "name": "Noor Rossi",
+  "segment": "Corporate",
+  "joined": "2025-01-09",
+  "active": true,
+  "address": {
+   "street": "103 Park Lane",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "81824"
+  },
+  "contact": {
+   "email": "noor.rossi199@example.com",
+   "preferred": "post",
+   "phone": "+46 591 2175"
+  },
+  "tags": [
+   "beta",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0200",
+  "name": "Kira Ivanov",
+  "segment": "Corporate",
+  "joined": "2024-09-12",
+  "active": true,
+  "address": {
+   "street": "16 Market Square",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "65715"
+  },
+  "contact": {
+   "email": "kira.ivanov200@corp.example",
+   "preferred": "email",
+   "phone": "+44 395 2838"
+  },
+  "tags": [
+   "late-payer",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0201",
+  "name": "Greta Brandt",
+  "segment": "Consumer",
+  "joined": "2024-04-06",
+  "active": true,
+  "address": {
+   "street": "37 Main Street",
+   "city": "Turin",
+   "country": "Italy",
+   "postcode": "79912"
+  },
+  "contact": {
+   "email": "greta.brandt201@mail.test",
+   "preferred": "email"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0202",
+  "name": "Wen Weber",
+  "segment": "Consumer",
+  "joined": "2021-12-30",
+  "active": true,
+  "address": {
+   "street": "81 Church Road",
+   "city": "Galway",
+   "country": "Ireland",
+   "postcode": "40487"
+  },
+  "contact": {
+   "email": "wen.weber202@corp.example",
+   "preferred": "email"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0203",
+  "name": "Zane Alvarez",
+  "segment": "Corporate",
+  "joined": "2023-01-02",
+  "active": true,
+  "address": {
+   "street": "146 Station Road",
+   "city": "Malmo",
+   "country": "Sweden",
+   "postcode": "85678"
+  },
+  "contact": {
+   "email": "zane.alvarez203@corp.example",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0204",
+  "name": "Uma Novak",
+  "segment": "Home Office",
+  "joined": "2021-08-14",
+  "active": true,
+  "address": {
+   "street": "138 High Street",
+   "city": "Naples",
+   "country": "Italy",
+   "postcode": "34463"
+  },
+  "contact": {
+   "email": "uma.novak204@corp.example",
+   "preferred": "post",
+   "phone": "+42 241 8449"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0205",
+  "name": "Zane Alvarez",
+  "segment": "Home Office",
+  "joined": "2021-07-04",
+  "active": true,
+  "address": {
+   "street": "23 High Street",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "41960"
+  },
+  "contact": {
+   "email": "zane.alvarez205@mail.test",
+   "preferred": "phone",
+   "phone": "+47 750 6633"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0206",
+  "name": "Elif Hansen",
+  "segment": "Corporate",
+  "joined": "2024-07-19",
+  "active": true,
+  "address": {
+   "street": "120 Main Street",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "40989"
+  },
+  "contact": {
+   "email": "elif.hansen206@corp.example",
+   "preferred": "phone",
+   "phone": "+43 712 6919"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0207",
+  "name": "Yara Meyer",
+  "segment": "Corporate",
+  "joined": "2023-07-16",
+  "active": true,
+  "address": {
+   "street": "92 High Street",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "22456"
+  },
+  "contact": {
+   "email": "yara.meyer207@corp.example",
+   "preferred": "email",
+   "phone": "+39 970 7655"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0208",
+  "name": "Maya Dubois",
+  "segment": "Corporate",
+  "joined": "2023-01-01",
+  "active": true,
+  "address": {
+   "street": "165 Market Square",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "99386"
+  },
+  "contact": {
+   "email": "maya.dubois208@corp.example",
+   "preferred": "email",
+   "phone": "+32 221 1931"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0209",
+  "name": "Noor Lopez",
+  "segment": "Consumer",
+  "joined": "2021-08-18",
+  "active": true,
+  "address": {
+   "street": "64 Mill Lane",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "13287"
+  },
+  "contact": {
+   "email": "noor.lopez209@mail.test",
+   "preferred": "post",
+   "phone": "+31 294 9689"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0210",
+  "name": "Dev Dubois",
+  "segment": "Consumer",
+  "joined": "2023-05-05",
+  "active": true,
+  "address": {
+   "street": "75 Church Road",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "75554"
+  },
+  "contact": {
+   "email": "dev.dubois210@corp.example",
+   "preferred": "phone",
+   "phone": "+43 685 4067"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0211",
+  "name": "Tara Olsen",
+  "segment": "Home Office",
+  "joined": "2021-03-30",
+  "active": true,
+  "address": {
+   "street": "51 Church Road",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "27397"
+  },
+  "contact": {
+   "email": "tara.olsen211@corp.example",
+   "preferred": "email",
+   "phone": "+47 207 5593"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0212",
+  "name": "Dev Alvarez",
+  "segment": "Home Office",
+  "joined": "2023-05-15",
+  "active": true,
+  "address": {
+   "street": "62 Market Square",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "71461"
+  },
+  "contact": {
+   "email": "dev.alvarez212@corp.example",
+   "preferred": "email",
+   "phone": "+47 307 1358"
+  },
+  "tags": [
+   "beta",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0213",
+  "name": "Petra Hansen",
+  "segment": "Corporate",
+  "joined": "2021-12-04",
+  "active": false,
+  "address": {
+   "street": "74 Main Street",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "37595"
+  },
+  "contact": {
+   "email": "petra.hansen213@example.com",
+   "preferred": "phone",
+   "phone": "+32 323 2947"
+  },
+  "tags": [
+   "newsletter",
+   "wholesale",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0214",
+  "name": "Sven Costa",
+  "segment": "Corporate",
+  "joined": "2022-07-03",
+  "active": true,
+  "address": {
+   "street": "19 Park Lane",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "90855"
+  },
+  "contact": {
+   "email": "sven.costa214@corp.example",
+   "preferred": "email",
+   "phone": "+48 189 3915"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0215",
+  "name": "Leo Brandt",
+  "segment": "Consumer",
+  "joined": "2021-04-21",
+  "active": true,
+  "address": {
+   "street": "129 Main Street",
+   "city": "Naples",
+   "country": "Italy",
+   "postcode": "48614"
+  },
+  "contact": {
+   "email": "leo.brandt215@example.com",
+   "preferred": "email",
+   "phone": "+40 759 4325"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0216",
+  "name": "Greta Rossi",
+  "segment": "Consumer",
+  "joined": "2024-11-15",
+  "active": true,
+  "address": {
+   "street": "33 Main Street",
+   "city": "Milan",
+   "country": "Italy",
+   "postcode": "97457"
+  },
+  "contact": {
+   "email": "greta.rossi216@corp.example",
+   "preferred": "email",
+   "phone": "+38 442 5295"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0217",
+  "name": "Greta Tanaka",
+  "segment": "Corporate",
+  "joined": "2024-01-02",
+  "active": false,
+  "address": {
+   "street": "19 Park Lane",
+   "city": "Malmo",
+   "country": "Sweden",
+   "postcode": "27880"
+  },
+  "contact": {
+   "email": "greta.tanaka217@corp.example",
+   "preferred": "post",
+   "phone": "+31 468 2927"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0218",
+  "name": "Leo Tanaka",
+  "segment": "Corporate",
+  "joined": "2022-06-24",
+  "active": false,
+  "address": {
+   "street": "74 Park Lane",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "42933"
+  },
+  "contact": {
+   "email": "leo.tanaka218@example.com",
+   "preferred": "email",
+   "phone": "+36 836 4028"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0219",
+  "name": "Yara Brandt",
+  "segment": "Consumer",
+  "joined": "2023-09-04",
+  "active": true,
+  "address": {
+   "street": "128 Market Square",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "91476"
+  },
+  "contact": {
+   "email": "yara.brandt219@corp.example",
+   "preferred": "phone"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0220",
+  "name": "Finn Garcia",
+  "segment": "Home Office",
+  "joined": "2024-05-17",
+  "active": true,
+  "address": {
+   "street": "34 Station Road",
+   "city": "Madrid",
+   "country": "Spain",
+   "postcode": "52921"
+  },
+  "contact": {
+   "email": "finn.garcia220@corp.example",
+   "preferred": "phone",
+   "phone": "+32 444 8323"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0221",
+  "name": "Maya Garcia",
+  "segment": "Corporate",
+  "joined": "2024-08-26",
+  "active": true,
+  "address": {
+   "street": "37 Park Lane",
+   "city": "Madrid",
+   "country": "Spain",
+   "postcode": "32879"
+  },
+  "contact": {
+   "email": "maya.garcia221@corp.example",
+   "preferred": "post",
+   "phone": "+43 250 4813"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0222",
+  "name": "Sven Olsen",
+  "segment": "Corporate",
+  "joined": "2021-11-12",
+  "active": true,
+  "address": {
+   "street": "93 Church Road",
+   "city": "Paris",
+   "country": "France",
+   "postcode": "35885"
+  },
+  "contact": {
+   "email": "sven.olsen222@example.com",
+   "preferred": "phone",
+   "phone": "+47 603 1391"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0223",
+  "name": "Dev Evans",
+  "segment": "Corporate",
+  "joined": "2022-05-11",
+  "active": true,
+  "address": {
+   "street": "11 Main Street",
+   "city": "Berlin",
+   "country": "Germany",
+   "postcode": "94188"
+  },
+  "contact": {
+   "email": "dev.evans223@mail.test",
+   "preferred": "post",
+   "phone": "+43 766 7706"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0224",
+  "name": "Ben Meyer",
+  "segment": "Home Office",
+  "joined": "2021-09-06",
+  "active": false,
+  "address": {
+   "street": "18 Main Street",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "90703"
+  },
+  "contact": {
+   "email": "ben.meyer224@mail.test",
+   "preferred": "post",
+   "phone": "+42 873 8639"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0225",
+  "name": "Zane Dubois",
+  "segment": "Corporate",
+  "joined": "2022-08-19",
+  "active": true,
+  "address": {
+   "street": "169 Main Street",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "53257"
+  },
+  "contact": {
+   "email": "zane.dubois225@example.com",
+   "preferred": "phone",
+   "phone": "+41 267 6480"
+  },
+  "tags": [
+   "wholesale",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0226",
+  "name": "Uma Fischer",
+  "segment": "Consumer",
+  "joined": "2021-05-15",
+  "active": true,
+  "address": {
+   "street": "28 Main Street",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "postcode": "53840"
+  },
+  "contact": {
+   "email": "uma.fischer226@mail.test",
+   "preferred": "email",
+   "phone": "+49 719 8643"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0227",
+  "name": "Chloe Olsen",
+  "segment": "Consumer",
+  "joined": "2024-05-07",
+  "active": true,
+  "address": {
+   "street": "41 Mill Lane",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "88684"
+  },
+  "contact": {
+   "email": "chloe.olsen227@corp.example",
+   "preferred": "post",
+   "phone": "+37 281 6044"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0228",
+  "name": "Omar Fischer",
+  "segment": "Consumer",
+  "joined": "2022-05-08",
+  "active": true,
+  "address": {
+   "street": "77 Park Lane",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "51915"
+  },
+  "contact": {
+   "email": "omar.fischer228@corp.example",
+   "preferred": "email",
+   "phone": "+36 905 7807"
+  },
+  "tags": [
+   "wholesale",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0229",
+  "name": "Leo Costa",
+  "segment": "Consumer",
+  "joined": "2023-11-12",
+  "active": true,
+  "address": {
+   "street": "178 Market Square",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "45640"
+  },
+  "contact": {
+   "email": "leo.costa229@mail.test",
+   "preferred": "phone"
+  },
+  "tags": [
+   "late-payer",
+   "referral",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0230",
+  "name": "Maya Tanaka",
+  "segment": "Corporate",
+  "joined": "2023-01-12",
+  "active": true,
+  "address": {
+   "street": "115 Main Street",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "59546"
+  },
+  "contact": {
+   "email": "maya.tanaka230@corp.example",
+   "preferred": "post",
+   "phone": "+46 305 7753"
+  },
+  "tags": [
+   "late-payer",
+   "beta",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0231",
+  "name": "Noor Hansen",
+  "segment": "Consumer",
+  "joined": "2022-07-29",
+  "active": true,
+  "address": {
+   "street": "121 Park Lane",
+   "city": "Milan",
+   "country": "Italy",
+   "postcode": "35137"
+  },
+  "contact": {
+   "email": "noor.hansen231@corp.example",
+   "preferred": "post",
+   "phone": "+40 208 3642"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0232",
+  "name": "Quinn Ivanov",
+  "segment": "Home Office",
+  "joined": "2024-09-11",
+  "active": false,
+  "address": {
+   "street": "132 High Street",
+   "city": "London",
+   "country": "United Kingdom",
+   "postcode": "39708"
+  },
+  "contact": {
+   "email": "quinn.ivanov232@corp.example",
+   "preferred": "email"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0233",
+  "name": "Yara Garcia",
+  "segment": "Consumer",
+  "joined": "2023-08-17",
+  "active": true,
+  "address": {
+   "street": "118 Church Road",
+   "city": "Galway",
+   "country": "Ireland",
+   "postcode": "17975"
+  },
+  "contact": {
+   "email": "yara.garcia233@corp.example",
+   "preferred": "email",
+   "phone": "+45 833 5897"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0234",
+  "name": "Noor Alvarez",
+  "segment": "Consumer",
+  "joined": "2023-03-10",
+  "active": true,
+  "address": {
+   "street": "25 Market Square",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "42476"
+  },
+  "contact": {
+   "email": "noor.alvarez234@example.com",
+   "preferred": "post"
+  },
+  "tags": [
+   "vip",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0235",
+  "name": "Viktor Keller",
+  "segment": "Consumer",
+  "joined": "2023-12-04",
+  "active": true,
+  "address": {
+   "street": "147 Mill Lane",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "98344"
+  },
+  "contact": {
+   "email": "viktor.keller235@mail.test",
+   "preferred": "phone",
+   "phone": "+41 886 8337"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0236",
+  "name": "Dev Costa",
+  "segment": "Corporate",
+  "joined": "2021-08-06",
+  "active": true,
+  "address": {
+   "street": "55 Station Road",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "48728"
+  },
+  "contact": {
+   "email": "dev.costa236@corp.example",
+   "preferred": "phone",
+   "phone": "+38 403 6449"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0237",
+  "name": "Wen Fischer",
+  "segment": "Consumer",
+  "joined": "2022-03-03",
+  "active": true,
+  "address": {
+   "street": "48 Park Lane",
+   "city": "Naples",
+   "country": "Italy",
+   "postcode": "43641"
+  },
+  "contact": {
+   "email": "wen.fischer237@corp.example",
+   "preferred": "phone"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0238",
+  "name": "Omar Tanaka",
+  "segment": "Home Office",
+  "joined": "2021-06-21",
+  "active": true,
+  "address": {
+   "street": "149 High Street",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "73453"
+  },
+  "contact": {
+   "email": "omar.tanaka238@mail.test",
+   "preferred": "post",
+   "phone": "+48 742 4586"
+  },
+  "tags": [
+   "referral",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0239",
+  "name": "Petra Jansen",
+  "segment": "Corporate",
+  "joined": "2021-07-19",
+  "active": true,
+  "address": {
+   "street": "31 Church Road",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "98326"
+  },
+  "contact": {
+   "email": "petra.jansen239@corp.example",
+   "preferred": "email",
+   "phone": "+41 212 3098"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0240",
+  "name": "Petra Keller",
+  "segment": "Home Office",
+  "joined": "2024-05-08",
+  "active": true,
+  "address": {
+   "street": "16 Main Street",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "49814"
+  },
+  "contact": {
+   "email": "petra.keller240@corp.example",
+   "preferred": "email",
+   "phone": "+41 375 5199"
+  },
+  "tags": [
+   "beta",
+   "wholesale",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0241",
+  "name": "Wen Schmidt",
+  "segment": "Home Office",
+  "joined": "2023-02-22",
+  "active": true,
+  "address": {
+   "street": "167 Mill Lane",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "88911"
+  },
+  "contact": {
+   "email": "wen.schmidt241@example.com",
+   "preferred": "post",
+   "phone": "+34 548 3499"
+  },
+  "tags": [
+   "vip",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0242",
+  "name": "Wen Olsen",
+  "segment": "Corporate",
+  "joined": "2022-08-22",
+  "active": true,
+  "address": {
+   "street": "64 Station Road",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "68459"
+  },
+  "contact": {
+   "email": "wen.olsen242@corp.example",
+   "preferred": "phone"
+  },
+  "tags": [
+   "wholesale",
+   "beta",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0243",
+  "name": "Uma Fischer",
+  "segment": "Corporate",
+  "joined": "2022-07-31",
+  "active": true,
+  "address": {
+   "street": "25 High Street",
+   "city": "Milan",
+   "country": "Italy",
+   "postcode": "83148"
+  },
+  "contact": {
+   "email": "uma.fischer243@mail.test",
+   "preferred": "phone",
+   "phone": "+32 440 8372"
+  },
+  "tags": [
+   "wholesale",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0244",
+  "name": "Tara Meyer",
+  "segment": "Corporate",
+  "joined": "2024-07-26",
+  "active": true,
+  "address": {
+   "street": "158 Mill Lane",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "89691"
+  },
+  "contact": {
+   "email": "tara.meyer244@corp.example",
+   "preferred": "email",
+   "phone": "+42 774 2228"
+  },
+  "tags": [
+   "newsletter",
+   "referral",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0245",
+  "name": "Viktor Alvarez",
+  "segment": "Consumer",
+  "joined": "2024-04-12",
+  "active": true,
+  "address": {
+   "street": "11 Park Lane",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "37403"
+  },
+  "contact": {
+   "email": "viktor.alvarez245@example.com",
+   "preferred": "post",
+   "phone": "+39 861 8657"
+  },
+  "tags": [
+   "beta",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0246",
+  "name": "Jonas Costa",
+  "segment": "Consumer",
+  "joined": "2022-06-02",
+  "active": true,
+  "address": {
+   "street": "40 Main Street",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "37781"
+  },
+  "contact": {
+   "email": "jonas.costa246@example.com",
+   "preferred": "email",
+   "phone": "+44 647 7491"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0247",
+  "name": "Sven Vega",
+  "segment": "Corporate",
+  "joined": "2023-05-19",
+  "active": true,
+  "address": {
+   "street": "127 Park Lane",
+   "city": "Paris",
+   "country": "France",
+   "postcode": "82357"
+  },
+  "contact": {
+   "email": "sven.vega247@corp.example",
+   "preferred": "email",
+   "phone": "+43 946 6335"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0248",
+  "name": "Finn Hansen",
+  "segment": "Consumer",
+  "joined": "2022-01-22",
+  "active": true,
+  "address": {
+   "street": "49 Market Square",
+   "city": "London",
+   "country": "United Kingdom",
+   "postcode": "74053"
+  },
+  "contact": {
+   "email": "finn.hansen248@corp.example",
+   "preferred": "post",
+   "phone": "+31 715 2492"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0249",
+  "name": "Leo Costa",
+  "segment": "Consumer",
+  "joined": "2021-06-19",
+  "active": false,
+  "address": {
+   "street": "86 High Street",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "22338"
+  },
+  "contact": {
+   "email": "leo.costa249@corp.example",
+   "preferred": "email"
+  },
+  "tags": [
+   "referral",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0250",
+  "name": "Ben Evans",
+  "segment": "Corporate",
+  "joined": "2024-11-23",
+  "active": true,
+  "address": {
+   "street": "154 Mill Lane",
+   "city": "Milan",
+   "country": "Italy",
+   "postcode": "42283"
+  },
+  "contact": {
+   "email": "ben.evans250@example.com",
+   "preferred": "post",
+   "phone": "+42 625 4164"
+  },
+  "tags": [
+   "newsletter",
+   "vip",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0251",
+  "name": "Finn Rossi",
+  "segment": "Consumer",
+  "joined": "2021-07-09",
+  "active": true,
+  "address": {
+   "street": "82 High Street",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "93854"
+  },
+  "contact": {
+   "email": "finn.rossi251@example.com",
+   "preferred": "email",
+   "phone": "+37 202 2121"
+  },
+  "tags": [
+   "late-payer",
+   "vip",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0252",
+  "name": "Finn Vega",
+  "segment": "Corporate",
+  "joined": "2022-08-05",
+  "active": true,
+  "address": {
+   "street": "76 Market Square",
+   "city": "Naples",
+   "country": "Italy",
+   "postcode": "28160"
+  },
+  "contact": {
+   "email": "finn.vega252@corp.example",
+   "preferred": "phone"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0253",
+  "name": "Noor Rossi",
+  "segment": "Home Office",
+  "joined": "2022-03-25",
+  "active": false,
+  "address": {
+   "street": "18 Main Street",
+   "city": "Madrid",
+   "country": "Spain",
+   "postcode": "46013"
+  },
+  "contact": {
+   "email": "noor.rossi253@mail.test",
+   "preferred": "email"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0254",
+  "name": "Greta Ivanov",
+  "segment": "Consumer",
+  "joined": "2021-11-13",
+  "active": false,
+  "address": {
+   "street": "95 Mill Lane",
+   "city": "London",
+   "country": "United Kingdom",
+   "postcode": "61995"
+  },
+  "contact": {
+   "email": "greta.ivanov254@corp.example",
+   "preferred": "phone",
+   "phone": "+35 370 3735"
+  },
+  "tags": [
+   "beta",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0255",
+  "name": "Rosa Ivanov",
+  "segment": "Home Office",
+  "joined": "2023-04-17",
+  "active": true,
+  "address": {
+   "street": "118 Church Road",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "69026"
+  },
+  "contact": {
+   "email": "rosa.ivanov255@corp.example",
+   "preferred": "post"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0256",
+  "name": "Wen Olsen",
+  "segment": "Consumer",
+  "joined": "2022-09-13",
+  "active": true,
+  "address": {
+   "street": "25 Park Lane",
+   "city": "Malmo",
+   "country": "Sweden",
+   "postcode": "47143"
+  },
+  "contact": {
+   "email": "wen.olsen256@example.com",
+   "preferred": "email",
+   "phone": "+44 721 9251"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0257",
+  "name": "Sven Costa",
+  "segment": "Corporate",
+  "joined": "2021-02-16",
+  "active": true,
+  "address": {
+   "street": "85 Church Road",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "22513"
+  },
+  "contact": {
+   "email": "sven.costa257@example.com",
+   "preferred": "post"
+  },
+  "tags": [
+   "newsletter",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0258",
+  "name": "Maya Keller",
+  "segment": "Corporate",
+  "joined": "2024-12-01",
+  "active": true,
+  "address": {
+   "street": "178 Park Lane",
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "postcode": "17934"
+  },
+  "contact": {
+   "email": "maya.keller258@example.com",
+   "preferred": "email",
+   "phone": "+43 514 5426"
+  },
+  "tags": [
+   "newsletter",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0259",
+  "name": "Sven Alvarez",
+  "segment": "Consumer",
+  "joined": "2022-03-16",
+  "active": true,
+  "address": {
+   "street": "161 Park Lane",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "84250"
+  },
+  "contact": {
+   "email": "sven.alvarez259@example.com",
+   "preferred": "phone"
+  },
+  "tags": [
+   "newsletter",
+   "beta",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0260",
+  "name": "Ben Keller",
+  "segment": "Consumer",
+  "joined": "2024-03-28",
+  "active": true,
+  "address": {
+   "street": "127 Mill Lane",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "40865"
+  },
+  "contact": {
+   "email": "ben.keller260@mail.test",
+   "preferred": "email",
+   "phone": "+30 832 2124"
+  },
+  "tags": [
+   "referral",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0261",
+  "name": "Wen Novak",
+  "segment": "Consumer",
+  "joined": "2022-04-26",
+  "active": true,
+  "address": {
+   "street": "55 Market Square",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "99006"
+  },
+  "contact": {
+   "email": "wen.novak261@example.com",
+   "preferred": "phone",
+   "phone": "+33 462 9008"
+  },
+  "tags": [
+   "beta",
+   "wholesale",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0262",
+  "name": "Omar Rossi",
+  "segment": "Consumer",
+  "joined": "2022-05-18",
+  "active": true,
+  "address": {
+   "street": "27 Church Road",
+   "city": "Hamburg",
+   "country": "Germany",
+   "postcode": "14278"
+  },
+  "contact": {
+   "email": "omar.rossi262@mail.test",
+   "preferred": "post",
+   "phone": "+31 695 8138"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0263",
+  "name": "Elif Lopez",
+  "segment": "Consumer",
+  "joined": "2021-06-13",
+  "active": true,
+  "address": {
+   "street": "167 Station Road",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "90957"
+  },
+  "contact": {
+   "email": "elif.lopez263@mail.test",
+   "preferred": "phone",
+   "phone": "+38 929 5783"
+  },
+  "tags": [
+   "beta",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0264",
+  "name": "Zane Garcia",
+  "segment": "Consumer",
+  "joined": "2022-09-19",
+  "active": true,
+  "address": {
+   "street": "35 Station Road",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "57904"
+  },
+  "contact": {
+   "email": "zane.garcia264@corp.example",
+   "preferred": "phone",
+   "phone": "+40 173 4073"
+  },
+  "tags": [
+   "referral",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0265",
+  "name": "Sven Brandt",
+  "segment": "Corporate",
+  "joined": "2022-04-20",
+  "active": true,
+  "address": {
+   "street": "117 High Street",
+   "city": "Galway",
+   "country": "Ireland",
+   "postcode": "69783"
+  },
+  "contact": {
+   "email": "sven.brandt265@corp.example",
+   "preferred": "email",
+   "phone": "+40 588 8941"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0266",
+  "name": "Yara Dubois",
+  "segment": "Corporate",
+  "joined": "2023-12-12",
+  "active": true,
+  "address": {
+   "street": "120 High Street",
+   "city": "London",
+   "country": "United Kingdom",
+   "postcode": "17850"
+  },
+  "contact": {
+   "email": "yara.dubois266@example.com",
+   "preferred": "phone",
+   "phone": "+39 114 3833"
+  },
+  "tags": [
+   "late-payer",
+   "beta",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0267",
+  "name": "Zane Lopez",
+  "segment": "Consumer",
+  "joined": "2023-05-13",
+  "active": true,
+  "address": {
+   "street": "103 Station Road",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "66914"
+  },
+  "contact": {
+   "email": "zane.lopez267@corp.example",
+   "preferred": "post"
+  },
+  "tags": [
+   "wholesale",
+   "referral",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0268",
+  "name": "Ben Rossi",
+  "segment": "Corporate",
+  "joined": "2024-11-03",
+  "active": true,
+  "address": {
+   "street": "31 Mill Lane",
+   "city": "Madrid",
+   "country": "Spain",
+   "postcode": "83309"
+  },
+  "contact": {
+   "email": "ben.rossi268@mail.test",
+   "preferred": "post",
+   "phone": "+39 559 1412"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0269",
+  "name": "Elif Schmidt",
+  "segment": "Corporate",
+  "joined": "2022-02-20",
+  "active": true,
+  "address": {
+   "street": "66 Market Square",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "10113"
+  },
+  "contact": {
+   "email": "elif.schmidt269@corp.example",
+   "preferred": "post"
+  },
+  "tags": [
+   "vip",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0270",
+  "name": "Finn Costa",
+  "segment": "Consumer",
+  "joined": "2023-02-23",
+  "active": true,
+  "address": {
+   "street": "24 High Street",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "99582"
+  },
+  "contact": {
+   "email": "finn.costa270@example.com",
+   "preferred": "phone",
+   "phone": "+32 567 1817"
+  },
+  "tags": [
+   "vip",
+   "referral",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0271",
+  "name": "Ana Hansen",
+  "segment": "Corporate",
+  "joined": "2024-02-12",
+  "active": true,
+  "address": {
+   "street": "127 Park Lane",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "98072"
+  },
+  "contact": {
+   "email": "ana.hansen271@mail.test",
+   "preferred": "email",
+   "phone": "+49 786 6272"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0272",
+  "name": "Wen Keller",
+  "segment": "Corporate",
+  "joined": "2024-09-09",
+  "active": true,
+  "address": {
+   "street": "102 Market Square",
+   "city": "Milan",
+   "country": "Italy",
+   "postcode": "67517"
+  },
+  "contact": {
+   "email": "wen.keller272@mail.test",
+   "preferred": "email"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0273",
+  "name": "Dev Ivanov",
+  "segment": "Consumer",
+  "joined": "2022-06-12",
+  "active": true,
+  "address": {
+   "street": "35 Main Street",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "postcode": "80458"
+  },
+  "contact": {
+   "email": "dev.ivanov273@mail.test",
+   "preferred": "email",
+   "phone": "+40 767 3620"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0274",
+  "name": "Ana Garcia",
+  "segment": "Consumer",
+  "joined": "2024-05-02",
+  "active": true,
+  "address": {
+   "street": "170 Church Road",
+   "city": "Madrid",
+   "country": "Spain",
+   "postcode": "37054"
+  },
+  "contact": {
+   "email": "ana.garcia274@example.com",
+   "preferred": "email",
+   "phone": "+42 414 9133"
+  },
+  "tags": [
+   "wholesale",
+   "vip",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0275",
+  "name": "Elif Rossi",
+  "segment": "Home Office",
+  "joined": "2024-09-17",
+  "active": true,
+  "address": {
+   "street": "38 Main Street",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "41156"
+  },
+  "contact": {
+   "email": "elif.rossi275@example.com",
+   "preferred": "phone",
+   "phone": "+37 638 5072"
+  },
+  "tags": [
+   "referral",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0276",
+  "name": "Dev Tanaka",
+  "segment": "Home Office",
+  "joined": "2021-12-11",
+  "active": true,
+  "address": {
+   "street": "99 Church Road",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "40133"
+  },
+  "contact": {
+   "email": "dev.tanaka276@mail.test",
+   "preferred": "email",
+   "phone": "+39 480 6910"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0277",
+  "name": "Wen Fischer",
+  "segment": "Corporate",
+  "joined": "2022-11-15",
+  "active": true,
+  "address": {
+   "street": "120 High Street",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "62742"
+  },
+  "contact": {
+   "email": "wen.fischer277@example.com",
+   "preferred": "phone"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0278",
+  "name": "Yara Olsen",
+  "segment": "Consumer",
+  "joined": "2021-11-13",
+  "active": false,
+  "address": {
+   "street": "19 Station Road",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "69808"
+  },
+  "contact": {
+   "email": "yara.olsen278@example.com",
+   "preferred": "post",
+   "phone": "+31 773 5433"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0279",
+  "name": "Ben Schmidt",
+  "segment": "Consumer",
+  "joined": "2021-03-17",
+  "active": true,
+  "address": {
+   "street": "10 Park Lane",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "96914"
+  },
+  "contact": {
+   "email": "ben.schmidt279@corp.example",
+   "preferred": "phone",
+   "phone": "+36 960 4155"
+  },
+  "tags": [
+   "late-payer",
+   "newsletter",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0280",
+  "name": "Ana Lopez",
+  "segment": "Corporate",
+  "joined": "2024-09-08",
+  "active": true,
+  "address": {
+   "street": "149 High Street",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "42084"
+  },
+  "contact": {
+   "email": "ana.lopez280@corp.example",
+   "preferred": "email"
+  },
+  "tags": [
+   "newsletter",
+   "beta",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0281",
+  "name": "Viktor Alvarez",
+  "segment": "Consumer",
+  "joined": "2023-06-13",
+  "active": true,
+  "address": {
+   "street": "34 Mill Lane",
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "postcode": "38465"
+  },
+  "contact": {
+   "email": "viktor.alvarez281@corp.example",
+   "preferred": "email",
+   "phone": "+45 911 1934"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0282",
+  "name": "Tara Costa",
+  "segment": "Consumer",
+  "joined": "2024-10-05",
+  "active": true,
+  "address": {
+   "street": "150 Station Road",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "26053"
+  },
+  "contact": {
+   "email": "tara.costa282@example.com",
+   "preferred": "email",
+   "phone": "+39 997 1903"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0283",
+  "name": "Greta Keller",
+  "segment": "Corporate",
+  "joined": "2024-02-11",
+  "active": true,
+  "address": {
+   "street": "59 Park Lane",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "94610"
+  },
+  "contact": {
+   "email": "greta.keller283@mail.test",
+   "preferred": "email",
+   "phone": "+40 945 9681"
+  },
+  "tags": [
+   "referral",
+   "beta",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0284",
+  "name": "Uma Ivanov",
+  "segment": "Home Office",
+  "joined": "2022-01-29",
+  "active": false,
+  "address": {
+   "street": "82 Park Lane",
+   "city": "Galway",
+   "country": "Ireland",
+   "postcode": "36240"
+  },
+  "contact": {
+   "email": "uma.ivanov284@mail.test",
+   "preferred": "phone",
+   "phone": "+44 769 2447"
+  },
+  "tags": [
+   "wholesale",
+   "referral",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0285",
+  "name": "Dev Novak",
+  "segment": "Corporate",
+  "joined": "2024-07-03",
+  "active": true,
+  "address": {
+   "street": "25 Mill Lane",
+   "city": "Paris",
+   "country": "France",
+   "postcode": "53437"
+  },
+  "contact": {
+   "email": "dev.novak285@example.com",
+   "preferred": "phone"
+  },
+  "tags": [
+   "late-payer",
+   "vip",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0286",
+  "name": "Greta Fischer",
+  "segment": "Consumer",
+  "joined": "2023-04-19",
+  "active": true,
+  "address": {
+   "street": "73 Station Road",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "49735"
+  },
+  "contact": {
+   "email": "greta.fischer286@example.com",
+   "preferred": "email",
+   "phone": "+37 857 4598"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0287",
+  "name": "Uma Garcia",
+  "segment": "Consumer",
+  "joined": "2023-12-10",
+  "active": true,
+  "address": {
+   "street": "80 Market Square",
+   "city": "London",
+   "country": "United Kingdom",
+   "postcode": "67027"
+  },
+  "contact": {
+   "email": "uma.garcia287@example.com",
+   "preferred": "email",
+   "phone": "+36 121 9645"
+  },
+  "tags": [
+   "newsletter",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0288",
+  "name": "Ana Weber",
+  "segment": "Consumer",
+  "joined": "2023-12-17",
+  "active": true,
+  "address": {
+   "street": "29 Park Lane",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "34152"
+  },
+  "contact": {
+   "email": "ana.weber288@mail.test",
+   "preferred": "phone",
+   "phone": "+45 510 7374"
+  },
+  "tags": [
+   "newsletter",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0289",
+  "name": "Uma Garcia",
+  "segment": "Corporate",
+  "joined": "2022-09-28",
+  "active": true,
+  "address": {
+   "street": "141 High Street",
+   "city": "Galway",
+   "country": "Ireland",
+   "postcode": "62216"
+  },
+  "contact": {
+   "email": "uma.garcia289@corp.example",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0290",
+  "name": "Sven Meyer",
+  "segment": "Corporate",
+  "joined": "2023-02-11",
+  "active": true,
+  "address": {
+   "street": "1 Market Square",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "71833"
+  },
+  "contact": {
+   "email": "sven.meyer290@corp.example",
+   "preferred": "email",
+   "phone": "+40 909 5147"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0291",
+  "name": "Quinn Novak",
+  "segment": "Consumer",
+  "joined": "2023-02-18",
+  "active": true,
+  "address": {
+   "street": "95 Mill Lane",
+   "city": "Hamburg",
+   "country": "Germany",
+   "postcode": "23999"
+  },
+  "contact": {
+   "email": "quinn.novak291@corp.example",
+   "preferred": "post",
+   "phone": "+32 105 5367"
+  },
+  "tags": [
+   "late-payer",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0292",
+  "name": "Petra Rossi",
+  "segment": "Consumer",
+  "joined": "2021-01-10",
+  "active": true,
+  "address": {
+   "street": "20 Market Square",
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "postcode": "18375"
+  },
+  "contact": {
+   "email": "petra.rossi292@mail.test",
+   "preferred": "email",
+   "phone": "+39 278 2401"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0293",
+  "name": "Hugo Jansen",
+  "segment": "Consumer",
+  "joined": "2023-11-20",
+  "active": true,
+  "address": {
+   "street": "151 Park Lane",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "29667"
+  },
+  "contact": {
+   "email": "hugo.jansen293@mail.test",
+   "preferred": "phone",
+   "phone": "+47 129 2466"
+  },
+  "tags": [
+   "wholesale",
+   "vip",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0294",
+  "name": "Finn Keller",
+  "segment": "Corporate",
+  "joined": "2022-11-24",
+  "active": true,
+  "address": {
+   "street": "39 Market Square",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "33218"
+  },
+  "contact": {
+   "email": "finn.keller294@example.com",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0295",
+  "name": "Leo Fischer",
+  "segment": "Home Office",
+  "joined": "2024-08-11",
+  "active": true,
+  "address": {
+   "street": "92 Station Road",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "89428"
+  },
+  "contact": {
+   "email": "leo.fischer295@corp.example",
+   "preferred": "phone",
+   "phone": "+30 922 5221"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0296",
+  "name": "Sven Weber",
+  "segment": "Consumer",
+  "joined": "2024-09-26",
+  "active": true,
+  "address": {
+   "street": "123 Church Road",
+   "city": "Galway",
+   "country": "Ireland",
+   "postcode": "93420"
+  },
+  "contact": {
+   "email": "sven.weber296@corp.example",
+   "preferred": "post",
+   "phone": "+45 868 5132"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0297",
+  "name": "Petra Vega",
+  "segment": "Home Office",
+  "joined": "2022-02-20",
+  "active": true,
+  "address": {
+   "street": "14 Station Road",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "44109"
+  },
+  "contact": {
+   "email": "petra.vega297@example.com",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0298",
+  "name": "Maya Rossi",
+  "segment": "Corporate",
+  "joined": "2021-11-15",
+  "active": true,
+  "address": {
+   "street": "96 High Street",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "63374"
+  },
+  "contact": {
+   "email": "maya.rossi298@corp.example",
+   "preferred": "email",
+   "phone": "+37 643 8596"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0299",
+  "name": "Hugo Keller",
+  "segment": "Corporate",
+  "joined": "2021-05-25",
+  "active": true,
+  "address": {
+   "street": "85 High Street",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "postcode": "41565"
+  },
+  "contact": {
+   "email": "hugo.keller299@corp.example",
+   "preferred": "email",
+   "phone": "+36 169 7367"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0300",
+  "name": "Viktor Novak",
+  "segment": "Corporate",
+  "joined": "2024-01-19",
+  "active": true,
+  "address": {
+   "street": "142 Park Lane",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "89671"
+  },
+  "contact": {
+   "email": "viktor.novak300@corp.example",
+   "preferred": "phone"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0301",
+  "name": "Omar Lopez",
+  "segment": "Consumer",
+  "joined": "2021-08-16",
+  "active": true,
+  "address": {
+   "street": "29 Mill Lane",
+   "city": "Lyon",
+   "country": "France",
+   "postcode": "88446"
+  },
+  "contact": {
+   "email": "omar.lopez301@example.com",
+   "preferred": "post",
+   "phone": "+30 982 9184"
+  },
+  "tags": [
+   "newsletter",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0302",
+  "name": "Yara Dubois",
+  "segment": "Home Office",
+  "joined": "2023-06-25",
+  "active": true,
+  "address": {
+   "street": "153 Church Road",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "92045"
+  },
+  "contact": {
+   "email": "yara.dubois302@corp.example",
+   "preferred": "phone"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0303",
+  "name": "Finn Keller",
+  "segment": "Consumer",
+  "joined": "2021-03-21",
+  "active": true,
+  "address": {
+   "street": "29 Church Road",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "40747"
+  },
+  "contact": {
+   "email": "finn.keller303@example.com",
+   "preferred": "phone"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0304",
+  "name": "Petra Costa",
+  "segment": "Consumer",
+  "joined": "2023-01-21",
+  "active": true,
+  "address": {
+   "street": "78 Main Street",
+   "city": "Rome",
+   "country": "Italy",
+   "postcode": "89960"
+  },
+  "contact": {
+   "email": "petra.costa304@example.com",
+   "preferred": "post",
+   "phone": "+41 406 4681"
+  },
+  "tags": [
+   "vip",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0305",
+  "name": "Elif Vega",
+  "segment": "Corporate",
+  "joined": "2022-08-04",
+  "active": true,
+  "address": {
+   "street": "144 Park Lane",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "64104"
+  },
+  "contact": {
+   "email": "elif.vega305@example.com",
+   "preferred": "post",
+   "phone": "+46 825 5886"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0306",
+  "name": "Elif Weber",
+  "segment": "Consumer",
+  "joined": "2023-12-28",
+  "active": true,
+  "address": {
+   "street": "77 High Street",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "22903"
+  },
+  "contact": {
+   "email": "elif.weber306@corp.example",
+   "preferred": "post",
+   "phone": "+44 444 5422"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0307",
+  "name": "Sven Rossi",
+  "segment": "Home Office",
+  "joined": "2023-06-29",
+  "active": false,
+  "address": {
+   "street": "118 Main Street",
+   "city": "Milan",
+   "country": "Italy",
+   "postcode": "97812"
+  },
+  "contact": {
+   "email": "sven.rossi307@mail.test",
+   "preferred": "post",
+   "phone": "+40 613 5317"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0308",
+  "name": "Quinn Rossi",
+  "segment": "Consumer",
+  "joined": "2023-06-02",
+  "active": true,
+  "address": {
+   "street": "1 Mill Lane",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "42539"
+  },
+  "contact": {
+   "email": "quinn.rossi308@example.com",
+   "preferred": "email",
+   "phone": "+47 405 9539"
+  },
+  "tags": [
+   "late-payer",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0309",
+  "name": "Elif Hansen",
+  "segment": "Home Office",
+  "joined": "2022-12-03",
+  "active": true,
+  "address": {
+   "street": "124 Market Square",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "14694"
+  },
+  "contact": {
+   "email": "elif.hansen309@example.com",
+   "preferred": "post",
+   "phone": "+33 931 7677"
+  },
+  "tags": [
+   "referral",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0310",
+  "name": "Yara Rossi",
+  "segment": "Corporate",
+  "joined": "2021-04-22",
+  "active": true,
+  "address": {
+   "street": "152 Mill Lane",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "11865"
+  },
+  "contact": {
+   "email": "yara.rossi310@example.com",
+   "preferred": "phone",
+   "phone": "+35 501 5358"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0311",
+  "name": "Noor Novak",
+  "segment": "Corporate",
+  "joined": "2024-01-28",
+  "active": true,
+  "address": {
+   "street": "151 Main Street",
+   "city": "Rome",
+   "country": "Italy",
+   "postcode": "72367"
+  },
+  "contact": {
+   "email": "noor.novak311@example.com",
+   "preferred": "post"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0312",
+  "name": "Elif Jansen",
+  "segment": "Corporate",
+  "joined": "2021-09-11",
+  "active": true,
+  "address": {
+   "street": "127 Station Road",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "17036"
+  },
+  "contact": {
+   "email": "elif.jansen312@corp.example",
+   "preferred": "phone",
+   "phone": "+49 865 2874"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0313",
+  "name": "Zane Costa",
+  "segment": "Consumer",
+  "joined": "2024-03-10",
+  "active": true,
+  "address": {
+   "street": "89 High Street",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "38640"
+  },
+  "contact": {
+   "email": "zane.costa313@corp.example",
+   "preferred": "post",
+   "phone": "+40 881 4473"
+  },
+  "tags": [
+   "referral",
+   "newsletter",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0314",
+  "name": "Rosa Garcia",
+  "segment": "Consumer",
+  "joined": "2023-05-25",
+  "active": true,
+  "address": {
+   "street": "54 Park Lane",
+   "city": "Paris",
+   "country": "France",
+   "postcode": "12272"
+  },
+  "contact": {
+   "email": "rosa.garcia314@mail.test",
+   "preferred": "post",
+   "phone": "+39 978 4020"
+  },
+  "tags": [
+   "late-payer",
+   "referral",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0315",
+  "name": "Ines Keller",
+  "segment": "Corporate",
+  "joined": "2024-01-24",
+  "active": true,
+  "address": {
+   "street": "148 Market Square",
+   "city": "Malmo",
+   "country": "Sweden",
+   "postcode": "46253"
+  },
+  "contact": {
+   "email": "ines.keller315@mail.test",
+   "preferred": "post",
+   "phone": "+49 632 1114"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0316",
+  "name": "Sven Weber",
+  "segment": "Consumer",
+  "joined": "2023-04-23",
+  "active": true,
+  "address": {
+   "street": "3 Main Street",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "17145"
+  },
+  "contact": {
+   "email": "sven.weber316@mail.test",
+   "preferred": "email"
+  },
+  "tags": [
+   "beta",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0317",
+  "name": "Viktor Fischer",
+  "segment": "Consumer",
+  "joined": "2022-08-31",
+  "active": true,
+  "address": {
+   "street": "54 Station Road",
+   "city": "Lyon",
+   "country": "France",
+   "postcode": "52969"
+  },
+  "contact": {
+   "email": "viktor.fischer317@mail.test",
+   "preferred": "phone"
+  },
+  "tags": [
+   "beta",
+   "wholesale",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0318",
+  "name": "Tara Weber",
+  "segment": "Corporate",
+  "joined": "2021-03-04",
+  "active": true,
+  "address": {
+   "street": "138 Mill Lane",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "78224"
+  },
+  "contact": {
+   "email": "tara.weber318@example.com",
+   "preferred": "phone",
+   "phone": "+49 558 1912"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0319",
+  "name": "Petra Garcia",
+  "segment": "Consumer",
+  "joined": "2024-08-25",
+  "active": true,
+  "address": {
+   "street": "93 Market Square",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "53086"
+  },
+  "contact": {
+   "email": "petra.garcia319@corp.example",
+   "preferred": "email",
+   "phone": "+32 118 4806"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0320",
+  "name": "Quinn Garcia",
+  "segment": "Corporate",
+  "joined": "2024-09-11",
+  "active": true,
+  "address": {
+   "street": "155 Church Road",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "24111"
+  },
+  "contact": {
+   "email": "quinn.garcia320@corp.example",
+   "preferred": "phone"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0321",
+  "name": "Sven Tanaka",
+  "segment": "Home Office",
+  "joined": "2023-09-24",
+  "active": true,
+  "address": {
+   "street": "19 High Street",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "48166"
+  },
+  "contact": {
+   "email": "sven.tanaka321@mail.test",
+   "preferred": "post",
+   "phone": "+31 738 2276"
+  },
+  "tags": [
+   "beta",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0322",
+  "name": "Leo Jansen",
+  "segment": "Consumer",
+  "joined": "2023-07-19",
+  "active": true,
+  "address": {
+   "street": "102 Mill Lane",
+   "city": "Berlin",
+   "country": "Germany",
+   "postcode": "64519"
+  },
+  "contact": {
+   "email": "leo.jansen322@example.com",
+   "preferred": "post",
+   "phone": "+47 178 4414"
+  },
+  "tags": [
+   "beta",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0323",
+  "name": "Chloe Brandt",
+  "segment": "Corporate",
+  "joined": "2022-03-03",
+  "active": true,
+  "address": {
+   "street": "12 Park Lane",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "81426"
+  },
+  "contact": {
+   "email": "chloe.brandt323@example.com",
+   "preferred": "post"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0324",
+  "name": "Uma Schmidt",
+  "segment": "Consumer",
+  "joined": "2024-05-03",
+  "active": true,
+  "address": {
+   "street": "117 Park Lane",
+   "city": "Malmo",
+   "country": "Sweden",
+   "postcode": "27148"
+  },
+  "contact": {
+   "email": "uma.schmidt324@mail.test",
+   "preferred": "email",
+   "phone": "+43 729 9071"
+  },
+  "tags": [
+   "late-payer",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0325",
+  "name": "Dev Keller",
+  "segment": "Corporate",
+  "joined": "2022-11-12",
+  "active": true,
+  "address": {
+   "street": "135 Main Street",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "64909"
+  },
+  "contact": {
+   "email": "dev.keller325@mail.test",
+   "preferred": "post"
+  },
+  "tags": [
+   "vip",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0326",
+  "name": "Jonas Olsen",
+  "segment": "Consumer",
+  "joined": "2024-05-07",
+  "active": true,
+  "address": {
+   "street": "44 Market Square",
+   "city": "Paris",
+   "country": "France",
+   "postcode": "68250"
+  },
+  "contact": {
+   "email": "jonas.olsen326@corp.example",
+   "preferred": "email",
+   "phone": "+35 550 9068"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0327",
+  "name": "Greta Ivanov",
+  "segment": "Consumer",
+  "joined": "2023-11-24",
+  "active": true,
+  "address": {
+   "street": "25 Mill Lane",
+   "city": "Paris",
+   "country": "France",
+   "postcode": "73529"
+  },
+  "contact": {
+   "email": "greta.ivanov327@example.com",
+   "preferred": "phone",
+   "phone": "+47 979 4093"
+  },
+  "tags": [
+   "vip",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0328",
+  "name": "Zane Fischer",
+  "segment": "Corporate",
+  "joined": "2021-10-27",
+  "active": true,
+  "address": {
+   "street": "82 High Street",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "27943"
+  },
+  "contact": {
+   "email": "zane.fischer328@corp.example",
+   "preferred": "post"
+  },
+  "tags": [
+   "referral",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0329",
+  "name": "Finn Rossi",
+  "segment": "Corporate",
+  "joined": "2024-05-07",
+  "active": true,
+  "address": {
+   "street": "121 Mill Lane",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "10628"
+  },
+  "contact": {
+   "email": "finn.rossi329@example.com",
+   "preferred": "post",
+   "phone": "+43 726 5250"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0330",
+  "name": "Ines Brandt",
+  "segment": "Corporate",
+  "joined": "2022-05-26",
+  "active": true,
+  "address": {
+   "street": "102 Main Street",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "58781"
+  },
+  "contact": {
+   "email": "ines.brandt330@mail.test",
+   "preferred": "email",
+   "phone": "+31 258 3185"
+  },
+  "tags": [
+   "wholesale",
+   "vip",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0331",
+  "name": "Sven Lopez",
+  "segment": "Consumer",
+  "joined": "2024-03-03",
+  "active": true,
+  "address": {
+   "street": "17 Main Street",
+   "city": "Barcelona",
+   "country": "Spain",
+   "postcode": "53523"
+  },
+  "contact": {
+   "email": "sven.lopez331@corp.example",
+   "preferred": "post"
+  },
+  "tags": [
+   "vip",
+   "newsletter",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0332",
+  "name": "Uma Fischer",
+  "segment": "Consumer",
+  "joined": "2021-01-23",
+  "active": false,
+  "address": {
+   "street": "174 Station Road",
+   "city": "Lyon",
+   "country": "France",
+   "postcode": "21532"
+  },
+  "contact": {
+   "email": "uma.fischer332@example.com",
+   "preferred": "phone"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0333",
+  "name": "Hugo Costa",
+  "segment": "Home Office",
+  "joined": "2024-08-30",
+  "active": true,
+  "address": {
+   "street": "76 Church Road",
+   "city": "Galway",
+   "country": "Ireland",
+   "postcode": "74524"
+  },
+  "contact": {
+   "email": "hugo.costa333@example.com",
+   "preferred": "phone"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0334",
+  "name": "Ana Keller",
+  "segment": "Consumer",
+  "joined": "2023-08-19",
+  "active": false,
+  "address": {
+   "street": "3 Park Lane",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "62311"
+  },
+  "contact": {
+   "email": "ana.keller334@mail.test",
+   "preferred": "phone",
+   "phone": "+30 267 7430"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0335",
+  "name": "Jonas Garcia",
+  "segment": "Corporate",
+  "joined": "2024-11-28",
+  "active": false,
+  "address": {
+   "street": "43 Park Lane",
+   "city": "Milan",
+   "country": "Italy",
+   "postcode": "16379"
+  },
+  "contact": {
+   "email": "jonas.garcia335@example.com",
+   "preferred": "email"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0336",
+  "name": "Wen Weber",
+  "segment": "Consumer",
+  "joined": "2022-12-22",
+  "active": true,
+  "address": {
+   "street": "2 Church Road",
+   "city": "Barcelona",
+   "country": "Spain",
+   "postcode": "15991"
+  },
+  "contact": {
+   "email": "wen.weber336@example.com",
+   "preferred": "post",
+   "phone": "+34 494 8851"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0337",
+  "name": "Tara Dubois",
+  "segment": "Consumer",
+  "joined": "2024-01-07",
+  "active": true,
+  "address": {
+   "street": "64 Church Road",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "54940"
+  },
+  "contact": {
+   "email": "tara.dubois337@corp.example",
+   "preferred": "email",
+   "phone": "+34 205 1428"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0338",
+  "name": "Omar Schmidt",
+  "segment": "Consumer",
+  "joined": "2021-12-21",
+  "active": true,
+  "address": {
+   "street": "136 Church Road",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "23846"
+  },
+  "contact": {
+   "email": "omar.schmidt338@example.com",
+   "preferred": "post",
+   "phone": "+38 699 4643"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0339",
+  "name": "Leo Evans",
+  "segment": "Consumer",
+  "joined": "2023-03-17",
+  "active": true,
+  "address": {
+   "street": "12 Mill Lane",
+   "city": "Milan",
+   "country": "Italy",
+   "postcode": "60651"
+  },
+  "contact": {
+   "email": "leo.evans339@example.com",
+   "preferred": "post",
+   "phone": "+35 369 7021"
+  },
+  "tags": [
+   "newsletter",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0340",
+  "name": "Ana Dubois",
+  "segment": "Consumer",
+  "joined": "2024-02-08",
+  "active": false,
+  "address": {
+   "street": "122 Market Square",
+   "city": "Milan",
+   "country": "Italy",
+   "postcode": "32973"
+  },
+  "contact": {
+   "email": "ana.dubois340@corp.example",
+   "preferred": "phone",
+   "phone": "+36 792 9263"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0341",
+  "name": "Quinn Rossi",
+  "segment": "Consumer",
+  "joined": "2021-12-16",
+  "active": true,
+  "address": {
+   "street": "74 Church Road",
+   "city": "Berlin",
+   "country": "Germany",
+   "postcode": "36401"
+  },
+  "contact": {
+   "email": "quinn.rossi341@mail.test",
+   "preferred": "phone",
+   "phone": "+47 116 8454"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0342",
+  "name": "Sven Tanaka",
+  "segment": "Consumer",
+  "joined": "2024-03-18",
+  "active": true,
+  "address": {
+   "street": "147 Church Road",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "postcode": "16792"
+  },
+  "contact": {
+   "email": "sven.tanaka342@mail.test",
+   "preferred": "phone"
+  },
+  "tags": [
+   "vip",
+   "referral",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0343",
+  "name": "Omar Vega",
+  "segment": "Corporate",
+  "joined": "2022-07-02",
+  "active": true,
+  "address": {
+   "street": "90 Station Road",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "26979"
+  },
+  "contact": {
+   "email": "omar.vega343@mail.test",
+   "preferred": "post",
+   "phone": "+46 742 2916"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0344",
+  "name": "Omar Novak",
+  "segment": "Consumer",
+  "joined": "2022-06-20",
+  "active": true,
+  "address": {
+   "street": "47 Main Street",
+   "city": "Rome",
+   "country": "Italy",
+   "postcode": "61885"
+  },
+  "contact": {
+   "email": "omar.novak344@example.com",
+   "preferred": "phone"
+  },
+  "tags": [
+   "late-payer",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0345",
+  "name": "Leo Fischer",
+  "segment": "Corporate",
+  "joined": "2022-03-15",
+  "active": true,
+  "address": {
+   "street": "66 Main Street",
+   "city": "Hamburg",
+   "country": "Germany",
+   "postcode": "54502"
+  },
+  "contact": {
+   "email": "leo.fischer345@mail.test",
+   "preferred": "phone",
+   "phone": "+44 767 2199"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0346",
+  "name": "Ana Vega",
+  "segment": "Consumer",
+  "joined": "2022-01-23",
+  "active": true,
+  "address": {
+   "street": "15 Mill Lane",
+   "city": "Munich",
+   "country": "Germany",
+   "postcode": "37237"
+  },
+  "contact": {
+   "email": "ana.vega346@corp.example",
+   "preferred": "phone",
+   "phone": "+43 359 4016"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0347",
+  "name": "Elif Alvarez",
+  "segment": "Corporate",
+  "joined": "2024-08-21",
+  "active": true,
+  "address": {
+   "street": "128 Station Road",
+   "city": "London",
+   "country": "United Kingdom",
+   "postcode": "67293"
+  },
+  "contact": {
+   "email": "elif.alvarez347@mail.test",
+   "preferred": "post",
+   "phone": "+32 933 6906"
+  },
+  "tags": [
+   "newsletter",
+   "wholesale",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0348",
+  "name": "Jonas Costa",
+  "segment": "Consumer",
+  "joined": "2024-08-02",
+  "active": true,
+  "address": {
+   "street": "170 Church Road",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "87089"
+  },
+  "contact": {
+   "email": "jonas.costa348@example.com",
+   "preferred": "post",
+   "phone": "+44 326 1549"
+  },
+  "tags": [
+   "beta",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0349",
+  "name": "Jonas Garcia",
+  "segment": "Consumer",
+  "joined": "2024-09-24",
+  "active": true,
+  "address": {
+   "street": "155 Main Street",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "93013"
+  },
+  "contact": {
+   "email": "jonas.garcia349@corp.example",
+   "preferred": "email"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0350",
+  "name": "Viktor Fischer",
+  "segment": "Consumer",
+  "joined": "2022-01-07",
+  "active": true,
+  "address": {
+   "street": "91 Station Road",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "61434"
+  },
+  "contact": {
+   "email": "viktor.fischer350@corp.example",
+   "preferred": "phone",
+   "phone": "+45 347 8164"
+  },
+  "tags": [
+   "vip",
+   "referral",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0351",
+  "name": "Omar Lopez",
+  "segment": "Consumer",
+  "joined": "2023-12-02",
+  "active": true,
+  "address": {
+   "street": "54 Main Street",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "15747"
+  },
+  "contact": {
+   "email": "omar.lopez351@mail.test",
+   "preferred": "email"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0352",
+  "name": "Leo Keller",
+  "segment": "Corporate",
+  "joined": "2024-01-06",
+  "active": true,
+  "address": {
+   "street": "164 Station Road",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "89233"
+  },
+  "contact": {
+   "email": "leo.keller352@corp.example",
+   "preferred": "post"
+  },
+  "tags": [
+   "newsletter",
+   "wholesale",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0353",
+  "name": "Dev Novak",
+  "segment": "Consumer",
+  "joined": "2022-06-15",
+  "active": true,
+  "address": {
+   "street": "50 Station Road",
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "postcode": "72804"
+  },
+  "contact": {
+   "email": "dev.novak353@example.com",
+   "preferred": "post"
+  },
+  "tags": [
+   "referral",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0354",
+  "name": "Elif Schmidt",
+  "segment": "Consumer",
+  "joined": "2022-05-07",
+  "active": true,
+  "address": {
+   "street": "145 Park Lane",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "postcode": "93956"
+  },
+  "contact": {
+   "email": "elif.schmidt354@example.com",
+   "preferred": "email"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0355",
+  "name": "Finn Schmidt",
+  "segment": "Corporate",
+  "joined": "2024-09-27",
+  "active": true,
+  "address": {
+   "street": "80 Market Square",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "46094"
+  },
+  "contact": {
+   "email": "finn.schmidt355@corp.example",
+   "preferred": "post",
+   "phone": "+48 395 2775"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0356",
+  "name": "Chloe Lopez",
+  "segment": "Home Office",
+  "joined": "2023-07-05",
+  "active": true,
+  "address": {
+   "street": "40 Station Road",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "32034"
+  },
+  "contact": {
+   "email": "chloe.lopez356@example.com",
+   "preferred": "post",
+   "phone": "+43 855 9954"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0357",
+  "name": "Wen Ivanov",
+  "segment": "Corporate",
+  "joined": "2021-02-08",
+  "active": true,
+  "address": {
+   "street": "74 Market Square",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "postcode": "15641"
+  },
+  "contact": {
+   "email": "wen.ivanov357@corp.example",
+   "preferred": "post",
+   "phone": "+35 891 6129"
+  },
+  "tags": [
+   "vip"
+  ]
+ },
+ {
+  "id": "C0358",
+  "name": "Chloe Alvarez",
+  "segment": "Consumer",
+  "joined": "2023-07-06",
+  "active": true,
+  "address": {
+   "street": "135 Church Road",
+   "city": "Naples",
+   "country": "Italy",
+   "postcode": "46098"
+  },
+  "contact": {
+   "email": "chloe.alvarez358@corp.example",
+   "preferred": "phone"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0359",
+  "name": "Kira Novak",
+  "segment": "Consumer",
+  "joined": "2024-06-04",
+  "active": false,
+  "address": {
+   "street": "20 Park Lane",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "74007"
+  },
+  "contact": {
+   "email": "kira.novak359@example.com",
+   "preferred": "post",
+   "phone": "+43 541 9847"
+  },
+  "tags": [
+   "wholesale",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0360",
+  "name": "Zane Brandt",
+  "segment": "Corporate",
+  "joined": "2021-04-22",
+  "active": true,
+  "address": {
+   "street": "36 Church Road",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "19010"
+  },
+  "contact": {
+   "email": "zane.brandt360@corp.example",
+   "preferred": "email",
+   "phone": "+33 168 6287"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0361",
+  "name": "Kira Olsen",
+  "segment": "Corporate",
+  "joined": "2022-09-19",
+  "active": true,
+  "address": {
+   "street": "74 Market Square",
+   "city": "Naples",
+   "country": "Italy",
+   "postcode": "42048"
+  },
+  "contact": {
+   "email": "kira.olsen361@corp.example",
+   "preferred": "phone",
+   "phone": "+34 395 6712"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0362",
+  "name": "Greta Dubois",
+  "segment": "Corporate",
+  "joined": "2023-08-26",
+  "active": true,
+  "address": {
+   "street": "157 Mill Lane",
+   "city": "Dublin",
+   "country": "Ireland",
+   "postcode": "47158"
+  },
+  "contact": {
+   "email": "greta.dubois362@example.com",
+   "preferred": "phone"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0363",
+  "name": "Tara Meyer",
+  "segment": "Consumer",
+  "joined": "2023-07-21",
+  "active": false,
+  "address": {
+   "street": "29 High Street",
+   "city": "Berlin",
+   "country": "Germany",
+   "postcode": "66464"
+  },
+  "contact": {
+   "email": "tara.meyer363@example.com",
+   "preferred": "phone",
+   "phone": "+44 231 7343"
+  },
+  "tags": [
+   "newsletter",
+   "vip",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0364",
+  "name": "Maya Brandt",
+  "segment": "Consumer",
+  "joined": "2022-09-10",
+  "active": true,
+  "address": {
+   "street": "153 Park Lane",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "85201"
+  },
+  "contact": {
+   "email": "maya.brandt364@mail.test",
+   "preferred": "phone"
+  },
+  "tags": [
+   "newsletter",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0365",
+  "name": "Viktor Fischer",
+  "segment": "Corporate",
+  "joined": "2024-07-12",
+  "active": true,
+  "address": {
+   "street": "168 Station Road",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "postcode": "46589"
+  },
+  "contact": {
+   "email": "viktor.fischer365@mail.test",
+   "preferred": "post",
+   "phone": "+46 586 9827"
+  },
+  "tags": [
+   "vip",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0366",
+  "name": "Petra Ivanov",
+  "segment": "Corporate",
+  "joined": "2024-06-23",
+  "active": true,
+  "address": {
+   "street": "37 Station Road",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "83578"
+  },
+  "contact": {
+   "email": "petra.ivanov366@example.com",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0367",
+  "name": "Zane Lopez",
+  "segment": "Consumer",
+  "joined": "2023-10-19",
+  "active": true,
+  "address": {
+   "street": "145 Park Lane",
+   "city": "Naples",
+   "country": "Italy",
+   "postcode": "70204"
+  },
+  "contact": {
+   "email": "zane.lopez367@mail.test",
+   "preferred": "phone"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0368",
+  "name": "Ben Schmidt",
+  "segment": "Home Office",
+  "joined": "2021-07-19",
+  "active": true,
+  "address": {
+   "street": "89 High Street",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "44355"
+  },
+  "contact": {
+   "email": "ben.schmidt368@corp.example",
+   "preferred": "email"
+  },
+  "tags": [
+   "vip",
+   "newsletter",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0369",
+  "name": "Dev Keller",
+  "segment": "Home Office",
+  "joined": "2023-08-03",
+  "active": true,
+  "address": {
+   "street": "108 Market Square",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "11977"
+  },
+  "contact": {
+   "email": "dev.keller369@corp.example",
+   "preferred": "post",
+   "phone": "+39 295 9471"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0370",
+  "name": "Dev Brandt",
+  "segment": "Corporate",
+  "joined": "2022-09-20",
+  "active": true,
+  "address": {
+   "street": "20 High Street",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "postcode": "52247"
+  },
+  "contact": {
+   "email": "dev.brandt370@mail.test",
+   "preferred": "post",
+   "phone": "+44 352 1454"
+  },
+  "tags": [
+   "vip",
+   "referral"
+  ]
+ },
+ {
+  "id": "C0371",
+  "name": "Ines Jansen",
+  "segment": "Corporate",
+  "joined": "2021-10-01",
+  "active": true,
+  "address": {
+   "street": "123 Market Square",
+   "city": "Berlin",
+   "country": "Germany",
+   "postcode": "17924"
+  },
+  "contact": {
+   "email": "ines.jansen371@example.com",
+   "preferred": "email",
+   "phone": "+40 382 8368"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0372",
+  "name": "Greta Garcia",
+  "segment": "Consumer",
+  "joined": "2024-12-02",
+  "active": true,
+  "address": {
+   "street": "68 Station Road",
+   "city": "Cologne",
+   "country": "Germany",
+   "postcode": "47394"
+  },
+  "contact": {
+   "email": "greta.garcia372@mail.test",
+   "preferred": "post",
+   "phone": "+41 506 7754"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0373",
+  "name": "Ines Meyer",
+  "segment": "Consumer",
+  "joined": "2021-02-04",
+  "active": true,
+  "address": {
+   "street": "88 Church Road",
+   "city": "London",
+   "country": "United Kingdom",
+   "postcode": "80149"
+  },
+  "contact": {
+   "email": "ines.meyer373@mail.test",
+   "preferred": "phone",
+   "phone": "+43 308 2647"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0374",
+  "name": "Wen Olsen",
+  "segment": "Home Office",
+  "joined": "2022-09-02",
+  "active": true,
+  "address": {
+   "street": "119 Mill Lane",
+   "city": "Berlin",
+   "country": "Germany",
+   "postcode": "12474"
+  },
+  "contact": {
+   "email": "wen.olsen374@mail.test",
+   "preferred": "phone",
+   "phone": "+37 496 6049"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0375",
+  "name": "Rosa Hansen",
+  "segment": "Consumer",
+  "joined": "2021-06-03",
+  "active": true,
+  "address": {
+   "street": "28 Park Lane",
+   "city": "Hamburg",
+   "country": "Germany",
+   "postcode": "25371"
+  },
+  "contact": {
+   "email": "rosa.hansen375@example.com",
+   "preferred": "post"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0376",
+  "name": "Dev Costa",
+  "segment": "Consumer",
+  "joined": "2022-02-20",
+  "active": true,
+  "address": {
+   "street": "57 Park Lane",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "41104"
+  },
+  "contact": {
+   "email": "dev.costa376@example.com",
+   "preferred": "phone",
+   "phone": "+39 598 4578"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0377",
+  "name": "Hugo Alvarez",
+  "segment": "Consumer",
+  "joined": "2021-07-28",
+  "active": true,
+  "address": {
+   "street": "129 Park Lane",
+   "city": "Naples",
+   "country": "Italy",
+   "postcode": "37824"
+  },
+  "contact": {
+   "email": "hugo.alvarez377@corp.example",
+   "preferred": "phone"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0378",
+  "name": "Leo Schmidt",
+  "segment": "Corporate",
+  "joined": "2022-09-30",
+  "active": true,
+  "address": {
+   "street": "109 Mill Lane",
+   "city": "Toulouse",
+   "country": "France",
+   "postcode": "78148"
+  },
+  "contact": {
+   "email": "leo.schmidt378@example.com",
+   "preferred": "post"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0379",
+  "name": "Omar Schmidt",
+  "segment": "Corporate",
+  "joined": "2024-10-08",
+  "active": true,
+  "address": {
+   "street": "140 Market Square",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "14712"
+  },
+  "contact": {
+   "email": "omar.schmidt379@corp.example",
+   "preferred": "email",
+   "phone": "+45 371 1473"
+  },
+  "tags": [
+   "newsletter",
+   "referral",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0380",
+  "name": "Ines Rossi",
+  "segment": "Corporate",
+  "joined": "2024-10-24",
+  "active": true,
+  "address": {
+   "street": "67 Main Street",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "52301"
+  },
+  "contact": {
+   "email": "ines.rossi380@example.com",
+   "preferred": "phone",
+   "phone": "+37 134 5133"
+  },
+  "tags": [
+   "beta",
+   "newsletter",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0381",
+  "name": "Kira Schmidt",
+  "segment": "Consumer",
+  "joined": "2022-01-12",
+  "active": false,
+  "address": {
+   "street": "96 Market Square",
+   "city": "Madrid",
+   "country": "Spain",
+   "postcode": "55666"
+  },
+  "contact": {
+   "email": "kira.schmidt381@example.com",
+   "preferred": "email"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0382",
+  "name": "Ben Fischer",
+  "segment": "Corporate",
+  "joined": "2023-05-01",
+  "active": true,
+  "address": {
+   "street": "150 Main Street",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "postcode": "45243"
+  },
+  "contact": {
+   "email": "ben.fischer382@corp.example",
+   "preferred": "post"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0383",
+  "name": "Leo Lopez",
+  "segment": "Corporate",
+  "joined": "2022-03-28",
+  "active": true,
+  "address": {
+   "street": "2 Main Street",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "22795"
+  },
+  "contact": {
+   "email": "leo.lopez383@corp.example",
+   "preferred": "phone",
+   "phone": "+33 220 8437"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0384",
+  "name": "Greta Vega",
+  "segment": "Corporate",
+  "joined": "2022-07-03",
+  "active": true,
+  "address": {
+   "street": "56 High Street",
+   "city": "Marseille",
+   "country": "France",
+   "postcode": "69367"
+  },
+  "contact": {
+   "email": "greta.vega384@example.com",
+   "preferred": "phone"
+  },
+  "tags": [
+   "late-payer",
+   "beta",
+   "vip"
+  ]
+ },
+ {
+  "id": "C0385",
+  "name": "Leo Olsen",
+  "segment": "Corporate",
+  "joined": "2022-03-19",
+  "active": true,
+  "address": {
+   "street": "96 High Street",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "postcode": "85077"
+  },
+  "contact": {
+   "email": "leo.olsen385@corp.example",
+   "preferred": "phone",
+   "phone": "+36 839 1009"
+  },
+  "tags": [
+   "beta",
+   "late-payer",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0386",
+  "name": "Viktor Hansen",
+  "segment": "Corporate",
+  "joined": "2024-05-12",
+  "active": true,
+  "address": {
+   "street": "103 High Street",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "19211"
+  },
+  "contact": {
+   "email": "viktor.hansen386@example.com",
+   "preferred": "post",
+   "phone": "+33 979 3275"
+  },
+  "tags": [
+   "vip",
+   "newsletter",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0387",
+  "name": "Sven Meyer",
+  "segment": "Home Office",
+  "joined": "2024-12-25",
+  "active": true,
+  "address": {
+   "street": "114 Park Lane",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "97686"
+  },
+  "contact": {
+   "email": "sven.meyer387@corp.example",
+   "preferred": "phone",
+   "phone": "+40 559 9734"
+  },
+  "tags": [
+   "wholesale",
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0388",
+  "name": "Viktor Jansen",
+  "segment": "Corporate",
+  "joined": "2024-12-25",
+  "active": true,
+  "address": {
+   "street": "96 Park Lane",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "62819"
+  },
+  "contact": {
+   "email": "viktor.jansen388@example.com",
+   "preferred": "phone",
+   "phone": "+38 762 2654"
+  },
+  "tags": [
+   "referral"
+  ]
+ },
+ {
+  "id": "C0389",
+  "name": "Finn Costa",
+  "segment": "Corporate",
+  "joined": "2024-04-12",
+  "active": true,
+  "address": {
+   "street": "27 Park Lane",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "postcode": "48332"
+  },
+  "contact": {
+   "email": "finn.costa389@corp.example",
+   "preferred": "email",
+   "phone": "+31 841 4664"
+  },
+  "tags": [
+   "referral",
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0390",
+  "name": "Ben Evans",
+  "segment": "Home Office",
+  "joined": "2024-07-05",
+  "active": true,
+  "address": {
+   "street": "120 Church Road",
+   "city": "London",
+   "country": "United Kingdom",
+   "postcode": "97141"
+  },
+  "contact": {
+   "email": "ben.evans390@corp.example",
+   "preferred": "email",
+   "phone": "+34 269 1311"
+  },
+  "tags": [
+   "vip",
+   "referral",
+   "beta"
+  ]
+ },
+ {
+  "id": "C0391",
+  "name": "Wen Costa",
+  "segment": "Corporate",
+  "joined": "2023-06-04",
+  "active": true,
+  "address": {
+   "street": "130 Market Square",
+   "city": "Valencia",
+   "country": "Spain",
+   "postcode": "94761"
+  },
+  "contact": {
+   "email": "wen.costa391@corp.example",
+   "preferred": "phone"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0392",
+  "name": "Petra Olsen",
+  "segment": "Corporate",
+  "joined": "2023-01-15",
+  "active": true,
+  "address": {
+   "street": "123 Park Lane",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "65546"
+  },
+  "contact": {
+   "email": "petra.olsen392@mail.test",
+   "preferred": "phone"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0393",
+  "name": "Greta Dubois",
+  "segment": "Corporate",
+  "joined": "2024-04-28",
+  "active": false,
+  "address": {
+   "street": "38 Church Road",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "postcode": "28948"
+  },
+  "contact": {
+   "email": "greta.dubois393@example.com",
+   "preferred": "post",
+   "phone": "+32 478 2791"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0394",
+  "name": "Rosa Brandt",
+  "segment": "Consumer",
+  "joined": "2023-11-10",
+  "active": true,
+  "address": {
+   "street": "4 Station Road",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "postcode": "49981"
+  },
+  "contact": {
+   "email": "rosa.brandt394@corp.example",
+   "preferred": "post",
+   "phone": "+41 939 7810"
+  },
+  "tags": [
+   "vip",
+   "newsletter",
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0395",
+  "name": "Noor Weber",
+  "segment": "Consumer",
+  "joined": "2024-06-05",
+  "active": true,
+  "address": {
+   "street": "157 Market Square",
+   "city": "Cork",
+   "country": "Ireland",
+   "postcode": "49393"
+  },
+  "contact": {
+   "email": "noor.weber395@mail.test",
+   "preferred": "post",
+   "phone": "+42 882 1192"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ },
+ {
+  "id": "C0396",
+  "name": "Omar Meyer",
+  "segment": "Home Office",
+  "joined": "2023-07-30",
+  "active": true,
+  "address": {
+   "street": "150 Main Street",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "47796"
+  },
+  "contact": {
+   "email": "omar.meyer396@corp.example",
+   "preferred": "post",
+   "phone": "+49 230 2711"
+  },
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "C0397",
+  "name": "Quinn Dubois",
+  "segment": "Corporate",
+  "joined": "2023-09-09",
+  "active": true,
+  "address": {
+   "street": "34 Main Street",
+   "city": "Turin",
+   "country": "Italy",
+   "postcode": "12994"
+  },
+  "contact": {
+   "email": "quinn.dubois397@example.com",
+   "preferred": "post"
+  },
+  "tags": [
+   "beta"
+  ]
+ },
+ {
+  "id": "C0398",
+  "name": "Quinn Fischer",
+  "segment": "Consumer",
+  "joined": "2022-03-12",
+  "active": true,
+  "address": {
+   "street": "120 Main Street",
+   "city": "Seville",
+   "country": "Spain",
+   "postcode": "13772"
+  },
+  "contact": {
+   "email": "quinn.fischer398@example.com",
+   "preferred": "email",
+   "phone": "+32 762 5137"
+  },
+  "tags": []
+ },
+ {
+  "id": "C0399",
+  "name": "Uma Brandt",
+  "segment": "Consumer",
+  "joined": "2021-09-07",
+  "active": true,
+  "address": {
+   "street": "163 Station Road",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "postcode": "44499"
+  },
+  "contact": {
+   "email": "uma.brandt399@example.com",
+   "preferred": "phone",
+   "phone": "+42 297 5367"
+  },
+  "tags": [
+   "wholesale"
+  ]
+ },
+ {
+  "id": "C0400",
+  "name": "Greta Keller",
+  "segment": "Home Office",
+  "joined": "2023-08-01",
+  "active": true,
+  "address": {
+   "street": "24 Church Road",
+   "city": "Hamburg",
+   "country": "Germany",
+   "postcode": "46849"
+  },
+  "contact": {
+   "email": "greta.keller400@example.com",
+   "preferred": "phone",
+   "phone": "+40 131 5667"
+  },
+  "tags": [
+   "late-payer"
+  ]
+ }
+]

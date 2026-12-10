@@ -1,0 +1,3 @@
+# Workspace (`web/src/components/workspace.tsx`)
+
+The page's main area: the [canvas](canvas.md) card and the [Properties](properties.md) card side by side (a vertical [splitter](splitter.md) between them), a horizontal splitter, and below it the results card: the [data panel](data-panel.md), which holds the grid and, as its own tabs in the status bar, **Data** and **Messages** ([messages-panel](messages-panel.md), its tab carrying the message count). The selected tab is `state.bottomTab`; the panel sizes are `state.layout` (`--properties-width`, `--bottom-height`), changed through `controller.setLayout`, which clamps and saves them. A panel hidden through `layout.show` (View menu) is not rendered together with its splitter, and the canvas takes the space.

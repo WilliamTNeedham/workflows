@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "types": ["vite/client"],
+    "resolveJsonModule": true,
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "verbatimModuleSyntax": true,
+    "noUncheckedIndexedAccess": true,
+    "paths": {
+      "@uiwork/*": ["../../UiWork/src/*"],
+      "@assets/*": ["../src/runtime/assets/*"],
+      "react": ["../../UiWork/node_modules/@types/react"],
+      "react/jsx-runtime": ["../../UiWork/node_modules/@types/react/jsx-runtime"],
+      "react/jsx-dev-runtime": ["../../UiWork/node_modules/@types/react/jsx-dev-runtime"],
+      "react-dom": ["../../UiWork/node_modules/@types/react-dom"],
+      "react-dom/client": ["../../UiWork/node_modules/@types/react-dom/client"]
+    }
+  },
+  "include": ["src", "vite.config.ts", "env.d.ts"]
+}

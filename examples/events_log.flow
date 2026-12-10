@@ -1,0 +1,519 @@
+{
+  "format": "runtime.workflow",
+  "version": 1,
+  "name": "events_log",
+  "nodes": [
+    {
+      "id": "n1",
+      "tool": "input",
+      "x": 0,
+      "y": 0,
+      "note": "Events (JSON lines)",
+      "config": {
+        "path": "data/events.ndjson"
+      }
+    },
+    {
+      "id": "n2",
+      "tool": "date_time",
+      "x": 260,
+      "y": 0,
+      "note": "Read the timestamp",
+      "config": {
+        "field": "ts",
+        "direction": "Text to date/time",
+        "target": "Datetime",
+        "format": "",
+        "output": ""
+      }
+    },
+    {
+      "id": "n3",
+      "tool": "json_parse",
+      "x": 520,
+      "y": 0,
+      "note": "Parse the payload text",
+      "config": {
+        "field": "payload",
+        "mode": "Expand into columns",
+        "prefix": true,
+        "separator": ".",
+        "rows": 0
+      }
+    },
+    {
+      "id": "n4",
+      "tool": "unnest",
+      "x": 780,
+      "y": 0,
+      "note": "Device: os + browser",
+      "config": {
+        "fields": [
+          "device"
+        ],
+        "keys": "os\nbrowser",
+        "prefix": true,
+        "separator": "."
+      }
+    },
+    {
+      "id": "n5",
+      "tool": "unnest",
+      "x": 1040,
+      "y": 0,
+      "note": "Error detail",
+      "config": {
+        "fields": [
+          "payload.detail"
+        ],
+        "prefix": true,
+        "separator": "."
+      }
+    },
+    {
+      "id": "n6",
+      "tool": "sort",
+      "x": 1300,
+      "y": 0,
+      "note": "By user, then time",
+      "config": {
+        "fields": [
+          {
+            "field": "user",
+            "order": "Ascending"
+          },
+          {
+            "field": "ts",
+            "order": "Ascending"
+          }
+        ],
+        "nulls_last": true
+      }
+    },
+    {
+      "id": "n7",
+      "tool": "multi_row_formula",
+      "x": 1560,
+      "y": 0,
+      "note": "Minutes since previous event",
+      "config": {
+        "field": "gap_min",
+        "type": "",
+        "expression": "DateDiff([Row-1:ts], [ts], 'minutes')",
+        "group_by": [
+          "user"
+        ],
+        "missing": "Null"
+      }
+    },
+    {
+      "id": "n8",
+      "tool": "formula",
+      "x": 1820,
+      "y": 0,
+      "note": "Session starts, purchases",
+      "config": {
+        "formulas": [
+          {
+            "field": "new_session",
+            "type": "",
+            "expression": "IIF(IsNull([gap_min]) OR [gap_min] > 30, 1, 0)"
+          },
+          {
+            "field": "day",
+            "type": "",
+            "expression": "DateFormat([ts], '%Y-%m-%d')"
+          },
+          {
+            "field": "hour",
+            "type": "",
+            "expression": "Hour([ts])"
+          },
+          {
+            "field": "is_purchase",
+            "type": "",
+            "expression": "IIF([event] = 'purchase', 1, 0)"
+          },
+          {
+            "field": "is_error",
+            "type": "",
+            "expression": "IIF([event] = 'error', 1, 0)"
+          },
+          {
+            "field": "amount",
+            "type": "Float64",
+            "expression": "IfNull([payload.amount], 0)"
+          },
+          {
+            "field": "one",
+            "type": "",
+            "expression": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n9",
+      "tool": "running_total",
+      "x": 2080,
+      "y": 0,
+      "note": "Number the sessions",
+      "config": {
+        "fields": [
+          "new_session"
+        ],
+        "group_by": [
+          "user"
+        ],
+        "prefix": "session_"
+      }
+    },
+    {
+      "id": "n10",
+      "tool": "fill",
+      "x": 2340,
+      "y": 0,
+      "note": "Carry the campaign down",
+      "config": {
+        "fields": [
+          "payload.campaign"
+        ],
+        "direction": "Down",
+        "value": "",
+        "group_by": [
+          "user"
+        ],
+        "blanks": true
+      }
+    },
+    {
+      "id": "n11",
+      "tool": "filter",
+      "x": 2600,
+      "y": 0,
+      "note": "Errors only",
+      "config": {
+        "mode": "Expression",
+        "expression": "[event] = 'error'"
+      }
+    },
+    {
+      "id": "n12",
+      "tool": "summarize",
+      "x": 2860,
+      "y": 0,
+      "note": "Errors by service and code",
+      "config": {
+        "fields": [
+          {
+            "field": "payload.detail.service",
+            "action": "Group By",
+            "name": "service"
+          },
+          {
+            "field": "payload.code",
+            "action": "Group By",
+            "name": "code"
+          },
+          {
+            "field": "one",
+            "action": "Sum",
+            "name": "errors"
+          },
+          {
+            "field": "user",
+            "action": "Count Distinct",
+            "name": "users_hit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n13",
+      "tool": "sort",
+      "x": 3120,
+      "y": 0,
+      "note": "Most errors first",
+      "config": {
+        "fields": [
+          {
+            "field": "errors",
+            "order": "Descending"
+          }
+        ],
+        "nulls_last": true
+      }
+    },
+    {
+      "id": "n14",
+      "tool": "output",
+      "x": 3380,
+      "y": 0,
+      "note": "Errors (CSV)",
+      "config": {
+        "path": "output/errors_by_service.csv"
+      }
+    },
+    {
+      "id": "n15",
+      "tool": "summarize",
+      "x": 2600,
+      "y": 200,
+      "note": "Activity per user",
+      "config": {
+        "fields": [
+          {
+            "field": "user",
+            "action": "Group By",
+            "name": ""
+          },
+          {
+            "field": "payload.campaign",
+            "action": "Last",
+            "name": "campaign"
+          },
+          {
+            "field": "device.os",
+            "action": "First",
+            "name": "os"
+          },
+          {
+            "field": "one",
+            "action": "Sum",
+            "name": "events"
+          },
+          {
+            "field": "session_new_session",
+            "action": "Max",
+            "name": "sessions"
+          },
+          {
+            "field": "is_purchase",
+            "action": "Sum",
+            "name": "purchases"
+          },
+          {
+            "field": "amount",
+            "action": "Sum",
+            "name": "revenue"
+          },
+          {
+            "field": "is_error",
+            "action": "Sum",
+            "name": "errors"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n16",
+      "tool": "formula",
+      "x": 2860,
+      "y": 200,
+      "note": "Purchases per session",
+      "config": {
+        "formulas": [
+          {
+            "field": "purchases_per_session",
+            "type": "Float64",
+            "expression": "Round([purchases] / [sessions], 2)"
+          },
+          {
+            "field": "revenue",
+            "type": "Float64",
+            "expression": "Round([revenue], 2)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n17",
+      "tool": "sort",
+      "x": 3120,
+      "y": 200,
+      "note": "Biggest spenders first",
+      "config": {
+        "fields": [
+          {
+            "field": "revenue",
+            "order": "Descending"
+          }
+        ],
+        "nulls_last": true
+      }
+    },
+    {
+      "id": "n18",
+      "tool": "output",
+      "x": 3380,
+      "y": 200,
+      "note": "User activity (CSV)",
+      "config": {
+        "path": "output/user_activity.csv"
+      }
+    },
+    {
+      "id": "n19",
+      "tool": "cross_tab",
+      "x": 2600,
+      "y": 400,
+      "note": "Events per day",
+      "config": {
+        "group": [
+          "day"
+        ],
+        "header": "event",
+        "value": "one",
+        "method": "Sum"
+      }
+    },
+    {
+      "id": "n20",
+      "tool": "sort",
+      "x": 2860,
+      "y": 400,
+      "note": "By day",
+      "config": {
+        "fields": [
+          {
+            "field": "day",
+            "order": "Ascending"
+          }
+        ],
+        "nulls_last": true
+      }
+    },
+    {
+      "id": "n21",
+      "tool": "output",
+      "x": 3120,
+      "y": 400,
+      "note": "Events by day (CSV)",
+      "config": {
+        "path": "output/events_by_day.csv"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "n1",
+      "from_port": "out",
+      "to": "n2",
+      "to_port": "in"
+    },
+    {
+      "from": "n2",
+      "from_port": "out",
+      "to": "n3",
+      "to_port": "in"
+    },
+    {
+      "from": "n3",
+      "from_port": "out",
+      "to": "n4",
+      "to_port": "in"
+    },
+    {
+      "from": "n4",
+      "from_port": "out",
+      "to": "n5",
+      "to_port": "in"
+    },
+    {
+      "from": "n5",
+      "from_port": "out",
+      "to": "n6",
+      "to_port": "in"
+    },
+    {
+      "from": "n6",
+      "from_port": "out",
+      "to": "n7",
+      "to_port": "in"
+    },
+    {
+      "from": "n7",
+      "from_port": "out",
+      "to": "n8",
+      "to_port": "in"
+    },
+    {
+      "from": "n8",
+      "from_port": "out",
+      "to": "n9",
+      "to_port": "in"
+    },
+    {
+      "from": "n9",
+      "from_port": "out",
+      "to": "n10",
+      "to_port": "in"
+    },
+    {
+      "from": "n10",
+      "from_port": "out",
+      "to": "n11",
+      "to_port": "in"
+    },
+    {
+      "from": "n11",
+      "from_port": "true",
+      "to": "n12",
+      "to_port": "in"
+    },
+    {
+      "from": "n12",
+      "from_port": "out",
+      "to": "n13",
+      "to_port": "in"
+    },
+    {
+      "from": "n13",
+      "from_port": "out",
+      "to": "n14",
+      "to_port": "in"
+    },
+    {
+      "from": "n10",
+      "from_port": "out",
+      "to": "n15",
+      "to_port": "in"
+    },
+    {
+      "from": "n15",
+      "from_port": "out",
+      "to": "n16",
+      "to_port": "in"
+    },
+    {
+      "from": "n16",
+      "from_port": "out",
+      "to": "n17",
+      "to_port": "in"
+    },
+    {
+      "from": "n17",
+      "from_port": "out",
+      "to": "n18",
+      "to_port": "in"
+    },
+    {
+      "from": "n10",
+      "from_port": "out",
+      "to": "n19",
+      "to_port": "in"
+    },
+    {
+      "from": "n19",
+      "from_port": "out",
+      "to": "n20",
+      "to_port": "in"
+    },
+    {
+      "from": "n20",
+      "from_port": "out",
+      "to": "n21",
+      "to_port": "in"
+    }
+  ]
+}

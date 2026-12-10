@@ -1,0 +1,391 @@
+.canvas-card {
+  position: relative;
+  flex: 1;
+  user-select: none;
+}
+
+.canvas {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  background-color: var(--canvas);
+  outline: none;
+  touch-action: none;
+  user-select: none;
+}
+
+
+.canvas[data-wiring] {
+  cursor: crosshair;
+}
+
+.canvas-world {
+  position: absolute;
+  inset: 0 auto auto 0;
+  transform-origin: 0 0;
+}
+
+.wires {
+  position: absolute;
+  inset: 0 auto auto 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.wire-hit {
+  fill: none;
+  stroke: transparent;
+  stroke-width: 14;
+  pointer-events: stroke;
+  cursor: pointer;
+}
+
+.wire-line {
+  fill: none;
+  stroke: var(--wire);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  pointer-events: none;
+  transition:
+    stroke var(--motion) var(--ease),
+    stroke-width var(--motion) var(--ease);
+}
+
+.wire:hover .wire-line {
+  stroke: var(--muted);
+  stroke-width: 2.4;
+}
+
+.wire.selected .wire-line {
+  stroke: var(--accent);
+  stroke-width: 2.6;
+}
+
+.wire-handle {
+  fill: var(--node);
+  stroke: var(--accent);
+  stroke-width: 2;
+  pointer-events: all;
+}
+
+.wire-handle:hover {
+  fill: var(--accent);
+}
+
+.wire-pending {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-dasharray: 7 6;
+  pointer-events: none;
+  animation: wire-flow 700ms linear infinite;
+}
+
+@keyframes wire-flow {
+  to {
+    stroke-dashoffset: -13;
+  }
+}
+
+.marquee {
+  position: absolute;
+  box-sizing: border-box;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background-color: color-mix(in srgb, var(--accent) 10%, transparent);
+  pointer-events: none;
+}
+
+.canvas-hint {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  color: var(--faint);
+  pointer-events: none;
+}
+
+.canvas-hint strong {
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.node-card {
+  position: absolute;
+  inset: 0 auto auto 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-sizing: border-box;
+  padding: 0 32px 0 11px;
+  background-color: var(--node);
+  border: 1px solid var(--node-border);
+  border-radius: 9px;
+  box-shadow: var(--node-shadow);
+  cursor: default;
+  transition:
+    border-color var(--motion) var(--ease),
+    box-shadow var(--motion) var(--ease),
+    opacity var(--motion) var(--ease);
+}
+
+.node-card.marked-in {
+  padding-inline-start: 18px;
+}
+
+.node-card.marked-out {
+  padding-inline-end: 42px;
+}
+
+.node-card:hover {
+  border-color: var(--node-border-hover);
+}
+
+.node-card.selected {
+  border-color: var(--accent);
+  box-shadow:
+    0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent),
+    var(--node-shadow);
+}
+
+.node-card.failed {
+  border-color: var(--danger);
+  box-shadow:
+    0 0 0 3px color-mix(in srgb, var(--danger) 22%, transparent),
+    var(--node-shadow);
+}
+
+.node-card.dragging {
+  z-index: 4;
+  transition: none;
+  box-shadow:
+    0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent),
+    0 14px 28px rgb(18 16 24 / 0.22);
+}
+
+.node-text {
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+  line-height: 1.3;
+}
+
+.node-title {
+  overflow: hidden;
+  color: var(--node-text);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.node-detail {
+  overflow: hidden;
+  color: var(--node-detail);
+  font-size: 0.6875rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.node-card.failed .node-detail {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.node-more {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: 8px;
+  display: grid;
+  place-content: center;
+  inline-size: 20px;
+  block-size: 20px;
+  margin-block-start: -10px;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  background-color: transparent;
+  color: var(--faint);
+  font-size: 14px;
+  opacity: 0;
+  cursor: pointer;
+  transition:
+    opacity var(--motion) var(--ease),
+    background-color var(--motion) var(--ease);
+}
+
+.node-card.marked-out .node-more {
+  inset-inline-end: 18px;
+}
+
+.node-card:hover .node-more,
+.node-card.selected .node-more {
+  opacity: 1;
+}
+
+.node-more:hover {
+  background-color: var(--surface-strong);
+  color: var(--foreground);
+}
+
+.port {
+  position: absolute;
+  z-index: 2;
+  inline-size: 22px;
+  block-size: 22px;
+  margin: -11px 0 0 -11px;
+  cursor: crosshair;
+}
+
+.port::before {
+  content: "";
+  position: absolute;
+  inset: 50% auto auto 50%;
+  box-sizing: border-box;
+  inline-size: 9px;
+  block-size: 9px;
+  margin: -4.5px 0 0 -4.5px;
+  background-color: var(--node);
+  border: 1.5px solid var(--port);
+  border-radius: 50%;
+  transition:
+    transform var(--motion) var(--ease),
+    border-color var(--motion) var(--ease),
+    background-color var(--motion) var(--ease),
+    box-shadow var(--motion) var(--ease);
+}
+
+.port:hover::before {
+  border-color: var(--accent);
+  transform: scale(1.35);
+}
+
+.port-in {
+  inset-inline-start: 0;
+}
+
+.port-out {
+  inset-inline-start: 100%;
+}
+
+.port-mark {
+  position: absolute;
+  inset-block-start: 4px;
+  inline-size: 10px;
+  color: var(--faint);
+  font-size: 0.5625rem;
+  font-weight: 600;
+  text-align: center;
+  pointer-events: none;
+}
+
+.port-in .port-mark {
+  inset-inline-start: 17px;
+}
+
+.port-out .port-mark {
+  inset-inline-start: -5px;
+}
+
+.canvas[data-wiring="out"] .node-card:not(.blocked) .port-in::before,
+.canvas[data-wiring="in"] .node-card:not(.blocked) .port-out::before {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 20%, transparent);
+}
+
+.port.hot::before,
+.port.origin::before {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+.port.hot::before {
+  transform: scale(1.5);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+
+.ctx {
+  position: fixed;
+  z-index: 1000;
+  box-sizing: border-box;
+  min-inline-size: 15rem;
+  padding: 0.25rem;
+  background-color: var(--panel);
+  border: 0.0625rem solid var(--line-strong);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-popover);
+  color: var(--foreground);
+  font-family: var(--font);
+  font-size: var(--text-size);
+  outline: none;
+  animation: ctx-in var(--motion) var(--ease);
+}
+
+@keyframes ctx-in {
+  from {
+    opacity: 0;
+    transform: translateY(-0.25rem);
+  }
+}
+
+.ctx-separator {
+  block-size: 0.0625rem;
+  margin: 0.25rem 0.25rem;
+  background-color: var(--line);
+}
+
+.ctx-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  inline-size: 100%;
+  min-block-size: 2rem;
+  padding: 0 0.5rem;
+  border: 0;
+  border-radius: var(--radius-small);
+  background-color: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.ctx-item.active {
+  background-color: var(--surface-strong);
+}
+
+.ctx-item[aria-disabled="true"] {
+  color: var(--disabled);
+  cursor: not-allowed;
+}
+
+.ctx-icon {
+  display: inline-flex;
+  inline-size: 1rem;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.ctx-item[aria-disabled="true"] .ctx-icon {
+  color: var(--disabled);
+}
+
+.ctx-label {
+  flex: 1;
+}
+
+.ctx-hint {
+  margin-inline-start: 1.5rem;
+  color: var(--faint);
+  font-size: var(--text-small);
+}
+
+.port.hot.denied::before {
+  background-color: var(--danger);
+  border-color: var(--danger);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--danger) 30%, transparent);
+}

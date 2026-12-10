@@ -1,0 +1,3 @@
+# Table editor (`web/src/editors/table-editor.tsx`)
+
+The TABLE setting: a list of rows, each with a cell editor per column spec (text, number, check, choice, column, expression), plus Add, Remove, Up, Down and, for column tables, "Add all fields". The selected row is highlighted and is what the toolbar acts on. A container query switches below 25rem from a grid of cells to a stacked card per row (the cell `wide` class spans the full width for expressions). `choiceOptions(setting, current)` builds a column's options, keeping a stored value that is no longer offered visible rather than dropping it.
