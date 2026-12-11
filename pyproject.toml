@@ -7,7 +7,7 @@ name = "workflow"
 version = "0.1.0"
 description = "A desktop visual data-workflow designer built on Polars."
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = ["polars>=2.1", "PySide6>=6.8", "fastexcel>=0.22", "xlsxwriter>=3.3", "requests>=2.32"]
 
 [project.scripts]

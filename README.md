@@ -2,6 +2,8 @@
 
 A desktop visual data-workflow designer in pure Python: drag tools onto a canvas, wire them, and see each step's data as you build. Selecting a tool shows a live preview of its first 500 rows, and the grid's column headers offer Power Query-style sort, filter, rename, change type, remove and fill actions that turn into workflow steps. JSON parsing, record expansion and list exploding handle nested data, and API Input reads JSON from a REST API. Undo/redo, copy/paste, Run to here, and unchanged tools reused between runs. Light (Fabric) and dark (VS Code) themes. Polars does the data work (lazy plans, one combined collect); PySide6 draws the UI.
 
+Needs Python 3.11 or later; no Node.js.
+
 ```
 python -m venv .venv
 .venv\Scripts\python -m pip install -e .
