@@ -26,7 +26,7 @@ import { NodeCard } from "./node-card";
 import { Wires, type Pending } from "./wires";
 import "../canvas.css";
 
-export const TOOL_MIME = "application/x-runtime-tool";
+export const TOOL_MIME = "application/x-workflow-tool";
 const ZOOM_SPEED = 0.0015;
 const ZOOM_EASE = 0.25;
 const ZOOM_EPSILON = 0.001;

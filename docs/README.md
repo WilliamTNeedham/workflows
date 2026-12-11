@@ -1,22 +1,23 @@
-# Runtime
+# Workflow
 
-Runtime is a desktop tool for building data workflows visually. You drag tools onto a canvas, wire them together and configure each one. Selecting a tool previews its first rows straight away, and filters and sorts can be picked from the grid's column headers, Power Query style. Running the workflow processes all the data. It is written in Python. **Polars** does the data work and **PySide6** (Qt) draws the desktop UI.
+Workflow is a desktop tool for building data workflows visually. You drag tools onto a canvas, wire them together and configure each one. Selecting a tool previews its first rows straight away, and filters and sorts can be picked from the grid's column headers, Power Query style. Running the workflow processes all the data. It is written in Python. **Polars** does the data work and **PySide6** (Qt) draws the desktop UI.
 
-`src/runtime/__init__.py` holds only the package version.
+`src/workflow/__init__.py` holds only the package version.
 
 ## Layout
 
 | Folder | What lives there | Docs |
 |---|---|---|
-| `src/runtime/engine` | The workflow model, the contract every tool follows, and the executor. No UI code. | [engine/](engine/README.md) |
-| `src/runtime/formula` | The expression language used by Formula and by Filter's Expression mode. It compiles to Polars expressions. | [formula/](formula/README.md) |
-| `src/runtime/tools` | The built-in tools and the registry that lists them. | [tools/](tools/README.md) |
-| `src/runtime/ui` | The Qt desktop designer: canvas, palette, Properties panel, live data preview, light and dark themes. | [ui/](ui/README.md) |
-| `src/runtime/spark` | Export to Fabric: turns a workflow into a Microsoft Fabric notebook of specialised PySpark, one cell per step. The notebook template is `src/runtime/assets/spark/notebook.json`. | [spark/](spark/README.md) |
-| `src/runtime/webui` | The Python host of the new web designer: the QWebChannel bridge, native dialogs, jobs, preferences, the window and the dev server. The bridge contract is [webui/bridge.md](webui/bridge.md). | [webui/](webui/README.md) |
+| `src/workflow/engine` | The workflow model, the contract every tool follows, and the executor. No UI code. | [engine/](engine/README.md) |
+| `src/workflow/formula` | The expression language used by Formula and by Filter's Expression mode. It compiles to Polars expressions. | [formula/](formula/README.md) |
+| `src/workflow/tools` | The built-in tools and the registry that lists them. | [tools/](tools/README.md) |
+| `src/workflow/ui` | The Qt desktop designer: canvas, palette, Properties panel, live data preview, light and dark themes. | [ui/](ui/README.md) |
+| `src/workflow/logging` | The logger: records, sinks (the day's log file, a stream), and hooks that log every failure in the process. The CLI, the app and its Console tab use it. | [logging/](logging/README.md) |
+| `src/workflow/spark` | Export to Fabric: turns a workflow into a Microsoft Fabric notebook of specialised PySpark, one cell per step. The notebook template is `src/workflow/assets/spark/notebook.json`. | [spark/](spark/README.md) |
+| `src/workflow/webui` | The Python host of the new web designer: the QWebChannel bridge, native dialogs, jobs, preferences, the window and the dev server. The bridge contract is [webui/bridge.md](webui/bridge.md). | [webui/](webui/README.md) |
 | `web` | The web designer's frontend: React 19 + TypeScript on Vite, using the UiWork library. | [web/](web/README.md) |
-| `src/runtime/assets` | Icons (SVG), the Qt stylesheet template and the light and dark theme colours, all loaded as files. | [ui/theme.md](ui/theme.md) |
-| `src/runtime/__main__.py` | The command line: open the web designer (the default) or the Qt one, or run a workflow without a UI. | [cli.md](cli.md) |
+| `src/workflow/assets` | Icons (SVG), the Qt stylesheet template and the light and dark theme colours, all loaded as files. | [ui/theme.md](ui/theme.md) |
+| `src/workflow/__main__.py` | The command line: open the web designer (the default) or the Qt one, or run a workflow without a UI. | [cli.md](cli.md) |
 | `tests` | Unit tests for every layer, plus an offscreen UI smoke test. | [tests.md](tests.md) |
 | `examples` | Sample workflows and the data they read. | [below](#examples) |
 
@@ -37,7 +38,7 @@ Runtime is a desktop tool for building data workflows visually. You drag tools o
    RunResult: one DataFrame per node output + messages
 ```
 
-- **The engine never imports the UI.** You can run any workflow headless: `runtime run file.flow`.
+- **The engine never imports the UI.** You can run any workflow headless: `workflow run file.flow`.
 - **Tools describe their own settings.** The configuration panel is generated from that description, so a new tool needs no UI code.
 - **Errors are data.** An `EngineError` carries a code and its details. The text is produced only when it is displayed (see [engine/messages.md](engine/messages.md)).
 - **No shared mutable state.** Runs and previews work on a deep copy of the workflow in a worker thread. The result is handed back through a Qt signal, so no locks are needed.
@@ -49,16 +50,16 @@ Runtime is a desktop tool for building data workflows visually. You drag tools o
 ```
 python -m venv .venv
 .venv\Scripts\python -m pip install -e .
-.venv\Scripts\runtime design examples\sales_by_region.flow
+.venv\Scripts\workflow design examples\sales_by_region.flow
 ```
 
-That opens the Qt designer. The new **web designer** is what plain `runtime` opens:
+That opens the Qt designer. The new **web designer** is what plain `workflow` opens:
 
 ```
-.venv\Scripts\runtime web examples\sales_by_region.flow
+.venv\Scripts\workflow web examples\sales_by_region.flow
 ```
 
-It needs Node.js: on first run it installs `web/`'s packages, starts the Vite dev server and opens the window, and it stops the server when you close it. To work on the frontend, run `npm run dev` in `web/` yourself and start `RUNTIME_WEB_DEV=http://localhost:5173 runtime web`. To produce the files that run without Node.js: `npm run build` in `web/`, then `runtime web --static`. See [cli.md](cli.md) and [web/README.md](web/README.md).
+It needs no Node.js: the built UI is committed in `src/workflow/webui/static` and is what `workflow` opens. After changing `web/src`, run `npm run build` in `web/` and commit the new build. To work on the frontend live, `workflow web --dev` installs `web/`'s packages if needed and starts the Vite dev server, or run `npm run dev` yourself and start `WORKFLOW_WEB_DEV=http://localhost:5173 workflow web`. See [cli.md](cli.md) and [web/README.md](web/README.md).
 
 Shortcuts in the designer:
 
@@ -87,7 +88,7 @@ To connect two tools, drag from an output port (the ring on a card's right edge)
 
 ## Examples
 
-`examples/` holds workflows and the data they read in `examples/data`. Paths in a workflow are relative to the `.flow` file, and outputs are written to `examples/output` (not tracked). Open one with `runtime design examples\<name>.flow` or run it with `runtime run`.
+`examples/` holds workflows and the data they read in `examples/data`. Paths in a workflow are relative to the `.flow` file, and outputs are written to `examples/output` (not tracked). Open one with `workflow design examples\<name>.flow` or run it with `workflow run`.
 
 | Workflow | Sources | What it shows |
 |---|---|---|

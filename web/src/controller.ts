@@ -7,12 +7,14 @@ import { updateNode, type NodeChange } from "./node-config";
 import { HISTORY_DELAY, record, sameWorkflow, startHistory, stepBack, stepForward, type History } from "./history";
 import type { ConnectionRecord, Frame, Fragment, Problem, Preferences, Reply, Workflow } from "./protocol";
 import {
+  CONSOLE_LIMIT,
   DEFAULT_LAYOUT,
   idleData,
   isDirty,
   LAYOUT_LIMITS,
   Store,
   type BottomTab,
+  type ConsoleFilter,
   type Layout,
   type NoticeTone,
   type Panel,
@@ -87,6 +89,13 @@ export class Controller {
         ...(preferences.ok ? this.restored(preferences) : {}),
       });
       bridge.onCloseRequested(() => void this.closeWindow());
+      bridge.onLog((record) => this.store.set({ console: [...this.store.getState().console, record].slice(-CONSOLE_LIMIT) }));
+      const history = await bridge.logHistory();
+      if (history.ok) {
+        const seen = new Set(this.store.getState().console.map((record) => record.at + record.event));
+        const earlier = history.records.filter((record) => !seen.has(record.at + record.event));
+        this.store.set({ console: [...earlier, ...this.store.getState().console].slice(-CONSOLE_LIMIT) });
+      }
       if (hello.startup_path !== null) {
         await this.openDocument(hello.startup_path, true);
       }
@@ -171,6 +180,14 @@ export class Controller {
 
   setBottomTab(bottomTab: BottomTab): void {
     this.store.set({ bottomTab });
+  }
+
+  setConsoleFilter(consoleFilter: ConsoleFilter): void {
+    this.store.set({ consoleFilter });
+  }
+
+  clearConsole(): void {
+    this.store.set({ console: [] });
   }
 
   setView(view: View): void {

@@ -29,7 +29,7 @@ UTF-8 JSON, indented for readable diffs:
 
 ```json
 {
-  "format": "runtime.workflow",
+  "format": "workflow.workflow",
   "version": 1,
   "name": "sales_by_region",
   "nodes": [
@@ -47,9 +47,9 @@ UTF-8 JSON, indented for readable diffs:
 Copy and paste move **fragments**: the same node and connection records as a `.flow` file, under their own format name and without a workflow name.
 
 ```json
-{"format": "runtime.fragment", "version": 1, "nodes": [...], "connections": [...]}
+{"format": "workflow.fragment", "version": 1, "nodes": [...], "connections": [...]}
 ```
 
 `is_fragment(data)` checks the format. The module's `node_record` / `node_from_record` and `connection_record` / `connection_from_record` convert single records, for both files and fragments. A pasted Read File path stays as written, so a relative path resolves against the folder of the workflow it is pasted into.
 
-`load` raises `EngineError("not_a_workflow", path=…)` when the file can't be read, isn't JSON, or lacks `"format": "runtime.workflow"`. Settings missing from a node's `config` take the tool's defaults when it runs, so older files keep working when tools gain settings.
+`load` raises `EngineError("not_a_workflow", path=…)` when the file can't be read, isn't JSON, or lacks `"format": "workflow.workflow"`. Settings missing from a node's `config` take the tool's defaults when it runs, so older files keep working when tools gain settings.

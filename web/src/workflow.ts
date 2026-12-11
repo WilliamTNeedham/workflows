@@ -9,7 +9,7 @@ export function indexTools(registry: Registry): ToolIndex {
 }
 
 export function emptyWorkflow(name: string): Workflow {
-  return { format: "runtime.workflow", version: 1, name, nodes: [], connections: [] };
+  return { format: "workflow.workflow", version: 1, name, nodes: [], connections: [] };
 }
 
 export function nodeById(workflow: Workflow, id: string | null): NodeRecord | undefined {

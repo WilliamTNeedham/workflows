@@ -1,5 +1,5 @@
 /// docs/web/protocol.md
-export const PROTOCOL = 2;
+export const PROTOCOL = 3;
 
 export type Level = "info" | "warning" | "error";
 
@@ -128,6 +128,34 @@ export interface Registry {
   functions: FormulaFunction[];
 }
 
+export type LogLevel = "debug" | "info" | "warning" | "error" | "critical";
+
+export interface LogFailure {
+  kind: string;
+  text: string;
+  trace: string[];
+}
+
+export interface LogRecord {
+  at: string;
+  level: LogLevel;
+  event: string;
+  text: string;
+  run: string;
+  workflow: string;
+  node: string;
+  step: string;
+  tool: string;
+  rows: number | null;
+  seconds: number | null;
+  detail: Record<string, unknown>;
+  failure: LogFailure | null;
+}
+
+export interface LogHistory {
+  records: LogRecord[];
+}
+
 export interface Hello {
   protocol: number;
   app: string;
@@ -154,7 +182,7 @@ export interface ConnectionRecord {
 }
 
 export interface Workflow {
-  format: "runtime.workflow";
+  format: "workflow.workflow";
   version: number;
   name: string;
   nodes: NodeRecord[];
@@ -162,7 +190,7 @@ export interface Workflow {
 }
 
 export interface Fragment {
-  format: "runtime.fragment";
+  format: "workflow.fragment";
   version: number;
   nodes: NodeRecord[];
   connections: ConnectionRecord[];

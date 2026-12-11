@@ -47,9 +47,9 @@ Every tool is a subclass of `Tool` made of class attributes and classmethods. To
 
 ## Adding a tool
 
-1. Create `src/runtime/tools/<name>.py` with a `Tool` subclass.
-2. Add an SVG to `src/runtime/assets/icons/`.
-3. Add the class to `TOOLS` in `src/runtime/tools/__init__.py`.
+1. Create `src/workflow/tools/<name>.py` with a `Tool` subclass.
+2. Add an SVG to `src/workflow/assets/icons/`.
+3. Add the class to `TOOLS` in `src/workflow/tools/__init__.py`.
 4. Write `docs/tools/<name>.md` and a test in `tests/test_tools.py`.
 
 No UI code is needed.

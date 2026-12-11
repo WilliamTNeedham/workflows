@@ -1,16 +1,16 @@
-# Runtime
+# Workflow
 
 A desktop visual data-workflow designer in pure Python: drag tools onto a canvas, wire them, and see each step's data as you build. Selecting a tool shows a live preview of its first 500 rows, and the grid's column headers offer Power Query-style sort, filter, rename, change type, remove and fill actions that turn into workflow steps. JSON parsing, record expansion and list exploding handle nested data, and API Input reads JSON from a REST API. Undo/redo, copy/paste, Run to here, and unchanged tools reused between runs. Light (Fabric) and dark (VS Code) themes. Polars does the data work (lazy plans, one combined collect); PySide6 draws the UI.
 
 ```
 python -m venv .venv
 .venv\Scripts\python -m pip install -e .
-.venv\Scripts\runtime design examples\sales_by_region.flow   # open the Qt designer
-.venv\Scripts\runtime web examples\sales_by_region.flow      # open the new web designer (needs Node.js)
-.venv\Scripts\runtime run examples\sales_by_region.flow      # run headless
+.venv\Scripts\workflow design examples\sales_by_region.flow   # open the Qt designer
+.venv\Scripts\workflow web examples\sales_by_region.flow      # open the web designer (prebuilt; no Node.js)
+.venv\Scripts\workflow run examples\sales_by_region.flow      # run headless
 ```
 
-Plain `runtime` opens the web designer (React in a Qt web view, being built beside the Qt one; it starts its own Vite dev server). See [docs/webui](docs/webui/README.md) and [docs/web](docs/web/README.md).
+Plain `workflow` opens the web designer (React in a Qt web view, being built beside the Qt one; the built UI ships in `src/workflow/webui/static`, so no Node.js is needed; `workflow web --dev` runs the Vite dev server instead). See [docs/webui](docs/webui/README.md) and [docs/web](docs/web/README.md).
 
 Tests: `cd tests && ..\.venv\Scripts\python -m unittest`
 

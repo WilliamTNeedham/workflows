@@ -12,6 +12,8 @@ import {
   type JobFailure,
   type JobOutcome,
   type JobResult,
+  type LogHistory,
+  type LogRecord,
   type Opened,
   type Picked,
   type PreviewRequest,
@@ -51,7 +53,7 @@ declare global {
   }
 }
 
-const OBJECT = "runtime";
+const OBJECT = "workflow";
 
 export function problemOf(code: string, text: string): Problem {
   return { level: "error", code, node: null, detail: {}, text };
@@ -63,28 +65,34 @@ export function failureOf(code: string, text: string): Failure {
 
 type Settled<T extends JobResult> = T | JobFailure;
 type Listener = () => void;
+type LogListener = (record: LogRecord) => void;
 
 export class Bridge {
   private readonly waiting = new Map<number, (outcome: JobOutcome) => void>();
   private readonly early = new Map<number, JobOutcome>();
   private readonly closers = new Set<Listener>();
+  private readonly loggers = new Set<LogListener>();
 
   constructor(private readonly host: HostObject) {
     (host["job_finished"] as HostSignal).connect((text) => this.finished(JSON.parse(text) as JobOutcome));
     (host["close_requested"] as HostSignal).connect(() => this.closers.forEach((listener) => listener()));
+    (host["log_record"] as HostSignal).connect((text) => {
+      const record = JSON.parse(text) as LogRecord;
+      this.loggers.forEach((listener) => listener(record));
+    });
   }
 
   static connect(): Promise<Bridge> {
     return new Promise((resolve, reject) => {
       const transport = window.qt?.webChannelTransport;
       if (window.QWebChannel === undefined || transport === undefined) {
-        reject(problemOf("no_host", "This page must be opened by Runtime (runtime web), not in a plain browser."));
+        reject(problemOf("no_host", "This page must be opened by Workflow (workflow web), not in a plain browser."));
         return;
       }
       new window.QWebChannel(transport, (channel) => {
         const host = channel.objects[OBJECT];
         if (host === undefined) {
-          reject(problemOf("no_host", "The Runtime host object is missing."));
+          reject(problemOf("no_host", "The Workflow host object is missing."));
           return;
         }
         resolve(new Bridge(host));
@@ -126,6 +134,15 @@ export class Bridge {
   onCloseRequested(listener: Listener): () => void {
     this.closers.add(listener);
     return () => this.closers.delete(listener);
+  }
+
+  onLog(listener: LogListener): () => void {
+    this.loggers.add(listener);
+    return () => this.loggers.delete(listener);
+  }
+
+  logHistory(): Promise<Reply<LogHistory>> {
+    return this.call("log_history");
   }
 
   hello(): Promise<Reply<Hello>> {

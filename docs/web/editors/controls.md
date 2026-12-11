@@ -1,6 +1,6 @@
 # Small controls (`web/src/editors/controls.tsx`)
 
-The compact, label-less controls UiWork does not have (see the gaps in [../README.md](../README.md#uiwork-gaps-built-in-runtime-for-now)), styled with theme tokens in [editors.css](settings-form.md#styles).
+The compact, label-less controls UiWork does not have (see the gaps in [../README.md](../README.md#uiwork-gaps-built-in-workflow-for-now)), styled with theme tokens in [editors.css](settings-form.md#styles).
 
 - `Icon`: an [editor icon](icons.md).
 - `TextInput`: a text box with `value` and `onChange(text)`; `mono` for code-like text. It forwards a ref.

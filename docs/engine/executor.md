@@ -12,9 +12,9 @@ Walks the nodes in topological order and calls each tool's `build`. The result i
 
 `scope` is a set of node ids. When given, only those nodes are planned (still in dependency order), and everything else is left out. `input_schemas` passes a node's ancestors, and `preview` and `distinct_values` pass the ancestors plus the node itself, so a change elsewhere in the workflow costs nothing.
 
-`Plan` holds `order`, `frames`, `sinks`, the resolved `configs`, the `failed` ids, the `messages`, every node's cache `keys` (for the whole workflow, whatever the scope) and the `reused` ids.
+`Plan` holds `order`, `frames`, `sinks`, the resolved `configs`, the `failed` ids, the `messages`, every node's cache `keys` (for the whole workflow, whatever the scope), the `reused` ids, each planned node's build time in `seconds` and the exception behind each failed node in `errors` (for logging its trace).
 
-## `run(workflow, registry, context, scope=None, cache=EMPTY) -> RunResult`
+## `run(workflow, registry, context, scope=None, cache=EMPTY, log=SILENT) -> RunResult`
 
 1. Plans the workflow, or only the nodes in `scope`. The designer's **Run to here** passes a node and its ancestors. Write File tools outside the scope don't write.
 2. Collects **every** output of every planned node, plus each sink's input, in one `pl.collect_all` call. Polars eliminates common subplans, so a source read by ten downstream tools is still read once.
@@ -24,6 +24,24 @@ Walks the nodes in topological order and calls each tool's `build`. The result i
 6. Appends `run_complete` with the node count and elapsed seconds, or `run_complete_reused` with the number of reused tools as well.
 
 `RunResult` holds `frames[node_id][port] -> DataFrame` (sinks are keyed by their `sink_port`), `messages`, `seconds`, the `reused` node ids and the new `cache`. Pass that cache to the next run. `ok` is true when there are no errors, and `failed_nodes()` lists the nodes that have an error.
+
+### Logging
+
+`log` is a [`Logger`](../logging/logger.md), already bound to a run id and the workflow's name by the caller. `SILENT` logs nothing. A run logs:
+
+| Event | When |
+|---|---|
+| `run_started` | First, with the node count and the scope. |
+| `planned` | After planning, with the total build time, the step count and the reused count. |
+| `step_failed` | Each node that failed to plan or collect, with its exception and trace. |
+| `collected` | After the combined collection, with its time and frame count. |
+| `combined_collect_failed` | A warning when the combined collection failed and `collect_each` takes over. |
+| `write_failed` | A sink that raised, with its trace. |
+| `step_finished` | Each node that produced data: `rows` is its first port's height; `seconds` its build plus write time; `detail` has every port's rows, `reused`, `planned_seconds` and `write_seconds`. |
+| every engine message | At its level, with its code as the event and its node, step and tool. |
+| `run_finished` / `run_failed` | Last, with the elapsed seconds and the message counts. |
+
+Polars runs every step in one `collect_all`, so a step's own share of the collection cannot be measured; per-step time is its build and write time, and the collection's time is in `collected`. `collect` and `collect_each` take the same `log`.
 
 Results hold full DataFrames so any tool's output can be browsed after a run. Very large workflows will hold everything in memory. Before a run, the designer browses previews (below) instead, which read only the first rows.
 

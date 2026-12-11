@@ -15,6 +15,7 @@ React components. They read state with `useAppState` and act through `useControl
 | [data-panel](data-panel.md) | The preview's state line and port picker. | UiWork `Button`, `ButtonGroup` |
 | [data-grid](data-grid.md) | The virtualised preview table. | in-house (UiWork gap) |
 | [messages-panel](messages-panel.md) | The last run's messages. | in-house |
+| [console-panel](console-panel.md) | Everything the app logged, filtered by level. | in-house |
 | [header](header.md) | Menus, toolbar, title, theme. | UiWork `Menu`, `Button`, `Tooltip` |
 | [splitter](splitter.md) | A draggable, keyboard-operable divider. | in-house (UiWork gap) |
 | [notifier](notifier.md) | Turns `state.notice` into a toast. | UiWork `Toast` |

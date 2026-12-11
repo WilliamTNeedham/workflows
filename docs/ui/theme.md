@@ -1,6 +1,6 @@
 # Themes and icons (`ui/theme.py`)
 
-The designer has a **light** theme (Microsoft Fabric / Fluent 2) and a **dark** theme (VS Code Dark Modern). Both use neutral greys and one blue accent. Every colour, the stylesheet and every icon are asset files under `src/runtime/assets/`. This module loads them. Its only painting is `paint_tile`, the rounded icon tile shown on canvas cards, in the palette and in the Properties header.
+The designer has a **light** theme (Microsoft Fabric / Fluent 2) and a **dark** theme (VS Code Dark Modern). Both use neutral greys and one blue accent. Every colour, the stylesheet and every icon are asset files under `src/workflow/assets/`. This module loads them. Its only painting is `paint_tile`, the rounded icon tile shown on canvas cards, in the palette and in the Properties header.
 
 ## Assets
 

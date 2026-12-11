@@ -4,13 +4,13 @@ The light and dark theme in UiWork's JSON format: `tokens` (colours, sizes, shad
 
 **Base.** The file is UiWork's own look: its demo theme (`UiWork/demo/themes.json`, described in UiWork's `docs/demo/themes.md`), copied whole, with the orange accent, the `background` page under the header and the Tools list, and the work areas raised on `panel` with `radius-large` corners and `shadow-canvas`. `dark` extends `light` and replaces the colours and shadows, as in UiWork.
 
-**Runtime's changes to the base.**
+**Workflow's changes to the base.**
 
 - Denser sizes for a desktop tool: `text-size` 0.8125rem (added), `text-small`, `text-smaller` 0.75rem, `text-control` 0.8125rem, `control-size` 2rem, `option-size` 1.75rem, `row-size` 1.5rem, `nav-size` 1.75rem, `icon-size` 1rem, `mark-size` 0.75rem.
 - `page` also sets `font-family: {font}` (Segoe UI Variable first), `font-size: {text-size}` and `line-height: 1.4`.
 - The `menu` trigger is flat, like a desktop menu bar: transparent, no border or shadow, normal weight, `surface-hover` under the pointer.
 
-**Runtime's own tokens**, mostly written as references to UiWork's so they follow the theme:
+**Workflow's own tokens**, mostly written as references to UiWork's so they follow the theme:
 
 | Token | Value |
 |---|---|

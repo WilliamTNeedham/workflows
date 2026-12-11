@@ -4,5 +4,4 @@ __pycache__/
 build/
 examples/output/
 web/node_modules/
-src/runtime/webui/static/
 target/

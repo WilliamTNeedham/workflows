@@ -1,4 +1,4 @@
-# Designer UI (`src/runtime/ui`)
+# Designer UI (`src/workflow/ui`)
 
 A PySide6 (Qt 6) desktop app, styled after Microsoft Fabric (light theme) and VS Code (dark theme). The engine is used only through `executor`, `Workflow` and the tool registry.
 

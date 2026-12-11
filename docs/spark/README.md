@@ -1,6 +1,6 @@
 # Spark export
 
-`src/runtime/spark` turns a workflow into a **Microsoft Fabric notebook** (`.ipynb`, `synapse_pyspark` kernel) that does the same work in PySpark. The designer's **Export to Fabric** button (top right of the header, and the File menu) calls it through the bridge slot `export_fabric` ([webui/bridge.md](../webui/bridge.md)).
+`src/workflow/spark` turns a workflow into a **Microsoft Fabric notebook** (`.ipynb`, `synapse_pyspark` kernel) that does the same work in PySpark. The designer's **Export to Fabric** button (top right of the header, and the File menu) calls it through the bridge slot `export_fabric` ([webui/bridge.md](../webui/bridge.md)).
 
 Every tool and every formula function has a translation. Nothing is stubbed and nothing is refused. An export fails only for the reasons a run would fail: a required setting left empty, an input not connected, a cycle, a bad formula, or a setting the engine itself rejects.
 
@@ -12,11 +12,12 @@ Every tool and every formula function has a translation. Nothing is stubbed and 
 | `expr.py` | PySpark Column expressions as documents with operator precedence: `col`, `f`, `binary`, `when`, `invert`, … | [expr.md](expr.md) |
 | `types.py` | Polars types → Spark SQL types and DDL schemas. | [types.md](types.md) |
 | `patterns.py` | Converts chrono date formats (`%Y-%m-%d`) to Java patterns (`yyyy-MM-dd`). | [patterns.md](patterns.md) |
-| `formula.py` | Translates a Runtime formula into one PySpark Column expression, typed against the input schema. | [formula.md](formula.md) |
+| `formula.py` | Translates a Workflow formula into one PySpark Column expression, typed against the input schema. | [formula.md](formula.md) |
 | `notebook.py` | Plans the workflow, runs each tool's emitter and assembles the notebook. | [notebook.md](notebook.md) |
 | `emitters/` | One emitter per tool, each writing specialised PySpark for that node. | [emitters.md](emitters.md) |
-| `src/runtime/assets/spark/notebook.json` | The notebook template: shell, cell shells and the imports cell. | [notebook.md](notebook.md) |
-| `src/runtime/assets/spark/single_file.py` | The single-file writers (`write_single_file`, `write_file_per_value`, `place_part`), added to a notebook only when a step uses them. | [notebook.md](notebook.md) |
+| `src/workflow/assets/spark/notebook.json` | The notebook template: shell, cell shells and the imports cell. | [notebook.md](notebook.md) |
+| `src/workflow/assets/spark/logger.py` | `WorkflowLog`, the run logger every notebook carries: logs runs, steps, row counts and every failure to a Fabric SQL database. | [logging.md](logging.md) |
+| `src/workflow/assets/spark/single_file.py` | The single-file writers (`write_single_file`, `write_file_per_value`, `place_part`), added to a notebook only when a step uses them. | [notebook.md](notebook.md) |
 
 ## How an export works
 
@@ -39,6 +40,7 @@ Workflow ──► plan(workflow)                 (the engine's own planner: ord
 - **Frames used more than once are cached.** A step whose output feeds more than one later step ends with `.cache()` (sources are not cached).
 - **File paths become parameters.** Every path goes into the notebook's tagged `parameters` cell as an UPPER_CASE variable. A path inside the workflow's folder becomes `Files/<same relative path>` in the default Lakehouse. A path outside it becomes `Files/<file name>`. Web addresses are kept as they are. Pipelines can override the parameters.
 - **Secrets become parameters too.** Web API tokens, passwords, keys and client secrets are written into the parameters cell rather than inline, so they can be swapped for a Key Vault lookup or a pipeline parameter.
+- **Every notebook logs.** A `## Logging` cell after the imports creates `log = WorkflowLog(...)`, each step cell starts with `log.step(...)`, and a last `## Finish` cell calls `log.finish()`. Runs, steps, timings, row counts and every failure go to the SQL database named by the `LOG_SQL_*` parameters ([logging.md](logging.md)).
 - **Errors are data.** An emitter raises `EngineError`. `export` catches it per node as a `Message` with the node id, and returns `Exported(None, messages)` when any node failed.
 
 ## What differs from Polars

@@ -10,6 +10,8 @@ import { ActionsMenu, ColumnMenu, ExpandMenu, ListMenu, TypeMenu, type MenuActio
 import { useRows } from "../data/use-rows";
 import { useAppState, useController } from "../store-react";
 import { DataGrid, type HeaderActions } from "./data-grid";
+import type { BottomTab } from "../store";
+import { ConsolePanel } from "./console-panel";
 import { MessagesPanel } from "./messages-panel";
 import "../data/data.css";
 
@@ -116,6 +118,8 @@ export function DataPanel() {
   let body;
   if (tab === "messages") {
     body = <MessagesPanel />;
+  } else if (tab === "console") {
+    body = <ConsolePanel />;
   } else if (data.node === null) {
     body = <Notice>{NO_SELECTION}</Notice>;
   } else if (data.status === "loading") {
@@ -129,18 +133,21 @@ export function DataPanel() {
   }
 
   const worst = messages.some((message) => message.level === "error") ? "error" : messages.some((message) => message.level === "warning") ? "warning" : "";
-  const tabs: Array<{ id: "data" | "messages"; label: string }> = [
+  const tabs: Array<{ id: BottomTab; label: string }> = [
     { id: "data", label: "Data" },
     { id: "messages", label: "Messages" },
+    { id: "console", label: "Console" },
   ];
   const Menu = open === null ? null : open.kind === "column" ? ColumnMenu : open.kind === "actions" ? ActionsMenu : open.kind === "types" ? TypeMenu : open.kind === "expand" ? ExpandMenu : ListMenu;
   const move = useCallback(
     (event: KeyboardEvent<HTMLElement>) => {
       if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
-        controller.setBottomTab(tab === "data" ? "messages" : "data");
+        const order = tabs.map((entry) => entry.id);
+        const step = event.key === "ArrowRight" ? 1 : order.length - 1;
+        controller.setBottomTab(order[(order.indexOf(tab) + step) % order.length] ?? "data");
       }
     },
-    [controller, tab],
+    [controller, tab, tabs],
   );
 
   return (
@@ -156,7 +163,7 @@ export function DataPanel() {
           </ButtonGroup>
         </div>
       ) : null}
-      <div className="data-body" role="tabpanel" id="data-tabpanel" aria-label={tab === "data" ? "Data" : "Messages"}>
+      <div className="data-body" role="tabpanel" id="data-tabpanel" aria-label={tabs.find((entry) => entry.id === tab)?.label ?? "Data"}>
         {body}
       </div>
       <footer className="data-status">

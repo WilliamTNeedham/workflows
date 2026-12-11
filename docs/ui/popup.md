@@ -1,6 +1,6 @@
 # Popup placement (`ui/popup.py`)
 
-Qt keeps its own menus on screen, but not frames shown with the `Popup` window flag. Runtime's column menu and value popup are such frames. `place_popup` puts them where they fit, so a menu opened from the Data panel at the bottom of the screen never runs under the taskbar.
+Qt keeps its own menus on screen, but not frames shown with the `Popup` window flag. Workflow's column menu and value popup are such frames. `place_popup` puts them where they fit, so a menu opened from the Data panel at the bottom of the screen never runs under the taskbar.
 
 ## `place_popup(widget, point, above=0)`
 

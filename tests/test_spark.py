@@ -4,25 +4,26 @@ import builtins
 import unittest
 from pathlib import Path
 
-from runtime.engine.executor import plan
-from runtime.engine.messages import EngineError, Level
-from runtime.engine.settings import Kind
-from runtime.engine.tool import Context
-from runtime.engine.workflow import Connection, Workflow
-from runtime.formula.functions import FUNCTIONS
+from workflow.engine.executor import plan
+from workflow.engine.messages import EngineError, Level
+from workflow.engine.settings import Kind
+from workflow.engine.tool import Context
+from workflow.engine.workflow import Connection, Workflow
+from workflow.formula.functions import FUNCTIONS
 import polars as pl
 
-from runtime.spark.code import Code, call, chain, identifier, method
-from runtime.spark.emitters import EMITTERS
-from runtime.spark.expr import col
-from runtime.spark.formula import TRANSLATIONS, translate
-from runtime.spark.notebook import HELPERS, export, lakehouse_path
-from runtime.spark.patterns import java
-from runtime.tools import REGISTRY
+from workflow.spark.code import Code, call, chain, identifier, method
+from workflow.spark.emitters import EMITTERS
+from workflow.spark.expr import col
+from workflow.spark.formula import TRANSLATIONS, translate
+from workflow.spark.notebook import HELPERS, LOGGER, export, lakehouse_path
+from workflow.spark.patterns import java
+from workflow.tools import REGISTRY
 
 EXAMPLES = Path(__file__).resolve().parent.parent / "examples"
 SCHEMA = pl.Schema({"a": pl.Int64, "b": pl.Int64, "d": pl.Date, "t": pl.String, "x y": pl.Int64})
 IO_FUNCTIONS: tuple[str, ...] = ("read_", "write_", "fetch_", "interpolate_")
+LOGGER_FUNCTIONS: frozenset[str] = frozenset(node.name for node in ast.walk(ast.parse(LOGGER)) if isinstance(node, ast.FunctionDef))
 CONFIGS: dict[str, dict[str, object]] = {
     "api_input": {"url": "https://jsonplaceholder.typicode.com/users"},
     "input": {"path": "data/orders.csv"},
@@ -63,7 +64,7 @@ def source_of(notebook: dict) -> str:
 
 def undefined(source: str) -> set[str]:
     tree = ast.parse(source)
-    defined = set(dir(builtins)) | {"spark", "display"}
+    defined = set(dir(builtins)) | {"spark", "display", "get_ipython"}
     for node in ast.walk(tree):
         if isinstance(node, (ast.FunctionDef, ast.ClassDef)):
             defined.add(node.name)
@@ -104,7 +105,7 @@ class CoverageTests(unittest.TestCase):
                 result = export(Workflow.load(flow), REGISTRY, Context(flow.parent.resolve()), EMITTERS)
                 tree = ast.parse(source_of(result.notebook))
                 made = [node.name for node in ast.walk(tree) if isinstance(node, ast.FunctionDef)]
-                self.assertEqual([name for name in made if not name.startswith(IO_FUNCTIONS) and name not in HELPERS], [])
+                self.assertEqual([name for name in made if not name.startswith(IO_FUNCTIONS) and name not in HELPERS and name not in LOGGER_FUNCTIONS], [])
 
     def test_helpers_parse(self) -> None:
         for name, text in HELPERS.items():
@@ -152,6 +153,18 @@ class ExportTests(unittest.TestCase):
         self.assertIsNone(result.notebook)
         self.assertEqual([(m.code, m.node) for m in result.messages], [("missing_setting", node.id)])
 
+    def test_every_step_is_logged(self) -> None:
+        workflow = Workflow.load(EXAMPLES / "sales_by_region.flow")
+        notebook = self.check(workflow, EXAMPLES)
+        sources = ["".join(cell["source"]) for cell in notebook["cells"] if cell["cell_type"] == "code"]
+        self.assertIn('LOG_SQL_SERVER = ""', sources[0])
+        self.assertIn('LOG_SQL_SCHEMA = "dbo"', sources[0])
+        self.assertTrue(sources[-2 - len(workflow.nodes)].endswith('log = WorkflowLog("sales_by_region", LOG_SQL_SERVER, LOG_SQL_DATABASE, LOG_SQL_SCHEMA)'))
+        steps = [source for source in sources if source.startswith("log.step(")]
+        self.assertEqual(len(steps), len(workflow.nodes))
+        self.assertTrue(steps[0].startswith('log.step("Orders", "Read File", "n1")\n'))
+        self.assertEqual(sources[-1], "log.finish()")
+
     def test_spark_writes_make_single_files(self) -> None:
         notebook = self.check(single("output", {"path": "out/result.csv"}), EXAMPLES)
         source = source_of(notebook)
@@ -170,7 +183,7 @@ class ExportTests(unittest.TestCase):
 
     def test_secrets_become_parameters(self) -> None:
         notebook = self.check(single("api_input", {**CONFIGS["api_input"], "auth": "bearer", "token": "s3cret"}), EXAMPLES)
-        steps = "".join(notebook["cells"][-1]["source"])
+        steps = "".join(notebook["cells"][-3]["source"])
         self.assertNotIn("s3cret", steps)
         self.assertIn("WEB_API_TOKEN", steps)
 

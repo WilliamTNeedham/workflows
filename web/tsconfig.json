@@ -14,7 +14,7 @@
     "noUncheckedIndexedAccess": true,
     "paths": {
       "@uiwork/*": ["../../UiWork/src/*"],
-      "@assets/*": ["../src/runtime/assets/*"],
+      "@assets/*": ["../src/workflow/assets/*"],
       "react": ["../../UiWork/node_modules/@types/react"],
       "react/jsx-runtime": ["../../UiWork/node_modules/@types/react/jsx-runtime"],
       "react/jsx-dev-runtime": ["../../UiWork/node_modules/@types/react/jsx-dev-runtime"],

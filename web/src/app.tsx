@@ -20,7 +20,7 @@ function Failed() {
   const failure = useAppState((state) => state.failure);
   return (
     <main className="startup" role="alert">
-      <h1>Runtime could not start</h1>
+      <h1>Workflow could not start</h1>
       <p>{failure?.text}</p>
     </main>
   );

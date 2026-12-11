@@ -1,6 +1,6 @@
 # Preferences (`webui/preferences.py`)
 
-`Preferences(settings)` wraps a `QSettings` (the app uses `QSettings("Runtime", "WebDesigner")`, separate from the Qt designer's).
+`Preferences(settings)` wraps a `QSettings` (the app uses `QSettings("Workflow", "WebDesigner")`, separate from the Qt designer's).
 
 | Key | Meaning |
 |---|---|

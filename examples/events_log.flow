@@ -1,5 +1,5 @@
 {
-  "format": "runtime.workflow",
+  "format": "workflow.workflow",
   "version": 1,
   "name": "events_log",
   "nodes": [

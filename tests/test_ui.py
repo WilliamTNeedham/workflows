@@ -14,12 +14,12 @@ from PySide6.QtCore import QEvent, QObject, QPoint, QPointF, QRect, QSettings, Q
 from PySide6.QtTest import QTest
 from PySide6.QtWidgets import QApplication, QComboBox, QLabel, QLineEdit, QMenu, QPushButton, QTabBar, QWidget
 
-from runtime.engine.workflow import Connection
-from runtime.formula.compiler import compile_expression
-from runtime.formula.lexer import text_literal
-from runtime.tools import REGISTRY
-from runtime.ui.canvas import NodeItem, PortItem
-from runtime.ui.column_menu import (
+from workflow.engine.workflow import Connection
+from workflow.formula.compiler import compile_expression
+from workflow.formula.lexer import text_literal
+from workflow.tools import REGISTRY
+from workflow.ui.canvas import NodeItem, PortItem
+from workflow.ui.column_menu import (
     ColumnMenu,
     DuplicatesRequest,
     ExpandRequest,
@@ -38,11 +38,11 @@ from runtime.ui.column_menu import (
     UnpivotRequest,
     list_condition,
 )
-from runtime.ui.conditions_editor import ConditionsEditor
-from runtime.ui.expand_menu import ExpandMenu
-from runtime.ui.expression_editor import ExpressionEditor
-from runtime.ui.frame_model import JSON_LIMIT, FrameModel, Nested
-from runtime.ui.main_window import (
+from workflow.ui.conditions_editor import ConditionsEditor
+from workflow.ui.expand_menu import ExpandMenu
+from workflow.ui.expression_editor import ExpressionEditor
+from workflow.ui.frame_model import JSON_LIMIT, FrameModel, Nested
+from workflow.ui.main_window import (
     COPY_STEP,
     DATA_DOCK,
     FILL_DOWN_STEP,
@@ -54,11 +54,11 @@ from runtime.ui.main_window import (
     TRANSFORM_STEP,
     MainWindow,
 )
-from runtime.ui.results import DEFAULT_COLUMN_WIDTH, MAX_COLUMN_WIDTH
-from runtime.ui.popup import place_popup, screen_area
-from runtime.ui.table_editor import TableEditor
-from runtime.ui.theme import THEME_NAMES, load_theme
-from runtime.ui.transforms import TRANSFORMS, Ask, expression
+from workflow.ui.results import DEFAULT_COLUMN_WIDTH, MAX_COLUMN_WIDTH
+from workflow.ui.popup import place_popup, screen_area
+from workflow.ui.table_editor import TableEditor
+from workflow.ui.theme import THEME_NAMES, load_theme
+from workflow.ui.transforms import TRANSFORMS, Ask, expression
 
 NESTED_CSV = 'id,raw,items,day\n1,"{""a"":1,""b"":""x""}","[1,2]",2024-03-05\n2,"{""a"":2,""b"":""y""}","[3]",2024-04-10'
 EXAMPLE = Path(__file__).resolve().parent.parent / "examples" / "sales_by_region.flow"
@@ -97,7 +97,7 @@ class WindowSpy(QObject):
 
 class WindowTests(unittest.TestCase):
     def setUp(self) -> None:
-        self.settings_path = Path(tempfile.mkdtemp(dir=SETTINGS_ROOT, prefix="runtime-ui-")) / "settings.ini"
+        self.settings_path = Path(tempfile.mkdtemp(dir=SETTINGS_ROOT, prefix="workflow-ui-")) / "settings.ini"
         self.window = MainWindow(EXAMPLE, QSettings(str(self.settings_path), QSettings.Format.IniFormat))
         self.window.resize(1400, 900)
         self.window.show()
@@ -600,7 +600,7 @@ class WindowTests(unittest.TestCase):
         settle()
         self.click_expand("items")
         menus = [menu for menu in window.results.findChildren(QMenu) if menu.isVisible()]
-        with patch("runtime.ui.expand_menu.ask_argument", return_value="'; '"):
+        with patch("workflow.ui.expand_menu.ask_argument", return_value="'; '"):
             next(action for action in menus[0].actions() if action.text() == "Extract values…").trigger()
         menus[0].close()
         settle()
@@ -700,7 +700,7 @@ class WindowTests(unittest.TestCase):
         self.assertIn("Replace values…", buttons)
         self.assertIn("Split by delimiter", buttons)
         self.assertEqual(self.transform_labels(pl.Float64), ["Round…", "Round up", "Round down", "Absolute value", "Square root"])
-        with patch("runtime.ui.column_menu.ask_argument", return_value="2"):
+        with patch("workflow.ui.column_menu.ask_argument", return_value="2"):
             buttons["Transform"].menu().actions()[0].trigger()
         buttons["Transform"].menu().actions()[1].trigger()
         self.assertEqual(seen, [FormulaRequest("price", "Round([price], 2)"), FormulaRequest("price", "Ceil([price])")])
@@ -815,7 +815,7 @@ class WindowTests(unittest.TestCase):
         self.click_expand("items")
         self.click_expand("items")
         menus = [menu for menu in window.results.findChildren(QMenu) if menu.isVisible()]
-        with patch("runtime.ui.transforms.QInputDialog.getText", return_value=("it's", True)):
+        with patch("workflow.ui.transforms.QInputDialog.getText", return_value=("it's", True)):
             next(action for action in menus[0].actions() if action.text() == "Extract values…").trigger()
         menus[0].close()
         settle()
@@ -836,7 +836,7 @@ class WindowTests(unittest.TestCase):
             self.assertGreater(menu.height(), SHORT_SCREEN)
             for height in (SHORT_SCREEN, 420):
                 area = QRect(0, 0, 1200, height)
-                with patch("runtime.ui.popup.screen_area", return_value=area):
+                with patch("workflow.ui.popup.screen_area", return_value=area):
                     place_popup(menu, QPoint(300, height - 40), 30)
                     self.assertTrue(area.contains(menu.geometry()), (height, menu.geometry()))
                     place_popup(menu, QPoint(300, 40), 30)

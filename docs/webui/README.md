@@ -1,6 +1,6 @@
-# The web designer host (`src/runtime/webui`)
+# The web designer host (`src/workflow/webui`)
 
-The Python half of the web designer. It opens a PySide6 window that contains one `QWebEngineView`, loads the React app from `web/` into it, and answers the app's requests over a `QWebChannel`. It sits beside the Qt designer (`src/runtime/ui`) and shares nothing with it: both sit on the same engine, formula and tools packages, which are unchanged.
+The Python half of the web designer. It opens a PySide6 window that contains one `QWebEngineView`, loads the React app from `web/` into it, and answers the app's requests over a `QWebChannel`. It sits beside the Qt designer (`src/workflow/ui`) and shares nothing with it: both sit on the same engine, formula and tools packages, which are unchanged.
 
 The frontend is documented in [../web/](../web/README.md). **The contract between the two is [bridge.md](bridge.md)**; read it first.
 
@@ -19,9 +19,10 @@ The frontend is documented in [../web/](../web/README.md). **The contract betwee
 | `registry_json.py` | The tool catalogue, data types, formula functions and icons as JSON. | [registry_json.md](registry_json.md) |
 | `frames.py` | Polars frames and schemas as JSON pages, type kinds. | [frames.md](frames.md) |
 | `jobs.py` | Background jobs for previews, schemas, distinct values and runs. | [jobs.md](jobs.md) |
+| `console.py` | The log relay to the page, Qt's own messages and the page's console and crashes in the log. | [console.md](console.md) |
 | `dialogs.py` | Native dialogs behind an interface, so tests can script them. | [dialogs.md](dialogs.md) |
 | `preferences.py` | Theme, layout and last folder in `QSettings`. | [preferences.md](preferences.md) |
-| `scheme.py` | The `runtime-app://` scheme that serves the built files. | [scheme.md](scheme.md) |
+| `scheme.py` | The `workflow-app://` scheme that serves the built files. | [scheme.md](scheme.md) |
 | `window.py` | The main window: web view, channel, title, close protocol. | [window.md](window.md) |
 | `app.py` | `launch()`: dev server, scheme, application, window. | [app.md](app.md) |
 | `devserver.py` | Starts and stops the Vite dev server as a child process. | [devserver.md](devserver.md) |
@@ -31,12 +32,12 @@ The frontend is documented in [../web/](../web/README.md). **The contract betwee
 
 | Command | Result |
 |---|---|
-| `runtime` or `python -m runtime` | Opens the web designer. Starts the Vite dev server for you (see [app.md](app.md)). |
-| `runtime web [file.flow]` | The same, opening a workflow. |
-| `runtime web --static` | Never starts a dev server; uses the built files. |
-| `runtime design [file.flow]` | The Qt designer, unchanged. |
+| `workflow` or `python -m workflow` | Opens the web designer from the built UI in `static/`. No Node.js needed (see [app.md](app.md)). |
+| `workflow web [file.flow]` | The same, opening a workflow. |
+| `workflow web --dev` | Starts the Vite dev server instead, for frontend work (needs Node.js). |
+| `workflow design [file.flow]` | The Qt designer, unchanged. |
 
-For the frontend developer: `npm run dev` in `web/` and `RUNTIME_WEB_DEV=http://localhost:5173 runtime web`, or just `runtime`.
+For the frontend developer: `npm run dev` in `web/` and `WORKFLOW_WEB_DEV=http://localhost:5173 workflow web`, or just `workflow web --dev`. Run `npm run build` and commit `src/workflow/webui/static` before shipping.
 
 ## Tests
 

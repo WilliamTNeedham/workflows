@@ -1,12 +1,13 @@
 /// docs/web/store.md
 import type { Size, View } from "./geometry";
 import { startHistory, type History } from "./history";
-import type { ConnectionRecord, Frame, Hello, Problem, Registry, RunResult, Workflow } from "./protocol";
+import type { ConnectionRecord, Frame, Hello, LogRecord, Problem, Registry, RunResult, Workflow } from "./protocol";
 import { emptyWorkflow, type ToolIndex } from "./workflow";
 
 export type ThemeName = "light" | "dark";
 export type Phase = "connecting" | "ready" | "failed";
-export type BottomTab = "data" | "messages";
+export type BottomTab = "data" | "messages" | "console";
+export type ConsoleFilter = "all" | "info" | "warning" | "error";
 export type NoticeTone = "info" | "success" | "danger";
 
 export type Panel = "side" | "properties" | "bottom";
@@ -68,7 +69,11 @@ export interface AppState {
   messages: Problem[];
   bottomTab: BottomTab;
   notice: Notice | null;
+  console: LogRecord[];
+  consoleFilter: ConsoleFilter;
 }
+
+export const CONSOLE_LIMIT = 2000;
 
 export const DEFAULT_LAYOUT: Layout = {
   side: 248,
@@ -127,6 +132,8 @@ export function initialState(): AppState {
     messages: [],
     bottomTab: "data",
     notice: null,
+    console: [],
+    consoleFilter: "info",
   };
 }
 

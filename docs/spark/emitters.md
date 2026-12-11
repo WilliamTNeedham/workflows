@@ -2,7 +2,7 @@
 
 One emitter per tool. An emitter is `Emit = Callable[[Step], None]` ([notebook.md](notebook.md)). It writes the node's PySpark into `step.code`, asks for the imports it uses with `step.need`, and raises `EngineError` for a setting it cannot do without. It writes code for exactly this node's settings and schemas: there is no shared helper library, and a setting left at its default adds nothing.
 
-`emitters/__init__.py` exports `EMITTERS`, every tool key mapped to its emitter, made from the modules' `IO_EMITTERS`, `ROW_EMITTERS`, `COLUMN_EMITTERS`, `CLEAN_EMITTERS`, `COMBINE_EMITTERS`, `GROUP_EMITTERS` and `JSON_EMITTERS`. It has exactly the keys of `runtime.tools.REGISTRY`, so a new tool needs an emitter here.
+`emitters/__init__.py` exports `EMITTERS`, every tool key mapped to its emitter, made from the modules' `IO_EMITTERS`, `ROW_EMITTERS`, `COLUMN_EMITTERS`, `CLEAN_EMITTERS`, `COMBINE_EMITTERS`, `GROUP_EMITTERS` and `JSON_EMITTERS`. It has exactly the keys of `workflow.tools.REGISTRY`, so a new tool needs an emitter here.
 
 Code is built with [code.md](code.md) and [expr.md](expr.md), and formulas with [formula.md](formula.md).
 

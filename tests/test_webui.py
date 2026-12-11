@@ -13,14 +13,16 @@ import polars as pl
 from PySide6.QtCore import QSettings, QThreadPool
 from PySide6.QtWidgets import QApplication
 
-from runtime.engine.messages import Level, Message
-from runtime.tools import REGISTRY
-from runtime.webui import scheme
-from runtime.webui.bridge import Bridge
-from runtime.webui.dialogs import Choice, Dialogs
-from runtime.webui.frames import frame_json, type_kind
-from runtime.webui.protocol import PROTOCOL, decode, problem
-from runtime.webui.registry_json import registry_json
+from workflow.engine.messages import Level, Message
+from workflow.logging.logger import Logger
+from workflow.tools import REGISTRY
+from workflow.webui import scheme
+from workflow.webui.bridge import Bridge
+from workflow.webui.console import LogRelay
+from workflow.webui.dialogs import Choice, Dialogs
+from workflow.webui.frames import frame_json, type_kind
+from workflow.webui.protocol import PROTOCOL, decode, problem
+from workflow.webui.registry_json import registry_json
 
 APP = QApplication.instance() or QApplication([])
 EXAMPLES = Path(__file__).resolve().parent.parent / "examples"
@@ -168,7 +170,7 @@ class RegistryTests(BridgeCase):
 class DocumentTests(BridgeCase):
     def test_new_workflow(self) -> None:
         reply = self.call(self.bridge.new_workflow)
-        self.assertEqual(reply["workflow"]["format"], "runtime.workflow")
+        self.assertEqual(reply["workflow"]["format"], "workflow.workflow")
         self.assertEqual(reply["workflow"]["nodes"], [])
 
     def test_open_by_path(self) -> None:
@@ -336,7 +338,7 @@ class FragmentTests(BridgeCase):
         workflow = self.load_sales()["workflow"]
         ids = [node["id"] for node in workflow["nodes"][:3]]
         fragment = self.call(self.bridge.fragment_extract, {"workflow": workflow, "ids": ids})["fragment"]
-        self.assertEqual(fragment["format"], "runtime.fragment")
+        self.assertEqual(fragment["format"], "workflow.fragment")
         self.assertEqual(len(fragment["nodes"]), 3)
         inserted = self.call(self.bridge.fragment_insert, {"workflow": workflow, "fragment": fragment, "dx": 10, "dy": 20})
         self.assertEqual(len(inserted["ids"]), 3)
@@ -459,6 +461,37 @@ class JobTests(BridgeCase):
         self.assertEqual(tickets, sorted(tickets))
         settle(self.bridge)
         self.assertEqual(sorted(event["ticket"] for event in self.events), tickets)
+
+
+class ConsoleTests(BridgeCase):
+    def setUp(self) -> None:
+        super().setUp()
+        self.relay = LogRelay()
+        self.streamed: list[dict] = []
+        self.bridge = Bridge(self.settings, self.dialogs, log=Logger((self.relay.send,)), relay=self.relay)
+        self.bridge.log_record.connect(lambda text: self.streamed.append(json.loads(text)))
+        self.bridge.job_finished.connect(lambda text: self.events.append(json.loads(text)))
+
+    def test_runs_and_crashes_reach_the_console(self) -> None:
+        reply = self.load_sales()
+        self.job(self.bridge.start_run, {"workflow": reply["workflow"], "path": reply["path"]})
+        settle(self.bridge)
+
+        def crash(request: object) -> dict:
+            raise ZeroDivisionError("oops")
+
+        self.assertFalse(json.loads(self.bridge.handle("", crash))["ok"])
+        history = self.call(self.bridge.log_history)["records"]
+        events = [record["event"] for record in history]
+        for event in ("opened", "run_started", "step_finished", "run_finished", "request_crashed"):
+            self.assertIn(event, events)
+        crashed = history[events.index("request_crashed")]
+        self.assertEqual(crashed["failure"]["kind"], "ZeroDivisionError")
+        self.assertTrue(crashed["failure"]["trace"])
+        self.assertEqual([record["event"] for record in self.streamed], events)
+        finished = history[events.index("run_finished")]
+        self.assertEqual(finished["workflow"], "sales_by_region")
+        self.assertTrue(all(record["run"] == finished["run"] for record in history if record["event"] == "step_finished"))
 
 
 class FrameTests(unittest.TestCase):
@@ -584,10 +617,10 @@ class SchemeTests(unittest.TestCase):
             (root / "index.html").write_text("x", encoding="utf-8")
             (root / "assets" / "a.js").write_text("x", encoding="utf-8")
             (Path(folder) / "secret.txt").write_text("x", encoding="utf-8")
-            self.assertEqual(scheme.locate(QUrl("runtime-app://app/"), root), (root / "index.html").resolve())
-            self.assertEqual(scheme.locate(QUrl("runtime-app://app/assets/a.js"), root), (root / "assets" / "a.js").resolve())
-            self.assertIsNone(scheme.locate(QUrl("runtime-app://app/../secret.txt"), root))
-            self.assertIsNone(scheme.locate(QUrl("runtime-app://app/nope.js"), root))
+            self.assertEqual(scheme.locate(QUrl("workflow-app://app/"), root), (root / "index.html").resolve())
+            self.assertEqual(scheme.locate(QUrl("workflow-app://app/assets/a.js"), root), (root / "assets" / "a.js").resolve())
+            self.assertIsNone(scheme.locate(QUrl("workflow-app://app/../secret.txt"), root))
+            self.assertIsNone(scheme.locate(QUrl("workflow-app://app/nope.js"), root))
         self.assertEqual(scheme.content_type(Path("a.js")), "text/javascript")
         self.assertEqual(scheme.content_type(Path("a.weird")), "application/octet-stream")
 

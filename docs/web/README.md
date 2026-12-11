@@ -6,7 +6,7 @@ The React 19 + TypeScript designer that runs inside the Python host's web view (
 
 | Kind | Packages |
 |---|---|
-| Runtime | `react`, `react-dom` |
+| Workflow | `react`, `react-dom` |
 | Development | `vite`, `typescript` |
 | Linked, not installed | **UiWork** (`C:\Users\Willi\Documents\UiWork`), through the `@uiwork` alias: its theme, app shell, buttons, menu, tabs, accordion, text field, tooltip and toast, used only through its documented API. The React type definitions are taken from UiWork's `node_modules` by `tsconfig.json` `paths`. |
 
@@ -19,10 +19,10 @@ cd web
 npm install
 npm run dev          # Vite on http://localhost:5173
 npm run typecheck    # tsc --noEmit
-npm run build        # typecheck, then vite build into src/runtime/webui/static
+npm run build        # typecheck, then vite build into src/workflow/webui/static
 ```
 
-The page must be opened by Runtime (it needs the `QWebChannel`); a plain browser shows a message saying so. From the repository root `runtime` does everything: installs dependencies, starts the dev server, opens the window ([../webui/app.md](../webui/app.md)). To run the server yourself: `npm run dev` and, in another terminal, `RUNTIME_WEB_DEV=http://localhost:5173 runtime web`.
+The page must be opened by Workflow (it needs the `QWebChannel`); a plain browser shows a message saying so. `workflow` opens the committed build; after changing `web/src`, run `npm run build` and commit `src/workflow/webui/static`. `workflow web --dev` installs dependencies, starts the dev server and opens the window ([../webui/app.md](../webui/app.md)). To run the server yourself: `npm run dev` and, in another terminal, `WORKFLOW_WEB_DEV=http://localhost:5173 workflow web`.
 
 ## Architecture
 
@@ -65,7 +65,7 @@ Start-up handshake and registry; opening a workflow (File ▸ Open, or the path 
 
 Wires (drag from a port in either direction with a live preview, snap to ports, replace on exclusive inputs, loops refused with a notice, select and delete, reconnect by dragging an end), selection (click, Ctrl or Shift toggles, box select, select all), card moves on an 8 px grid, pan and wheel and Ctrl+wheel zoom, right-click and `⋯` menus, copy, cut, paste and duplicate through the host's clipboard slots, undo and redo with 400 ms coalescing, keyboard shortcuts, File / Edit / View / Workflow menus and toolbar, a collapsible searchable palette, panel show, hide, reset and remembered sizes. See [components/canvas.md](components/canvas.md), [history.md](history.md), [commands.md](commands.md).
 
-## UiWork gaps (built in Runtime for now)
+## UiWork gaps (built in Workflow for now)
 
 - A pannable, zoomable **canvas** with cards, ports and wires (`components/canvas.tsx`, `node-card.tsx`, `geometry.ts`).
 - A **virtualised data grid** with a sticky header, row gutter, typed headers with menus, resizable columns and paged rows; UiWork's table has neither virtualisation nor custom headers (`components/data-grid.tsx`).
@@ -75,5 +75,5 @@ Wires (drag from a port in either direction with a live preview, snap to ports, 
 - **Compact form controls** (`editors/controls.tsx`, `select.tsx`): a label-less text box, a stepper-less number input, a styled checkbox for tables and checklists, a select and a combo box (editable, with suggestions). UiWork's `TextField`, `Dropdown` and `NumberField` always carry a label and a bigger box.
 - An **anchored popover** with flip and clamp, and a **cascading menu** with submenus and a keyboard model (`editors/popover.tsx`, `menu.tsx`); UiWork's `Menu` opens only from its own button and has no submenus.
 - A **text area with syntax highlighting**, a **value checklist** with search and Select all, and a **container-query table or card editor** (`editors/expression-editor.tsx`, `value-list.tsx`, `table-editor.tsx`).
-- Runtime's own **dialog theme** (`themes.json`): UiWork's `Dialog` is used, but the demo theme's styling is not part of the library.
-- Theme tokens specific to Runtime (`canvas`, `node`, `port`, `wire`, `cat-*`, grid colours) live in `themes.json` next to UiWork's.
+- Workflow's own **dialog theme** (`themes.json`): UiWork's `Dialog` is used, but the demo theme's styling is not part of the library.
+- Theme tokens specific to Workflow (`canvas`, `node`, `port`, `wire`, `cat-*`, grid colours) live in `themes.json` next to UiWork's.

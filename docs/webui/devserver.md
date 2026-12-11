@@ -1,6 +1,6 @@
 # The dev server (`webui/devserver.py`)
 
-Starts and stops the Vite dev server (`npm run dev`) as a child process, so `runtime` can show live-reloading frontend work with no second terminal. Used by [app.md](app.md).
+Starts and stops the Vite dev server (`npm run dev`) as a child process, so `workflow` can show live-reloading frontend work with no second terminal. Used by [app.md](app.md).
 
 | Name | What it does |
 |---|---|

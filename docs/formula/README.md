@@ -1,4 +1,4 @@
-# Formula language (`src/runtime/formula`)
+# Formula language (`src/workflow/formula`)
 
 Filter conditions and Formula expressions use a small language that compiles **directly to a Polars expression**, with no row-by-row Python. Pipeline: [lexer](lexer.md) → [parser](parser.md) → [compiler](compiler.md), using the [function library](functions.md). The entry point is `compiler.compile_expression(source, columns, resolve)`. [rows.md](rows.md) adds row references for Formula Across Rows.
 

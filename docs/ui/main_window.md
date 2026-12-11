@@ -7,7 +7,7 @@
 - Drag a panel by its title to dock it on another side, beside or tabbed with another panel (nesting is on), or drop it outside the window to float it. Double-clicking the title floats or re-docks it. The splitters between panels resize them.
 - Data and Messages share the bottom area as tabs, shown **below** the panel (like VS Code's bottom panel), so nothing but the grid sits above the data. When a run ends with errors, `show_messages()` shows and raises the Messages dock (the Data dock stays one click away).
 - ✕ closes a panel. **View → Panels** lists each panel with a tick, to show or hide it again. **View → Reset layout** puts every panel back where it started.
-- The layout is saved in `settings` (`layout`, Qt's `saveState`) when the window closes and restored at the next start. The layout is saved with `LAYOUT_VERSION` (now 2), so layouts saved by older versions, which had three docks, are ignored. `default_layout` is the layout built at startup, before any saved one is applied, and is what Reset layout restores. `settings` is the `QSettings` the theme choice is kept in. It defaults to the user's settings (`Runtime` / `Designer`), and tests pass an ini file.
+- The layout is saved in `settings` (`layout`, Qt's `saveState`) when the window closes and restored at the next start. The layout is saved with `LAYOUT_VERSION` (now 2), so layouts saved by older versions, which had three docks, are ignored. `default_layout` is the layout built at startup, before any saved one is applied, and is what Reset layout restores. `settings` is the `QSettings` the theme choice is kept in. It defaults to the user's settings (`Workflow` / `Designer`), and tests pass an ini file.
 
 ## State
 
@@ -111,7 +111,7 @@ Opening or creating a workflow resets the history. Saving records the saved snap
 
 ## Clipboard
 
-- **Copy** puts a [fragment](../engine/workflow.md#fragments) of the selected tools on the clipboard, as `application/x-runtime-fragment` data and as plain JSON text. Tools can then be pasted into another workflow, or another Runtime window, or the text can be pasted into a chat or a file.
+- **Copy** puts a [fragment](../engine/workflow.md#fragments) of the selected tools on the clipboard, as `application/x-workflow-fragment` data and as plain JSON text. Tools can then be pasted into another workflow, or another Workflow window, or the text can be pasted into a chat or a file.
 - **Paste** reads that data (or JSON text that is a fragment). It places the tools with their top-left corner at the mouse when the mouse is over the canvas, otherwise in the middle of the view. Anything else on the clipboard gives a "does not hold workflow tools" note in the status bar.
 - **Cut** copies, then deletes.
 
@@ -119,7 +119,7 @@ Opening or creating a workflow resets the history. Saving records the saved snap
 
 - **Run** disables the Run button and sends `RunJob(workflow.copy(), context, scope, cache)` to the global thread pool. When it finishes, the window takes the new cache and updates the badges, messages, data grid and status bar ("Ran 11 tools in 0.03s; 8 reused from the last run."). The Data panel shows full results until the next structural edit.
 - **Run to here** (`run_workflow(node)`) runs only that tool and everything before it. Write File tools further on don't write. Tools after it keep showing previews, which now start from the cached results.
-- **Clear cached results** empties the cache, so the next run recomputes everything. Use it after something changed that Runtime can't see (see [cache.md](../engine/cache.md#what-gets-cached)).
+- **Clear cached results** empties the cache, so the next run recomputes everything. Use it after something changed that Workflow can't see (see [cache.md](../engine/cache.md#what-gets-cached)).
 - Field lists (`input_schemas`), previews and value lists all get the current cache.
 - **Save** writes `.flow` JSON and sets the workflow name to the file name without its extension. Save As adds `.flow` when the name has no extension.
 - New, Open and closing the window ask whether to save unsaved changes.

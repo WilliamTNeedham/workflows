@@ -8,4 +8,5 @@ The TypeScript twin of [../webui/bridge.md](../webui/bridge.md): one interface p
 - Files: `Opened`, `Saved`, `Exported` (`cancelled`, `path`: the reply of `export_fabric`), `SaveChoice`, `Picked`, `Preferences`, `ExpressionCheck`.
 - Conditions: `Family`, `Arity`, `Operator`, `Condition` and `ConditionCatalog` (the registry's `conditions`); `TypeCatalog.kinds` maps a type name to its icon kind.
 - Data: `Frame`, `Column` (with `family`, `type`, `group`, `text_tools`, `keys`), `TypeKind`, `NestedKind`, `Cell` (JSON), `SchemaColumn`.
+- Log: `LogLevel`, `LogFailure` (`kind`, `text`, `trace`), `LogRecord` (one record, as in [../webui/bridge.md](../webui/bridge.md#log)) and `LogHistory` (`records`). `PROTOCOL` is 3.
 - Jobs: `Started`, `PreviewResult`, `SchemasResult`, `DistinctResult`, `ToolStateResult` (`tool`, `values`, `choices`), `RunResult` (with `NodeRun`), `JobResult`, `JobFailure`, `JobOutcome`, and the requests `PreviewRequest` and `RunRequest`. Each job result has a `kind` that tells the union apart.

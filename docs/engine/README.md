@@ -1,4 +1,4 @@
-# Engine (`src/runtime/engine`)
+# Engine (`src/workflow/engine`)
 
 The engine knows how to store, plan and run a workflow. It has no idea which tools exist (the registry is passed in) and no UI code.
 

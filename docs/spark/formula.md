@@ -1,6 +1,6 @@
 # formula.py
 
-Translates a Runtime formula ([formula/](../formula/README.md)) into one PySpark Column expression ([expr.md](expr.md)).
+Translates a Workflow formula ([formula/](../formula/README.md)) into one PySpark Column expression ([expr.md](expr.md)).
 
 ```python
 translate(source, schema, resolve=None, typing=None) -> Expr

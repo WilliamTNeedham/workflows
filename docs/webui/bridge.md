@@ -1,6 +1,6 @@
 # The bridge contract (`webui/bridge.py`)
 
-This page is the contract between the Python host and the web designer. Everything the web UI can ask of Python is here, with the exact JSON that goes each way. The Python side is `Bridge` in `src/runtime/webui/bridge.py`; the TypeScript side is [`web/src/bridge.ts`](../web/bridge.md) with the types in [`web/src/protocol.ts`](../web/protocol.md). When the contract changes, change this page, both of those files and `tests/test_webui.py` together, and raise `PROTOCOL`.
+This page is the contract between the Python host and the web designer. Everything the web UI can ask of Python is here, with the exact JSON that goes each way. The Python side is `Bridge` in `src/workflow/webui/bridge.py`; the TypeScript side is [`web/src/bridge.ts`](../web/bridge.md) with the types in [`web/src/protocol.ts`](../web/protocol.md). When the contract changes, change this page, both of those files and `tests/test_webui.py` together, and raise `PROTOCOL`.
 
 ## Who owns what
 
@@ -15,15 +15,15 @@ This page is the contract between the Python host and the web designer. Everythi
 | Running jobs and their tickets | **Python** | Jobs get their own freshly parsed copy of the workflow, so nothing is shared between threads and there are no locks. |
 | What the tools are (registry, formula functions, data types) | **Python** (engine) | Fixed for the life of the process; fetched once. |
 
-The engine (`src/runtime/engine`, `formula`, `tools`) is the source of truth. The frontend does not re-implement engine rules: it asks (`validate_expression`, `fragment_extract`, `fragment_insert`, `start_input_schemas`) or reads the registry.
+The engine (`src/workflow/engine`, `formula`, `tools`) is the source of truth. The frontend does not re-implement engine rules: it asks (`validate_expression`, `fragment_extract`, `fragment_insert`, `start_input_schemas`) or reads the registry.
 
 ## Transport
 
-- Qt's `QWebChannel`. One object, `runtime`, registered in `window.py`. Qt's own `qwebchannel.js` is read from Qt's resources and injected into every page in the main world at document creation; the page connects with `new QWebChannel(qt.webChannelTransport, …)` (see [`web/src/bridge.ts`](../web/bridge.md)).
+- Qt's `QWebChannel`. One object, `workflow`, registered in `window.py`. Qt's own `qwebchannel.js` is read from Qt's resources and injected into every page in the main world at document creation; the page connects with `new QWebChannel(qt.webChannelTransport, …)` (see [`web/src/bridge.ts`](../web/bridge.md)).
 - **Every slot takes at most one argument, a JSON object written as text, and returns one JSON object written as text.** Text in and out keeps types exact (no `QVariant` conversion) and gives one decoding path on each side. Slots with no argument are called with nothing.
 - Slots are `snake_case`. On the TypeScript side they are wrapped as camelCase promise-returning methods.
 - Every slot runs on the Qt main thread and must return quickly. Anything that touches data runs as a **job** (below).
-- Python-to-web events are Qt signals on the same object: `job_finished(text)` and `close_requested()`.
+- Python-to-web events are Qt signals on the same object: `job_finished(text)`, `close_requested()` and `log_record(text)`.
 
 ## Replies and errors
 
@@ -79,11 +79,11 @@ A **problem is data, not an exception**: a tool failing during a preview or run 
 ### `hello()`
 
 ```json
-{"ok": true, "protocol": 2, "app": "Runtime", "version": "0.1.0",
+{"ok": true, "protocol": 2, "app": "Workflow", "version": "0.1.0",
  "startup_path": "C:/…/sales_by_region.flow", "dev": false, "platform": "win32"}
 ```
 
-Call first. If `protocol` is not the page's own, stop and tell the user to rebuild. `startup_path` is the workflow given on the command line (`runtime web file.flow`) or `null`; open it with `open_workflow`.
+Call first. If `protocol` is not the page's own, stop and tell the user to rebuild. `startup_path` is the workflow given on the command line (`workflow web file.flow`) or `null`; open it with `open_workflow`.
 
 ### `registry()`
 
@@ -136,7 +136,7 @@ The whole tool catalogue; fetch once. All of it is derived from the engine, noth
 
 **Types**: `common` and `more` are the data type names (`COMMON_TYPES`, `MORE_TYPES`) in menu order, `choices` is the type picker list with `""` ("Keep as is") first, `labels` maps each to its friendly name, and `kinds` maps each to its type-icon kind (the key into `type_icons`).
 
-**Conditions** (`runtime.tools.conditions`) is everything the Conditions editor and the column filters need, so the frontend never restates the operator table:
+**Conditions** (`workflow.tools.conditions`) is everything the Conditions editor and the column filters need, so the frontend never restates the operator table:
 
 | Field | Meaning |
 |---|---|
@@ -153,11 +153,11 @@ A condition row is `{"join": "And", "field": "status", "operator": "one_of", "va
 {"ok": true, "theme": "light", "layout": null}
 ```
 
-`theme` is `light` or `dark`. `layout` is an opaque JSON value owned by the frontend (panel sizes); `null` until it has saved one. `save_preferences` takes `{"theme"?: "light"|"dark", "layout"?: any}` and changes only the keys it carries (`"layout": null` clears it). Stored in `QSettings("Runtime", "WebDesigner")`, separate from the Qt designer's settings.
+`theme` is `light` or `dark`. `layout` is an opaque JSON value owned by the frontend (panel sizes); `null` until it has saved one. `save_preferences` takes `{"theme"?: "light"|"dark", "layout"?: any}` and changes only the keys it carries (`"layout": null` clears it). Stored in `QSettings("Workflow", "WebDesigner")`, separate from the Qt designer's settings.
 
 ### `set_document_state({name, path, dirty})` and `close_window()`
 
-The frontend reports the document whenever one of the three changes. The host shows `● name — Runtime` as the window title and remembers `dirty`.
+The frontend reports the document whenever one of the three changes. The host shows `● name — Workflow` as the window title and remembers `dirty`.
 
 When the user closes the window while `dirty` is true, the host **ignores** the close and emits `close_requested`. The frontend runs its save prompt (`ask_save_changes`, saving if asked) and, if the user did not cancel, calls `close_window()`, which closes for real. With a clean document the window just closes.
 
@@ -241,7 +241,7 @@ Copy and paste logic from `engine/workflow.py`, so ids and wiring rules stay the
 
 ### `clipboard_write({fragment})` and `clipboard_read()`
 
-The **system clipboard**. `write` puts the fragment on it as JSON text plus the custom type `application/x-runtime-fragment`. `read` returns `{"fragment": {...}}` when the clipboard holds a fragment (in the custom type or as plain text), otherwise a `bad_fragment` warning. Copy is `fragment_extract` then `clipboard_write`; paste is `clipboard_read`, then `fragment_insert`.
+The **system clipboard**. `write` puts the fragment on it as JSON text plus the custom type `application/x-workflow-fragment`. `read` returns `{"fragment": {...}}` when the clipboard holds a fragment (in the custom type or as plain text), otherwise a `bad_fragment` warning. Copy is `fragment_extract` then `clipboard_write`; paste is `clipboard_read`, then `fragment_insert`.
 
 ## Jobs: anything that reads data
 
@@ -326,6 +326,14 @@ Not a job: a sync slot that pages the stored result of the **last run**.
 
 Drops the cache and the stored result: `{"ok": true, "cache_entries": 0}`. The next run recomputes everything. The frontend calls it when it loads another document.
 
+## Log
+
+Every [log record](../logging/records.md) the app writes is also sent to the page as the `log_record(text)` signal: one record's `data()` as JSON (`level`, `event`, `text`, `run`, `workflow`, `node`, `step`, `tool`, `rows`, `seconds`, `detail`, `failure` with `kind`, `text` and `trace`, and `at`). The page's Console tab shows them.
+
+### `log_history()`
+
+`{"ok": true, "records": [record, …]}`: the last 2000 records, oldest first, so a page that loads (or reloads) late still shows what happened before it connected. See [console.md](console.md).
+
 ## Frames
 
 A **Frame** is a page of rows, built by `frames.py`:
@@ -405,18 +413,21 @@ A **Frame** is a page of rows, built by `frames.py`:
 | `start_run` | `workflow, path, scope?` | `ticket` |
 | `result_rows` | `node, port, offset?, limit?` | `node, port, frame` |
 | `clear_cache` | | `cache_entries` |
+| `log_history` | | `records` |
 
 | Signal | Payload |
 |---|---|
 | `job_finished(text)` | One job result (see [Jobs](#jobs-anything-that-reads-data)). |
 | `close_requested()` | The user closed a window with unsaved changes. |
+| `log_record(text)` | One log record (see [Log](#log)). |
 
 ## `Bridge` in Python
 
-`Bridge(settings, dialogs, startup=None, pool=None, on_document=…, on_close=…, dev=False)` is a `QObject`.
+`Bridge(settings, dialogs, startup=None, pool=None, on_document=…, on_close=…, dev=False, log=SILENT, relay=None)` is a `QObject`.
 
 - `settings` is a `QSettings`; [preferences.md](preferences.md) wraps it. `dialogs` is a [`Dialogs`](dialogs.md) (native in the app, scripted in tests). `pool` is the `QThreadPool` jobs run on (the global one by default). `on_document(name, dirty)` and `on_close()` are how the window hears about `set_document_state` and `close_window`.
-- Each slot is a thin method: `handle(text, action)` decodes the request ([protocol.md](protocol.md)), runs `action`, turns an `EngineError` or any exception into a failure reply, and encodes the result. Nothing leaks as an exception.
+- Each slot is a thin method: `handle(text, action)` decodes the request ([protocol.md](protocol.md)), runs `action`, turns an `EngineError` or any exception into a failure reply, and encodes the result. Nothing leaks as an exception. An `EngineError` is logged at debug level; any other exception as `request_crashed` with its trace.
+- `log` is the app's [`Logger`](../logging/logger.md). The bridge logs `opened`, `saved` and `exported`, a warning per export problem, and passes the logger to every job; a run gets it bound to a fresh run id and the workflow's name. `relay` is the [`LogRelay`](console.md): its `record` signal is connected to `log_record`, and `log_history` reads its history.
 - Job plumbing is in [jobs.md](jobs.md). `on_finished` is a Qt slot (`@Slot(object)`), so a finished job is delivered on the main thread through the event queue; without that, the result would be handled, and the signal emitted, on the worker thread, and the web view would never see it.
 - State kept: `document` (what the frontend last reported), `cache`, `result`, `running`, `ticket` and the table of `jobs` in flight.
 

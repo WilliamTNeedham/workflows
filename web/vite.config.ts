@@ -4,8 +4,8 @@ import { themeCheck } from "../../UiWork/src/theme/vite";
 
 const here = import.meta.dirname;
 const uiwork = here + "/../../UiWork/src";
-const assets = here + "/../src/runtime/assets";
-const output = here + "/../src/runtime/webui/static";
+const assets = here + "/../src/workflow/assets";
+const output = here + "/../src/workflow/webui/static";
 
 export default defineConfig({
   plugins: [themeCheck(/themes\.json$/)],

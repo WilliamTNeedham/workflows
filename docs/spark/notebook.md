@@ -13,6 +13,8 @@ export(workflow, registry, context, emitters, cache=EMPTY) -> Exported
 5. Turns on `.cache()` for every step whose output is read by more than one later step, except the sources (Input, Text Input, Web API).
 6. Returns `Exported(notebook(...), [])`.
 
+Before any step, `export` adds the `LOG_PARAMETERS` to the parameters: `LOG_SQL_SERVER` and `LOG_SQL_DATABASE` (empty) and `LOG_SQL_SCHEMA` (`dbo`).
+
 `context.base_dir` is the workflow's folder. It decides how paths become Lakehouse paths.
 
 ## Step
@@ -53,19 +55,21 @@ What an emitter gets.
 
 ## The notebook
 
-`notebook(title, shared, steps)` copies the template from `src/runtime/assets/spark/notebook.json` and fills its cells in this order:
+`notebook(title, shared, steps, logging)` copies the template from `src/workflow/assets/spark/notebook.json` and fills its cells in this order:
 
 1. `# <workflow name>` (markdown).
 2. The parameters cell, tagged `parameters`, with one `NAME = "value"` line per parameter. It is empty when the workflow has no paths or secrets.
 3. The imports cell: the lines the steps asked for with `need` (`import …` lines first, then `from …` lines), then the template's `imports` list: `from pyspark.sql import functions as F` and the session settings (ANSI off, time parser policy `CORRECTED`, session time zone UTC).
 4. When a step asked for helpers: `## Helpers` and one cell with the requested functions, in the asset file's order.
-5. For each node: `## <note> (<tool label>)`, or just the label when there is no note, and its code cell.
+5. `## Logging` and one cell: `LOGGER` (the text of `src/workflow/assets/spark/logger.py` without its first line), then `log = WorkflowLog("<workflow name>", LOG_SQL_SERVER, LOG_SQL_DATABASE, LOG_SQL_SCHEMA)`. `logging` is the list of those three parameter names. See [logging.md](logging.md).
+6. For each node: `## <note> (<tool label>)`, or just the label when there is no note, and its code cell, whose first line is `log.step("<note or label>", "<tool label>", "<node id>")`.
+7. `## Finish` and `log.finish()`.
 
 Cell sources are written as lists of lines, each but the last ending in `\n`, as Jupyter does.
 
 ## Helpers
 
-`HELPERS` maps each function name to its source. They are read from `src/runtime/assets/spark/single_file.py`, which is split at its blank-line gaps after its first `# docs/…` line. The file is an asset: Runtime never imports it, and the functions run inside Fabric. They use `F`, `os`, `shutil`, `unquote` and `mssparkutils`, which the step that asks for them adds to the imports. Their names are in `RESERVED`.
+`HELPERS` maps each function name to its source. They are read from `src/workflow/assets/spark/single_file.py`, which is split at its blank-line gaps after its first `# docs/…` line. The file is an asset: Workflow never imports it, and the functions run inside Fabric. They use `F`, `os`, `shutil`, `unquote` and `mssparkutils`, which the step that asks for them adds to the imports. Their names are in `RESERVED`, and so are `LOGGER_NAMES`, the names the logging cell defines (`WorkflowLog`, `log` and the logger's imports and constants).
 
 | Function | Does |
 |---|---|

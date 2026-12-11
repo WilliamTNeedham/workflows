@@ -14,7 +14,8 @@ The single source of UI state. `AppState` is immutable; `Store.set(change)` repl
 | `view`, `fit`, `canvas` | The canvas transform, a counter that asks the canvas to fit the view, and the canvas size in pixels. |
 | `data` | The preview: `node`, `status` (`idle`, `loading`, `ready`, `failed`), `frames` by port, the shown `port`, the `limit`, the node's `problem` and `full` (the frames come from a run's stored result, not a preview). |
 | `run` | `running` and the last `RunResult`; cleared by any content edit. |
-| `messages`, `bottomTab` | The last run's messages and which bottom tab is showing. |
+| `messages`, `bottomTab` | The last run's messages and which bottom tab is showing (`data`, `messages` or `console`). |
+| `console`, `consoleFilter` | The log records received from the host, oldest first, at most `CONSOLE_LIMIT` (2000), and the Console's filter (`all`, `info`, `warning` or `error`; default `info`). |
 | `notice` | The newest toast (`id`, `tone`, `text`). |
 
 Helpers: `blankDocument`, `idleData`, `initialState`, `DEFAULT_LAYOUT`.

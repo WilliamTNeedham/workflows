@@ -2,7 +2,7 @@
 
 The small vocabulary every slot uses; the shapes it produces are listed in [bridge.md](bridge.md).
 
-- **`PROTOCOL`**: the contract version, reported by `hello`. `APP_NAME`, `WORKFLOW_FILTER` (the `.flow` file filter), `NOTEBOOK_FILTER` (the `.ipynb` filter Export to Fabric saves with) and `CLIPBOARD_MIME` (`application/x-runtime-fragment`) are the other constants.
+- **`PROTOCOL`**: the contract version, reported by `hello`. It is 3 (the `log_record` signal and `log_history` slot). `APP_NAME`, `WORKFLOW_FILTER` (the `.flow` file filter), `NOTEBOOK_FILTER` (the `.ipynb` filter Export to Fabric saves with) and `CLIPBOARD_MIME` (`application/x-workflow-fragment`) are the other constants.
 - **`Request`**: a frozen wrapper around the decoded JSON object, with typed readers. Each raises `EngineError("bad_request", text=…)` for a wrong type, so a bad request becomes a problem, not a crash.
   - `text(key, default)`: text or `None`.
   - `required(key)`: non-empty text.

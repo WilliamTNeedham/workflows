@@ -1,4 +1,4 @@
-# Tools (`src/runtime/tools`)
+# Tools (`src/workflow/tools`)
 
 `__init__.py` is the registry:
 
