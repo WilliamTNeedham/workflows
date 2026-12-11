@@ -8,10 +8,10 @@ from workflow.engine.executor import run
 from workflow.engine.messages import EngineError, Level
 from workflow.engine.tool import Context
 from workflow.engine.workflow import Workflow
-from workflow.logging.hooks import catch_everything
-from workflow.logging.logger import Logger
-from workflow.logging.records import Level as LogLevel
-from workflow.logging.sinks import file_sink, log_folder
+from workflow.logs.hooks import catch_everything
+from workflow.logs.logger import Logger
+from workflow.logs.records import Level as LogLevel
+from workflow.logs.sinks import file_sink, log_folder
 from workflow.tools import REGISTRY
 
 

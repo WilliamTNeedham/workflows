@@ -8,7 +8,7 @@ from workflow.engine.cache import Cache
 from workflow.engine.executor import RunResult, distinct_values, failure, input_schemas, preview, run
 from workflow.engine.tool import Context, Tool
 from workflow.engine.workflow import Workflow
-from workflow.logging.logger import SILENT, Logger
+from workflow.logs.logger import SILENT, Logger
 from workflow.tools import REGISTRY
 from workflow.webui.frames import cell, frame_json, schema_json
 from workflow.webui.protocol import Payload, failed, ok, problem

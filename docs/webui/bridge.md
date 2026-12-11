@@ -328,7 +328,7 @@ Drops the cache and the stored result: `{"ok": true, "cache_entries": 0}`. The n
 
 ## Log
 
-Every [log record](../logging/records.md) the app writes is also sent to the page as the `log_record(text)` signal: one record's `data()` as JSON (`level`, `event`, `text`, `run`, `workflow`, `node`, `step`, `tool`, `rows`, `seconds`, `detail`, `failure` with `kind`, `text` and `trace`, and `at`). The page's Console tab shows them.
+Every [log record](../logs/records.md) the app writes is also sent to the page as the `log_record(text)` signal: one record's `data()` as JSON (`level`, `event`, `text`, `run`, `workflow`, `node`, `step`, `tool`, `rows`, `seconds`, `detail`, `failure` with `kind`, `text` and `trace`, and `at`). The page's Console tab shows them.
 
 ### `log_history()`
 
@@ -427,7 +427,7 @@ A **Frame** is a page of rows, built by `frames.py`:
 
 - `settings` is a `QSettings`; [preferences.md](preferences.md) wraps it. `dialogs` is a [`Dialogs`](dialogs.md) (native in the app, scripted in tests). `pool` is the `QThreadPool` jobs run on (the global one by default). `on_document(name, dirty)` and `on_close()` are how the window hears about `set_document_state` and `close_window`.
 - Each slot is a thin method: `handle(text, action)` decodes the request ([protocol.md](protocol.md)), runs `action`, turns an `EngineError` or any exception into a failure reply, and encodes the result. Nothing leaks as an exception. An `EngineError` is logged at debug level; any other exception as `request_crashed` with its trace.
-- `log` is the app's [`Logger`](../logging/logger.md). The bridge logs `opened`, `saved` and `exported`, a warning per export problem, and passes the logger to every job; a run gets it bound to a fresh run id and the workflow's name. `relay` is the [`LogRelay`](console.md): its `record` signal is connected to `log_record`, and `log_history` reads its history.
+- `log` is the app's [`Logger`](../logs/logger.md). The bridge logs `opened`, `saved` and `exported`, a warning per export problem, and passes the logger to every job; a run gets it bound to a fresh run id and the workflow's name. `relay` is the [`LogRelay`](console.md): its `record` signal is connected to `log_record`, and `log_history` reads its history.
 - Job plumbing is in [jobs.md](jobs.md). `on_finished` is a Qt slot (`@Slot(object)`), so a finished job is delivered on the main thread through the event queue; without that, the result would be handled, and the signal emitted, on the worker thread, and the web view would never see it.
 - State kept: `document` (what the frontend last reported), `cache`, `result`, `running`, `ticket` and the table of `jobs` in flight.
 

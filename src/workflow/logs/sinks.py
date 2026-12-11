@@ -1,11 +1,11 @@
-# docs/logging/sinks.md
+# docs/logs/sinks.md
 import os
 import sys
 from pathlib import Path
 from typing import TextIO
 
-from workflow.logging.logger import Sink
-from workflow.logging.records import Level, Record
+from workflow.logs.logger import Sink
+from workflow.logs.records import Level, Record
 
 APP_FOLDER = "Workflow"
 LOGS = "logs"

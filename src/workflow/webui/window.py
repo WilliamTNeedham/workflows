@@ -10,7 +10,7 @@ from PySide6.QtWebEngineWidgets import QWebEngineView
 from PySide6.QtWidgets import QMainWindow
 
 from workflow.webui import scheme
-from workflow.logging.logger import SILENT, Logger
+from workflow.logs.logger import SILENT, Logger
 from workflow.webui.bridge import Bridge
 from workflow.webui.console import LoggedPage, LogRelay
 from workflow.webui.dialogs import Dialogs, NativeDialogs

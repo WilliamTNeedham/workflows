@@ -1,8 +1,8 @@
-# Logging (`src/workflow/logging`)
+# Logging (`src/workflow/logs`)
 
 Workflow's own logging library. The engine, the command line and the desktop designer log through it. Exported Fabric notebooks use its notebook twin, which writes to a Fabric SQL database ([spark/logging.md](../spark/logging.md)).
 
-It is a subpackage, `workflow.logging`. Python's built-in `logging` module keeps its name: inside the package `import logging` still means the built-in one, which `hooks.py` uses to pick up other libraries' warnings.
+It is the subpackage `workflow.logs`. It is not called `logging`: a folder of that name in `src/workflow` hides Python's own `logging` module whenever `src/workflow/__main__.py` is run as a file (Python puts the file's folder first on the import path), and every library that logs then fails to import. `hooks.py` uses Python's own `logging` to pick up other libraries' warnings.
 
 | File | What it does | Docs |
 |---|---|---|

@@ -1,4 +1,4 @@
-# docs/logging/records.md
+# docs/logs/records.md
 import json
 import traceback
 from dataclasses import dataclass, field

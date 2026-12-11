@@ -14,7 +14,7 @@ from PySide6.QtCore import QSettings, QThreadPool
 from PySide6.QtWidgets import QApplication
 
 from workflow.engine.messages import Level, Message
-from workflow.logging.logger import Logger
+from workflow.logs.logger import Logger
 from workflow.tools import REGISTRY
 from workflow.webui import scheme
 from workflow.webui.bridge import Bridge

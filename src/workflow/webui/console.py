@@ -5,8 +5,8 @@ from collections import deque
 from PySide6.QtCore import QMessageLogContext, QObject, QtMsgType, Signal, qInstallMessageHandler
 from PySide6.QtWebEngineCore import QWebEnginePage, QWebEngineProfile
 
-from workflow.logging.logger import Logger
-from workflow.logging.records import Level, Record
+from workflow.logs.logger import Logger
+from workflow.logs.records import Level, Record
 
 HISTORY = 2000
 QT_LEVELS: dict[QtMsgType, Level] = {

@@ -1,4 +1,4 @@
-# docs/logging/hooks.md
+# docs/logs/hooks.md
 import atexit
 import faulthandler
 import logging
@@ -11,8 +11,8 @@ from pathlib import Path
 from types import TracebackType
 from typing import TextIO
 
-from workflow.logging.logger import Logger
-from workflow.logging.records import Failure, Level, Record
+from workflow.logs.logger import Logger
+from workflow.logs.records import Failure, Level, Record
 
 CRASH_PREFIX = "crash-"
 CRASH_SUFFIX = ".txt"

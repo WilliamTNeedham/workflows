@@ -20,8 +20,8 @@ from workflow.engine.tool import Context
 from workflow.engine.workflow import Workflow, is_fragment
 from workflow.formula.compiler import compile_expression
 from workflow.formula.rows import row_resolver
-from workflow.logging.logger import SILENT, Logger
-from workflow.logging.records import Level as LogLevel
+from workflow.logs.logger import SILENT, Logger
+from workflow.logs.records import Level as LogLevel
 from workflow.spark.emitters import EMITTERS
 from workflow.spark.notebook import export
 from workflow.tools import REGISTRY

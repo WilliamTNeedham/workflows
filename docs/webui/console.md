@@ -1,10 +1,10 @@
 # The console (`webui/console.py`)
 
-Gets everything the desktop app logs to the page's Console tab, and logs what Qt and the page themselves report. The logger is in [../logging/](../logging/README.md).
+Gets everything the desktop app logs to the page's Console tab, and logs what Qt and the page themselves report. The logger is in [../logging/](../logs/README.md).
 
 ## `LogRelay`
 
-A `QObject` with one signal, `record(text)`. `send(record)` is a [sink](../logging/logger.md): it keeps the record's `data()` in `history` (the last 2000, a `deque`) and emits it as JSON. The bridge connects `record` to its `log_record` signal and serves `history` from `log_history` ([bridge.md](bridge.md#log)), so the page gets every record live, and the ones from before it loaded once it connects.
+A `QObject` with one signal, `record(text)`. `send(record)` is a [sink](../logs/logger.md): it keeps the record's `data()` in `history` (the last 2000, a `deque`) and emits it as JSON. The bridge connects `record` to its `log_record` signal and serves `history` from `log_history` ([bridge.md](bridge.md#log)), so the page gets every record live, and the ones from before it loaded once it connects.
 
 The relay is a sink like the file, so it gets every record whichever thread wrote it. Qt queues the signal to the page on the main thread.
 

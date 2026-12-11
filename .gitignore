@@ -5,3 +5,4 @@ build/
 examples/output/
 web/node_modules/
 target/
+.env

@@ -12,9 +12,9 @@ from pathlib import Path
 from workflow.engine.executor import run
 from workflow.engine.tool import Context
 from workflow.engine.workflow import Connection, Workflow
-from workflow.logging.logger import Logger
-from workflow.logging.records import Failure, Level, Record
-from workflow.logging.sinks import file_sink, stream_sink
+from workflow.logs.logger import Logger
+from workflow.logs.records import Failure, Level, Record
+from workflow.logs.sinks import file_sink, stream_sink
 from workflow.spark.notebook import LOGGER
 from workflow.tools import REGISTRY
 
@@ -119,9 +119,9 @@ class EngineLoggingTests(unittest.TestCase):
 HOOKED = """
 import sys, threading, warnings
 from pathlib import Path
-from workflow.logging.hooks import catch_everything
-from workflow.logging.logger import Logger
-from workflow.logging.sinks import file_sink
+from workflow.logs.hooks import catch_everything
+from workflow.logs.logger import Logger
+from workflow.logs.sinks import file_sink
 folder = Path(sys.argv[1])
 log = Logger((file_sink(folder),))
 catch_everything(log, folder)

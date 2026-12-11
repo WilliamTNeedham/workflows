@@ -8,9 +8,9 @@ from PySide6.QtCore import Qt
 from PySide6.QtGui import QGuiApplication, QIcon
 from PySide6.QtWidgets import QApplication
 
-from workflow.logging.hooks import catch_everything
-from workflow.logging.logger import Logger
-from workflow.logging.sinks import file_sink, log_folder
+from workflow.logs.hooks import catch_everything
+from workflow.logs.logger import Logger
+from workflow.logs.sinks import file_sink, log_folder
 from workflow.webui import devserver, scheme
 from workflow.webui.console import LogRelay, catch_qt
 from workflow.webui.protocol import APP_NAME

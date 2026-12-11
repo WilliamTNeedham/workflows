@@ -15,6 +15,6 @@ When a dev server is in use, `QTWEBENGINE_REMOTE_DEBUGGING=9222` is set unless a
 
 ## Then
 
-Logging starts first: a [`LogRelay`](console.md), a [`Logger`](../logging/logger.md) writing to the day's file ([../logging/sinks.md](../logging/sinks.md)) and to the relay, `catch_everything` ([../logging/hooks.md](../logging/hooks.md)) and `catch_qt`. The logger and relay go to the window.
+Logging starts first: a [`LogRelay`](console.md), a [`Logger`](../logs/logger.md) writing to the day's file ([../logging/sinks.md](../logs/sinks.md)) and to the relay, `catch_everything` ([../logging/hooks.md](../logs/hooks.md)) and `catch_qt`. The logger and relay go to the window.
 
 `scheme.register()` runs before the application exists. `AA_ShareOpenGLContexts` is set, the `QApplication` is created, the window icon (`assets/icons/app.svg`) is set, the `WebWindow` is created with the resolved workflow path (the page opens it after `hello`) and shown, and the event loop runs.

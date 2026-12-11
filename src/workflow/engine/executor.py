@@ -8,9 +8,9 @@ from workflow.engine.cache import EMPTY, Cache, node_keys
 from workflow.engine.messages import EngineError, Level, Message
 from workflow.engine.tool import Context, Inputs, Registry
 from workflow.engine.workflow import Workflow
-from workflow.logging.logger import SILENT, Logger
-from workflow.logging.records import Level as LogLevel
-from workflow.logging.records import Record
+from workflow.logs.logger import SILENT, Logger
+from workflow.logs.records import Level as LogLevel
+from workflow.logs.records import Record
 
 
 @dataclass(slots=True)

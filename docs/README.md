@@ -12,7 +12,7 @@ Workflow is a desktop tool for building data workflows visually. You drag tools 
 | `src/workflow/formula` | The expression language used by Formula and by Filter's Expression mode. It compiles to Polars expressions. | [formula/](formula/README.md) |
 | `src/workflow/tools` | The built-in tools and the registry that lists them. | [tools/](tools/README.md) |
 | `src/workflow/ui` | The Qt desktop designer: canvas, palette, Properties panel, live data preview, light and dark themes. | [ui/](ui/README.md) |
-| `src/workflow/logging` | The logger: records, sinks (the day's log file, a stream), and hooks that log every failure in the process. The CLI, the app and its Console tab use it. | [logging/](logging/README.md) |
+| `src/workflow/logs` | The logger: records, sinks (the day's log file, a stream), and hooks that log every failure in the process. The CLI, the app and its Console tab use it. | [logging/](logs/README.md) |
 | `src/workflow/spark` | Export to Fabric: turns a workflow into a Microsoft Fabric notebook of specialised PySpark, one cell per step. The notebook template is `src/workflow/assets/spark/notebook.json`. | [spark/](spark/README.md) |
 | `src/workflow/webui` | The Python host of the new web designer: the QWebChannel bridge, native dialogs, jobs, preferences, the window and the dev server. The bridge contract is [webui/bridge.md](webui/bridge.md). | [webui/](webui/README.md) |
 | `web` | The web designer's frontend: React 19 + TypeScript on Vite, using the UiWork library. | [web/](web/README.md) |

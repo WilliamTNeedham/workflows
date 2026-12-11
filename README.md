@@ -2,7 +2,7 @@
 
 A desktop visual data-workflow designer in pure Python: drag tools onto a canvas, wire them, and see each step's data as you build. Selecting a tool shows a live preview of its first 500 rows, and the grid's column headers offer Power Query-style sort, filter, rename, change type, remove and fill actions that turn into workflow steps. JSON parsing, record expansion and list exploding handle nested data, and API Input reads JSON from a REST API. Undo/redo, copy/paste, Run to here, and unchanged tools reused between runs. Light (Fabric) and dark (VS Code) themes. Polars does the data work (lazy plans, one combined collect); PySide6 draws the UI.
 
-Needs Python 3.11 or later; no Node.js.
+Needs Python 3.11 or later; no Node.js. Install from PyPI with `pip install polarwire`, then start it with `workflow`, or run [`run_workflow.py`](run_workflow.py) from a checkout (it works with the editor's Run button; see [docs/cli.md](docs/cli.md)). From a checkout:
 
 ```
 python -m venv .venv

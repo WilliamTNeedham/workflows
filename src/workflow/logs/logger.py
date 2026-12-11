@@ -1,9 +1,9 @@
-# docs/logging/logger.md
+# docs/logs/logger.md
 import sys
 from collections.abc import Callable
 from dataclasses import dataclass, replace
 
-from workflow.logging.records import Failure, Level, Record
+from workflow.logs.records import Failure, Level, Record
 
 Sink = Callable[[Record], None]
 

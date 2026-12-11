@@ -27,7 +27,7 @@ Walks the nodes in topological order and calls each tool's `build`. The result i
 
 ### Logging
 
-`log` is a [`Logger`](../logging/logger.md), already bound to a run id and the workflow's name by the caller. `SILENT` logs nothing. A run logs:
+`log` is a [`Logger`](../logs/logger.md), already bound to a run id and the workflow's name by the caller. `SILENT` logs nothing. A run logs:
 
 | Event | When |
 |---|---|
